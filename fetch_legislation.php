@@ -115,6 +115,39 @@ if ($legiscanKey) {
     }
 }
 
+// ── CURATED STATE BILLS (hand-flagged, always included) ───────────────
+// State bills surfaced by operators/contributors who know a specific bill
+// matters. The canonical list lives in curated_bills.json alongside this
+// file so editors can add/remove bills without touching PHP. Every entry
+// is always injected into the feed regardless of LegiScan availability.
+$CURATED_PATH = __DIR__ . '/curated_bills.json';
+if (is_file($CURATED_PATH)) {
+    $curated_raw = @file_get_contents($CURATED_PATH);
+    $curated_doc = $curated_raw ? json_decode($curated_raw, true) : null;
+    if (is_array($curated_doc) && is_array($curated_doc['bills'] ?? null)) {
+        foreach ($curated_doc['bills'] as $c) {
+            if (empty($c['billId']) || empty($c['title'])) continue;  // skip malformed rows
+            $key = 'curated-' . strtolower(preg_replace('/[^a-z0-9]+/i', '-', $c['billId']));
+            $collected[$key] = [
+                'source'       => 'curated',
+                'billId'       => $c['billId'],
+                'jurisdiction' => $c['jurisdiction'] ?? 'State',
+                'title'        => $c['title'],
+                'status'       => $c['status'] ?? 'Introduced',
+                'statusDate'   => $c['statusDate'] ?? '',
+                'url'          => $c['url'] ?? '',
+                'relevance'    => (int)($c['relevance'] ?? 85),
+                // Extra metadata that filterLeg() already knows how to ignore;
+                // including it means a richer detail view later.
+                'sponsor'      => $c['sponsor']   ?? null,
+                'cosponsors'   => $c['cosponsors']?? null,
+                'category'     => $c['category']  ?? null,
+                'notes'        => $c['notes']     ?? null,
+            ];
+        }
+    }
+}
+
 // ── FEDERAL BILLS via Congress.gov ────────────────────────────────────
 if ($congressKey) {
     // Congress.gov has NO title-search endpoint for bills, so we paginate

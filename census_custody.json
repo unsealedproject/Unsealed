@@ -1,0 +1,41 @@
+{
+  "schema": {
+    "version": 1,
+    "purpose": "Custody-arrangement reference data used to cross-check the platform's submission-derived custodial-parent percentages against authoritative federal statistics. Two data sources sit side-by-side on the per-state pages:\n  (1) Census Bureau figures (where state-level data is published),\n  (2) Submission-derived aggregates (computed live from the public submission feed).\nWhere both exist for a state we surface the gap — that gap is itself the signal.",
+    "schemaFor.national": {
+      "totalCustodialParents": "integer — number of custodial parents counted in the survey",
+      "custodialMotherPct":    "0-100 — % of custodial parents who are mothers",
+      "custodialFatherPct":    "0-100 — % of custodial parents who are fathers",
+      "withSupportOrderPct":   "0-100 — % of custodial parents with a legal child-support order",
+      "receivedFullSupportPct":"0-100 — % of custodial parents owed support who received full amount due",
+      "year":                  "data-year (NOT publication year)",
+      "source":                "Census report id, e.g. 'P60-279'"
+    },
+    "schemaFor.states": {
+      "custodialMotherPct":    "same as national",
+      "custodialFatherPct":    "same as national",
+      "year":                  "data-year",
+      "n":                     "sample size (Census suppresses below ~100)",
+      "source":                "table reference",
+      "verified":              "ISO date — when the operator manually verified this row against the primary source"
+    },
+    "addingStateData": "Census publishes state-level breakouts for the 15 largest states in the biennial 'Custodial Mothers and Fathers and Their Child Support' (P60 series). Other 35 states are pooled into the four Census regions because of CPS-ASEC sample-size suppression. To add a row: download the latest P60 detailed tables from census.gov, copy the state row, drop it under `states` here, and set `verified` to today's date. The cross-check JS will then automatically use it instead of the submission-derived figure."
+  },
+  "source": "U.S. Census Bureau, Current Population Survey, Annual Social and Economic Supplements (CPS-ASEC). Biennial 'Custodial Mothers and Fathers and Their Child Support' report series.",
+  "documentationUrl": "https://www.census.gov/topics/families/child-support.html",
+  "asOf": "2021",
+  "national": {
+    "totalCustodialParents": 12530000,
+    "custodialMotherPct": 79.9,
+    "custodialFatherPct": 20.1,
+    "withSupportOrderPct": 47.5,
+    "receivedFullSupportPct": 43.5,
+    "year": 2021,
+    "source": "Census P60-279 (published 2023, covering 2021 reference period)",
+    "verified": "2026-04-27",
+    "note": "Stable over time — the 78-82% mother / 18-22% father split has held for the entire P60 series since the 1990s."
+  },
+  "states": {
+  },
+  "_stateInstructionsForOperator": "Currently empty by design. Populating with unverified figures would undermine the platform's source-cite-everything stance. Run through the P60 most-recent detailed tables for the 15 largest states (CA, TX, FL, NY, PA, IL, OH, GA, NC, MI, NJ, VA, WA, AZ, MA), drop one row per state under `states`, and set `verified` per row. The submission-derived path automatically takes over for any state where this object stays empty."
+}

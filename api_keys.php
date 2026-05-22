@@ -1,4 +1,19 @@
 <?php
+// Safety guard: this file is a helper loaded via `require_once` from the
+// api_*.php proxy endpoints. It is NEVER meant to be hit directly. If the
+// web server routes a request straight at this path, return 404 so we don't
+// expose that the file exists or accidentally leak a blank 200.
+if (!defined('FCA_KEYS_INCLUDED')) {
+    $self = basename($_SERVER['SCRIPT_FILENAME'] ?? '');
+    if ($self === 'api_keys.php') {
+        http_response_code(404);
+        header('Content-Type: application/json');
+        echo json_encode(['error' => 'Not found']);
+        exit;
+    }
+    define('FCA_KEYS_INCLUDED', true);
+}
+
 /**
  * api_keys.php — shared server-side config for external-API proxies.
  *

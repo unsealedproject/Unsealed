@@ -17,6 +17,8 @@
  *   op=disclosure        id=<disclosure_id>           — single disclosure detail
  *   op=investments       person=<person_id>           — aggregated investments
  *   op=gifts             person=<person_id>           — aggregated gifts
+ *   op=search_opinions   q=<free text> [court=<slug>] — full-text search opinions
+ *   op=opinion           id=<opinion_id>              — single opinion detail
  *
  * Rate limit: 120 requests/hour per IP. Cache TTL: 24h.
  *
@@ -49,6 +51,7 @@ $op = preg_replace('/[^a-z_]/', '', (string)($_GET['op'] ?? ''));
 $ALLOWED = [
     'search_people', 'person', 'positions', 'educations', 'political',
     'disclosures', 'disclosure', 'investments', 'gifts',
+    'search_opinions', 'opinion',
 ];
 if (!in_array($op, $ALLOWED, true)) {
     http_response_code(400);
@@ -120,6 +123,29 @@ switch ($op) {
     case 'gifts':
         if ($person === '') { http_response_code(400); echo json_encode(['ok'=>false,'error'=>'person required']); exit; }
         $url = $base . '/gifts/?' . http_build_query(['financial_disclosure__person' => $person, 'page_size' => 100]);
+        break;
+    case 'search_opinions':
+        // Full-text search across CourtListener's opinion corpus. This surfaces
+        // any published appellate opinion mentioning the judge's name — often
+        // a reversal / remand / petition-denied, which is the actual
+        // accountability signal journalists and parents need. We use the
+        // /search/ endpoint (type=o) rather than /opinions/ because only
+        // /search/ supports Boolean/full-text queries.
+        if ($q === '') { http_response_code(400); echo json_encode(['ok'=>false,'error'=>'q required']); exit; }
+        $params = [
+            'type'      => 'o',           // opinions
+            'q'         => $q,
+            'order_by'  => 'dateFiled desc',
+            'page_size' => 20,
+        ];
+        // Optional court filter — CourtListener slug, e.g. "pa", "scotus", "ca9".
+        $court = preg_replace('/[^a-z0-9_-]/', '', (string)($_GET['court'] ?? ''));
+        if ($court !== '') { $params['court'] = $court; }
+        $url = $base . '/search/?' . http_build_query($params);
+        break;
+    case 'opinion':
+        if ($id === '') { http_response_code(400); echo json_encode(['ok'=>false,'error'=>'id required']); exit; }
+        $url = $base . '/opinions/' . $id . '/';
         break;
 }
 
