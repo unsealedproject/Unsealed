@@ -5,10 +5,18 @@
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
 <meta name="referrer" content="no-referrer"/>
 <title>State profile — Unsealed</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#07080b;--bg2:#0d0f14;--bg3:#11141a;--border:#1c2028;--border2:#2a2f38;--text:#d6d4d0;--text2:#9a9690;--text3:#6e6c66;--teal:#3eb890;--blue:#4888ff;--red:#c85858;--amber:#e0a040;--green:#80c450}
+/* "Court Record" palette — kept in sync with the SPA. */
+:root{--bg:#14110b;--bg2:#1c1812;--bg3:#221d15;--border:#2a241b;--border2:#3d3625;--text:#ece4d2;--text2:#aaa28b;--text3:#75705f;--teal:#c89c4a;--blue:#85a8d4;--red:#d77c6e;--amber:#d9a04a;--green:#9bb56a}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,Inter,system-ui,sans-serif;font-size:13px;line-height:1.55}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,Inter,system-ui,sans-serif;font-size:13px;line-height:1.55;
+  background-image:radial-gradient(at 12% 8%, rgba(201,161,74,0.05) 0, transparent 40%),radial-gradient(at 88% 92%, rgba(133,168,212,0.03) 0, transparent 40%);
+  background-attachment:fixed;
+}
+h1, h2 { font-family:'Playfair Display','Georgia',serif; }
 .top{display:flex;align-items:center;gap:16px;padding:14px 24px;border-bottom:1px solid var(--border);background:var(--bg2)}
 .top a{color:var(--teal);text-decoration:none;font-size:12px}
 .top h1{margin:0;font-size:16px;font-weight:500}
@@ -59,6 +67,13 @@ function fmtM(v){ return v != null ? '$' + Math.round(v/1e6).toLocaleString() + 
 function fmtN(v){ return v != null ? Number(v).toLocaleString() : '—'; }
 function fmtPct(v){ return v != null ? (v*100).toFixed(1) + '%' : '—'; }
 function fmtD(v){ return v != null ? '$' + Math.round(v).toLocaleString() : '—'; }
+// HTML escape for any user-controllable string flowing into innerHTML.
+// Defense-in-depth — the STATE_FIPS gate above already blocks non-state
+// values from reaching the rendering branch, but if that gate ever
+// loosens we don't want a payload like ?s=<svg/onload=...> to execute.
+function _esc(s){ return String(s == null ? '' : s)
+  .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
+  .replace(/"/g,'&quot;').replace(/'/g,'&#39;'); }
 
 async function loadAll(){
   if (!STATE || !STATE_FIPS[STATE]) {
@@ -68,13 +83,23 @@ async function loadAll(){
   document.title = STATE + ' — Unsealed';
   document.getElementById('state-title').textContent = STATE;
 
-  // Load all data in parallel.
-  const [acfR, judgesR, evadersR, countsR, appealsR] = await Promise.allSettled([
-    fetch('/acf_state_data.json').then(r => r.json()),
-    fetch('/judges_verified.json').then(r => r.json()),
-    fetch('/state_evader_lists.json').then(r => r.json()),
+  // Load all data in parallel. cache:'no-cache' forces ETag revalidation so
+  // users pick up new deploys without hard refresh (304 Not Modified is free
+  // when nothing changed).
+  const _opts = {cache:'no-cache'};
+  const [acfR, judgesR, evadersR, countsR, appealsR, payR, custodyR, casesR] = await Promise.allSettled([
+    fetch('/acf_state_data.json',       _opts).then(r => r.json()),
+    fetch('/judges_verified.json',      _opts).then(r => r.json()),
+    fetch('/state_evader_lists.json',   _opts).then(r => r.json()),
     fetch('/api_evaders.php?op=state&state=' + encodeURIComponent(STATE)).then(r => r.json()).catch(()=>null),
-    fetch('/appeals_courts.json').then(r => r.json()),
+    fetch('/appeals_courts.json',       _opts).then(r => r.json()),
+    fetch('/judicial_pay_scales.json',  _opts).then(r => r.json()).catch(()=>null),
+    fetch('/census_custody.json',       _opts).then(r => r.json()).catch(()=>null),
+    // Public submission feed — used to compute submission-derived custody
+    // breakdowns when the Census doesn't publish state-level data, or to
+    // cross-check against Census where it does. cache:'no-store' so we
+    // never serve stale aggregates.
+    fetch('/api_submit.php', {cache:'no-store'}).then(r => r.json()).catch(()=>null),
   ]);
 
   const acf = acfR.status === 'fulfilled' ? acfR.value : null;
@@ -82,12 +107,45 @@ async function loadAll(){
   const evaders = evadersR.status === 'fulfilled' ? evadersR.value : null;
   const counts  = countsR.status === 'fulfilled' ? countsR.value : null;
   const appeals = appealsR.status === 'fulfilled' ? appealsR.value : null;
+  const pay     = payR.status     === 'fulfilled' ? payR.value     : null;
+  const custody = custodyR.status === 'fulfilled' ? custodyR.value : null;
+  const cases   = casesR.status   === 'fulfilled' ? casesR.value   : null;
 
-  render({ acf, judges, evaders, counts, appeals });
+  render({ acf, judges, evaders, counts, appeals, pay, custody, cases });
+}
+
+// Aggregate custodial-mother / father / joint percentages from the public
+// submission feed. Returns null when sample is too small to publish (n < 5)
+// to protect the small-state submitters AND avoid noisy headline figures.
+function aggregateSubmissionCustody(cases, state){
+  if (!cases || !Array.isArray(cases.cases)) return null;
+  const stateCases = cases.cases.filter(c => c && c.state === state && c.custody);
+  if (stateCases.length < 5) {
+    return { n: stateCases.length, suppressed: true };
+  }
+  let mother = 0, father = 0, jointEqual = 0, jointUnequal = 0, foster = 0;
+  stateCases.forEach(c => {
+    const cu = String(c.custody || '').toLowerCase();
+    if (cu.indexOf('mother') >= 0) mother++;
+    else if (cu.indexOf('father') >= 0) father++;
+    else if (cu.indexOf('joint (equal)') >= 0 || cu === 'joint equal') jointEqual++;
+    else if (cu.indexOf('joint') >= 0) jointUnequal++;
+    else if (cu.indexOf('foster') >= 0 || cu.indexOf('state') >= 0) foster++;
+  });
+  const total = stateCases.length;
+  return {
+    n: total,
+    suppressed: false,
+    custodialMotherPct: total ? +(mother / total * 100).toFixed(1) : null,
+    custodialFatherPct: total ? +(father / total * 100).toFixed(1) : null,
+    jointEqualPct:      total ? +(jointEqual / total * 100).toFixed(1) : null,
+    jointUnequalPct:    total ? +(jointUnequal / total * 100).toFixed(1) : null,
+    fosterPct:          total ? +(foster / total * 100).toFixed(1) : null,
+  };
 }
 
 function render(data){
-  const { acf, judges, evaders, counts, appeals } = data;
+  const { acf, judges, evaders, counts, appeals, pay, custody, cases } = data;
   const sd = acf && acf.states && acf.states[STATE];
   const years = acf && acf.fiscalYearsCovered ? acf.fiscalYearsCovered : [];
   const latestYear = years.length ? years[years.length-1] : null;
@@ -122,6 +180,141 @@ function render(data){
       </div>
       <div class="meta">Source: HHS OCSE Preliminary Data FY2017–FY${latestYear} — ingested from the published Excel workbooks.</div>
     </div>`);
+
+    // 8-year trend sparklines — inline SVG so no chart library needed. Shows
+    // the shape of each metric over time without needing to read a table.
+    // Colour follows the metric (blue = collections, red = arrears, amber =
+    // caseload, green/red by rate). Last point dot is emphasized.
+    const sparkline = function(label, series, fmt, colour, inverted){
+      if (!series) return '';
+      const pts = years.map(y => series[y]).map(v => (v == null || !isFinite(v)) ? null : +v);
+      const valid = pts.filter(v => v != null);
+      if (valid.length < 2) return '<div class="cell" style="padding:10px 12px"><div class="lbl">'+label+'</div><div class="note" style="margin-top:4px">Not enough history to draw a trend</div></div>';
+      const min = Math.min.apply(null, valid);
+      const max = Math.max.apply(null, valid);
+      const span = (max - min) || 1;
+      const W = 160, H = 42, PAD = 4;
+      const step = (W - 2*PAD) / (pts.length - 1);
+      let d = '';
+      let lastX = null, lastY = null;
+      for (let i=0; i<pts.length; i++){
+        const v = pts[i];
+        if (v == null) continue;
+        const x = PAD + i * step;
+        const y = H - PAD - ((v - min) / span) * (H - 2*PAD);
+        d += (d ? ' L' : 'M') + x.toFixed(1) + ',' + y.toFixed(1);
+        lastX = x; lastY = y;
+      }
+      // Trend direction colour override: arrears/caseload "better if down".
+      let trendColour = colour;
+      if (inverted && pts[pts.length-1] != null && pts[0] != null) {
+        if (pts[pts.length-1] > pts[0]) trendColour = 'var(--red)';
+        else if (pts[pts.length-1] < pts[0]) trendColour = 'var(--green)';
+      }
+      const first = valid[0], last = valid[valid.length-1];
+      const delta = first ? ((last - first) / Math.abs(first)) * 100 : 0;
+      const deltaStr = isFinite(delta) ? (delta >= 0 ? '+' : '') + delta.toFixed(1) + '%' : '';
+      return '<div class="cell" style="padding:10px 12px">' +
+        '<div class="lbl">'+label+'</div>' +
+        '<div style="display:flex;align-items:center;justify-content:space-between;margin-top:3px;gap:8px">' +
+          '<svg width="'+W+'" height="'+H+'" viewBox="0 0 '+W+' '+H+'" aria-label="'+label+' 8-year trend" style="flex-shrink:0">' +
+            '<path d="'+d+'" fill="none" stroke="'+trendColour+'" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>' +
+            (lastX != null ? '<circle cx="'+lastX.toFixed(1)+'" cy="'+lastY.toFixed(1)+'" r="2.5" fill="'+trendColour+'"/>' : '') +
+          '</svg>' +
+          '<div style="text-align:right;font-family:\'DM Mono\',monospace;font-size:11px;line-height:1.35">' +
+            '<div style="color:var(--text2)">'+fmt(last)+'</div>' +
+            '<div style="color:'+trendColour+';font-size:10px">'+deltaStr+' since FY'+years[0]+'</div>' +
+          '</div>' +
+        '</div>' +
+      '</div>';
+    };
+    const fmtMInline = v => v != null ? '$'+Math.round(v/1e6).toLocaleString()+'M' : '—';
+    const fmtNInline = v => v != null ? Number(v).toLocaleString() : '—';
+    const fmtPctInline = v => v != null ? (v*100).toFixed(1)+'%' : '—';
+    parts.push('<div class="sec"><h2>8-year trends</h2><div class="grid">' +
+      sparkline('IV-D collected',   m.distributedCollections, fmtMInline,   'var(--blue)',  false) +
+      sparkline('Arrears',          m.arrears,                fmtMInline,   'var(--red)',   true)  +
+      sparkline('Open caseload',    m.caseload,               fmtNInline,   'var(--amber)', true)  +
+      sparkline('Collection rate',  d.collectionRate,         fmtPctInline, 'var(--teal)',  false) +
+      '</div>' +
+      '<div class="meta">Up/down colour reflects whether the direction is good (green) or concerning (red) for that metric. Collections + rate: up is good. Arrears + caseload: up is concerning.</div>' +
+      '</div>');
+
+    // CUSTODY BREAKDOWN — Census P60 (where published) cross-checked against
+    // submission-derived aggregates from this platform. Both sources sit
+    // side-by-side; if both exist, the gap itself is the editorial signal.
+    const censusState = (custody && custody.states && custody.states[STATE]) || null;
+    const censusNat   = (custody && custody.national) || null;
+    const subAgg      = aggregateSubmissionCustody(cases, STATE);
+    const _bar = (mPct, fPct, jPct) => {
+      const m = Math.max(0, mPct||0), f = Math.max(0, fPct||0), j = Math.max(0, jPct||0);
+      const sum = m + f + j;
+      const norm = sum > 0 ? (k => +(k/sum*100).toFixed(1)) : (k => 0);
+      const mw = norm(m), fw = norm(f), jw = norm(j);
+      return '<div style="display:flex;height:18px;border-radius:2px;overflow:hidden;border:1px solid var(--border)">' +
+        (mw>0?'<div title="Mother '+mw+'%" style="flex:'+mw+';background:#c14040"></div>':'') +
+        (fw>0?'<div title="Father '+fw+'%" style="flex:'+fw+';background:#5288c8"></div>':'') +
+        (jw>0?'<div title="Joint '+jw+'%" style="flex:'+jw+';background:#80a850"></div>':'') +
+      '</div>';
+    };
+    const _row = (label, m, f, j, src, badge) => {
+      return '<tr><td style="font-weight:500">' + label +
+        (badge ? ' <span class="badge" style="font-size:9px;margin-left:4px">'+badge+'</span>' : '') +
+        '</td><td style="min-width:200px">'+_bar(m, f, j)+'</td>' +
+        '<td style="text-align:right;font-family:\'DM Mono\',monospace">'+(m!=null?m.toFixed(1)+'%':'—')+'</td>' +
+        '<td style="text-align:right;font-family:\'DM Mono\',monospace">'+(f!=null?f.toFixed(1)+'%':'—')+'</td>' +
+        '<td style="text-align:right;font-family:\'DM Mono\',monospace">'+(j!=null?j.toFixed(1)+'%':'—')+'</td>' +
+        '<td class="meta" style="font-size:10px">'+src+'</td></tr>';
+    };
+    const rows = [];
+    if (censusNat) {
+      rows.push(_row('National (Census P60)', censusNat.custodialMotherPct, censusNat.custodialFatherPct, null,
+        censusNat.source + ' — n=' + (censusNat.totalCustodialParents/1e6).toFixed(1)+'M', 'verified'));
+    }
+    if (censusState) {
+      rows.push(_row(STATE + ' (Census P60)', censusState.custodialMotherPct, censusState.custodialFatherPct, null,
+        (censusState.source||'P60') + ' — verified ' + (censusState.verified||''), 'verified'));
+    }
+    if (subAgg && subAgg.suppressed) {
+      rows.push('<tr><td style="font-weight:500">' + STATE + ' (Submitted)</td><td colspan="5" class="meta">' +
+        'n=' + subAgg.n + ' submission' + (subAgg.n===1?'':'s') + ' — suppressed below threshold (5). Numbers will appear once enough cases land in the public dataset for this state.' +
+      '</td></tr>');
+    } else if (subAgg) {
+      const totalJoint = (subAgg.jointEqualPct||0) + (subAgg.jointUnequalPct||0);
+      rows.push(_row(STATE + ' (Submitted, n='+subAgg.n+')',
+        subAgg.custodialMotherPct, subAgg.custodialFatherPct, totalJoint,
+        'Live aggregate from /api_submit.php · Joint = equal+unequal',
+        subAgg.n >= 30 ? 'submitted' : 'low-n'));
+    }
+
+    // Divergence note — compare census state row vs submitted row.
+    let divergenceNote = '';
+    const benchmark = censusState || censusNat;
+    if (benchmark && subAgg && !subAgg.suppressed && subAgg.n >= 10) {
+      const mDelta = (subAgg.custodialMotherPct||0) - (benchmark.custodialMotherPct||0);
+      const direction = mDelta > 0 ? 'higher' : 'lower';
+      const magnitude = Math.abs(mDelta);
+      if (magnitude >= 5) {
+        divergenceNote = '<div class="meta" style="margin-top:8px;padding:8px 10px;background:rgba(217,160,72,0.08);border-left:3px solid var(--amber);border-radius:2px;line-height:1.6">' +
+          '<strong style="color:var(--amber)">Divergence flag:</strong> the submission-derived custodial-mother percentage for ' + STATE +
+          ' is <strong>' + magnitude.toFixed(1) + ' points ' + direction + '</strong> than the ' + (censusState ? 'state' : 'national') +
+          ' Census benchmark. Possible explanations: (a) selection bias — the platform attracts non-custodial parents (typically fathers) who are more likely to seek a public record of their case, ' +
+          '(b) the contested-case subset really does skew differently from the general population, ' +
+          '(c) the Census state-level cell hasn\'t been refreshed since ' + (benchmark.year||'') + '. Treat the gap as a signal, not as either source being "wrong."' +
+        '</div>';
+      }
+    }
+
+    parts.push('<div class="sec"><h2>Custodial parent breakdown — Mother / Father / Joint</h2>' +
+      '<table class="table"><thead><tr>' +
+        '<th>Source</th><th>Distribution</th><th>Mother</th><th>Father</th><th>Joint</th><th>Notes</th>' +
+      '</tr></thead><tbody>' + rows.join('') + '</tbody></table>' +
+      divergenceNote +
+      '<div class="meta" style="margin-top:8px">' +
+        'Census P60 covers <em>all</em> custodial parents in the United States (~12.5M as of 2021). The platform\'s submission feed covers <em>contested</em> family-court cases that the submitter chose to make public — a smaller, self-selected slice. Comparing the two surfaces both census-survey blind spots and platform selection bias. ' +
+        (censusState ? '' : 'No verified state-level Census row for ' + STATE + ' yet — the Census Bureau publishes state breakouts only for the 15 largest states.') +
+      '</div>' +
+    '</div>');
 
     // 8-year history table
     const metricKeys = [
@@ -191,10 +384,64 @@ function render(data){
         <div class="cell"><div class="lbl">Pending</div><div class="val">${pending.length}</div></div>
         <div class="cell"><div class="lbl">Judges verified</div><div class="val">${populated.reduce((s,j)=>s+(j.judges?.length||0),0)}</div></div>
       </div>
-      ${populated.length ? '<table class="table" style="margin-top:10px"><thead><tr><th>County</th><th>Court</th><th>Judges</th><th>Directory</th></tr></thead><tbody>' +
-        populated.map(j => '<tr><td>'+j.county+'</td><td style="font-size:10.5px;color:var(--text2)">'+(j.courtSystem||'—')+'</td><td>'+(j.judges?.length||0)+'</td><td>'+(j.directoryUrl?'<a href="'+j.directoryUrl+'" target="_blank" rel="noopener">↗</a>':'—')+'</td></tr>').join('')
+      ${populated.length ? '<table class="table" style="margin-top:10px"><thead><tr><th>County</th><th>Court</th><th>Judges</th><th>Directory</th><th>Open</th></tr></thead><tbody>' +
+        populated.map(j => {
+          // Deep-link back into the main SPA's Judges tab with state+county pre-filtered.
+          const deepLink = '/#judges?state=' + encodeURIComponent(STATE) + '&county=' + encodeURIComponent(j.county);
+          return '<tr><td><a href="'+deepLink+'" style="color:var(--teal);text-decoration:none">'+j.county+' ↗</a></td><td style="font-size:10.5px;color:var(--text2)">'+(j.courtSystem||'—')+'</td><td>'+(j.judges?.length||0)+'</td><td>'+(j.directoryUrl?'<a href="'+j.directoryUrl+'" target="_blank" rel="noopener">↗</a>':'—')+'</td><td><a href="'+deepLink+'" style="color:var(--teal);text-decoration:none;font-size:10.5px">View judges ↗</a></td></tr>';
+        }).join('')
         + '</tbody></table>' : '<div class="note">No populated jurisdictions yet.</div>'}
     </div>`);
+  }
+
+  // Judicial compensation — reads from judicial_pay_scales.json. States
+  // marked "verified" get the full salary grid + citation + COLA info.
+  // States marked "pending" get a short NCSC pointer.
+  if (pay && pay.states && pay.states[STATE]) {
+    const st = pay.states[STATE];
+    const ncsc = (pay._meta && pay._meta.ncscTrackerUrl) || 'https://www.ncsc.org/salarytracker/explore-the-data';
+    const fmt$ = v => (v == null) ? '—' : '$' + Number(v).toLocaleString();
+    if (st.status === 'pending' || st.status === 'pending-verification') {
+      parts.push(`<div class="sec">
+        <h2>Judicial compensation</h2>
+        <div class="note">Salary figure for ${_esc(STATE)} not yet verified against a primary-source document on this platform. ${_esc(st.note || '')}
+          <br><a href="${_esc(ncsc)}" target="_blank" rel="noopener">Current figures via NCSC Salary Tracker ↗</a>
+        </div>
+      </div>`);
+    } else {
+      const pos = st.positions || {};
+      const rows = [];
+      if (pos.supreme)      rows.push(['Supreme / High Court',  pos.supreme.title  || 'Justice',                fmt$(pos.supreme.salary)]);
+      if (pos.appellate)    rows.push(['Intermediate appellate', pos.appellate.title || 'Judge',               fmt$(pos.appellate.salary)]);
+      if (pos.trial_general)rows.push(['Trial court — general',  pos.trial_general.title || 'Judge',           fmt$(pos.trial_general.salary)]);
+      if (pos.trial_family && pos.trial_family.salary != null && pos.trial_family.salary !== (pos.trial_general && pos.trial_general.salary))
+        rows.push(['Trial court — family',   pos.trial_family.title || 'Judge',                                fmt$(pos.trial_family.salary)]);
+      if (pos.magisterial)  rows.push(['Magisterial district',    pos.magisterial.title || 'Judge',            fmt$(pos.magisterial.salary)]);
+
+      const colaLine = st.colaMechanism
+        ? `<div class="meta"><strong>COLA:</strong> ${st.colaMechanism.type || ''} — ${st.colaMechanism.statute || ''}${st.colaMechanism.latestAdjustment ? ' (latest ' + (st.colaMechanism.latestAdjustment.percent || '—') + '% for ' + (st.colaMechanism.latestAdjustment.year || '—') + ')' : ''}. Published salaries above already include the current-year COLA.</div>`
+        : '';
+      const supplementLine = (st.countySupplements && st.countySupplements.applicable === false)
+        ? '<div class="meta"><strong>County supplements:</strong> not permitted in ' + STATE + '. Every judge at a given level earns the same state-set base.</div>'
+        : (st.countySupplements && st.countySupplements.applicable ? '<div class="meta"><strong>County supplements:</strong> yes — counties add on top of the state base. ' + (st.countySupplements.note || '') + '</div>' : '');
+      const familyLine = st.familyCourtNote
+        ? '<div class="note" style="margin-top:6px;border-left:3px solid var(--teal);padding-left:10px">' + st.familyCourtNote + '</div>'
+        : '';
+      const badge = st.status === 'verified'
+        ? '<span class="badge" style="background:rgba(60,200,170,.12);color:#3cc8aa;border-color:rgba(60,200,170,.3)">Verified · ' + (st.year || '') + '</span>'
+        : '<span class="badge" style="background:rgba(240,184,64,.12);color:#f0b840;border-color:rgba(240,184,64,.3)">Partial · ' + (st.year || '') + '</span>';
+      parts.push(`<div class="sec">
+        <h2>Judicial compensation ${badge}</h2>
+        <table class="table">
+          <thead><tr><th>Court level</th><th>Title</th><th>Base annual salary</th></tr></thead>
+          <tbody>${rows.map(r => '<tr><td>'+r[0]+'</td><td style="font-size:10.5px;color:var(--text2)">'+r[1]+'</td><td>'+r[2]+'</td></tr>').join('')}</tbody>
+        </table>
+        <div class="meta"><strong>Citation:</strong> ${st.citation || ''}${st.sourceUrl ? ' <a href="'+st.sourceUrl+'" target="_blank" rel="noopener">↗ primary source</a>' : ''}</div>
+        ${colaLine}
+        ${supplementLine}
+        ${familyLine}
+      </div>`);
+    }
   }
 
   // Appellate courts + their justices (from appeals_courts.json)

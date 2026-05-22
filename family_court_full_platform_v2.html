@@ -3,11 +3,242 @@
 <head>
 <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
 <meta name="referrer" content="no-referrer"/>
-<title>The Best Interests of Who Foundation</title>
+<title>Unsealed — Family-court accountability records</title>
+<!-- Editorial serif for headings (Playfair Display 600/700/800) — pulls the
+     visual identity away from the generic AI-dashboard aesthetic and into
+     investigative-journalism / court-records territory. Body stays in a
+     system sans for legibility. preconnect avoids the 100ms fonts.gstatic
+     handshake on first paint. -->
+<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-:root{--bg:#0a0a0d;--bg1:#111116;--bg2:#18181f;--bg3:#1e1e28;--border:rgba(255,255,255,0.07);--border2:rgba(255,255,255,0.12);--text:#e0ddd5;--text2:#9a9690;--text3:#6b6866;--red:#f09090;--redbg:#3d1010;--amber:#f0b840;--amberbg:#3a2200;--green:#80c450;--greenbg:#132010;--blue:#78aee0;--bluebg:#0c1e38;--purple:#b090e8;--purplebg:#1e1535;--teal:#50c4a8;--tealbg:#0a2018}
-body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:var(--bg);color:var(--text);font-size:13px;line-height:1.5}
+/* "Court Record" palette — warm umber backgrounds, aged-brass primary
+   accent, oxidized rust + burnt-orange semantic colors. Keeps the variable
+   NAMES the same so we don't have to refactor 1000+ var(--teal) usages —
+   they all cascade automatically. Hard-coded hex literals in Chart.js
+   configs stay (those carry semantic data meaning).
+   Original AI-default palette was --bg:#0a0a0d / --teal:#50c4a8 — the most
+   common AI-dashboard signature. Swap below pulls the identity toward
+   investigative-journalism / case-file aesthetic. */
+:root{
+  --bg:#14110b;          /* dark warm umber, tinted brown rather than blue */
+  --bg1:#1c1812;
+  --bg2:#221d15;
+  --bg3:#2a241b;
+  --border:rgba(232,224,204,0.08);
+  --border2:rgba(232,224,204,0.14);
+  --text:#ece4d2;        /* warm cream */
+  --text2:#aaa28b;
+  --text3:#75705f;
+  --red:#d77c6e;         /* rust */
+  --redbg:#3a1a16;
+  --amber:#d9a04a;       /* aged gold */
+  --amberbg:#3a2810;
+  --green:#9bb56a;       /* oxide */
+  --greenbg:#1c2818;
+  --blue:#85a8d4;        /* dusty wedgwood */
+  --bluebg:#162236;
+  --purple:#b090e8;
+  --purplebg:#1e1535;
+  --teal:#c89c4a;        /* BRASS — was teal #50c4a8. Single biggest shift. */
+  --tealbg:#2a2110;
+}
+body{font-family:-apple-system,BlinkMacSystemFont,'Inter','Segoe UI',sans-serif;background:var(--bg);color:var(--text);font-size:13px;line-height:1.55;
+  /* Subtle paper-grain via stacked radial gradients — too faint to obscure
+     readability, just breaks the flat-rectangle look of stock dashboards. */
+  background-image:
+    radial-gradient(at 12% 8%, rgba(201,161,74,0.04) 0, transparent 40%),
+    radial-gradient(at 88% 92%, rgba(133,168,212,0.03) 0, transparent 40%);
+  background-attachment: fixed;
+}
+h1, h2, h3, h4, .stitle, .form-section-title {
+  font-family:'Playfair Display','Georgia','Times New Roman',serif;
+  letter-spacing: -0.005em;
+}
+h1 { font-weight: 800; }
+h2, h3, h4 { font-weight: 700; }
+/* Tabular figures everywhere numbers appear, so columns of dollar amounts
+   and percentages line up like a docket sheet rather than a marketing page. */
+.dash-stat .ds-val, .grid .cell .val, .table td, .ticker-item strong, .hash-display,
+.cf-amt, .mv, .ssv, .brv, .mgv, .ms, td, th, .mh-meta {
+  font-variant-numeric: tabular-nums;
+}
+
+/* MASTHEAD — newspaper / docket-style. Replaces the small wordmark+tagline
+   line. Big serif wordmark, full-width rule beneath, small-caps dateline +
+   "PUBLIC RECORD" stamp in the gutter. */
+.masthead{padding:18px 1.5rem 0;margin-bottom:14px;border-bottom:1px solid var(--border)}
+.masthead-top{display:grid;grid-template-columns:1fr auto 1fr;align-items:end;gap:14px}
+.mh-wordmark{
+  font-family:'Playfair Display',Georgia,serif;
+  font-weight:800;
+  font-size:clamp(36px,6vw,68px);
+  line-height:.95;
+  letter-spacing:-0.02em;
+  color:var(--text);
+  text-align:center;
+  margin:0;
+  white-space:nowrap;
+}
+.mh-amp{color:var(--teal)}  /* the leading "U" picks up the brass accent */
+.mh-meta{
+  font-family:'Playfair Display',Georgia,serif;
+  font-style:italic;
+  font-size:11px;
+  color:var(--text3);
+  letter-spacing:.04em;
+  display:flex;align-items:center;gap:8px;
+  white-space:nowrap;overflow:hidden;
+}
+.mh-meta-l{justify-content:flex-start}
+.mh-meta-r{justify-content:flex-end}
+.mh-rule{flex:1;height:1px;background:var(--border2);min-width:20px}
+.mh-dot{color:var(--text3);font-style:normal}
+.mh-stamp{
+  font-family:'Inter',sans-serif;
+  font-style:normal;
+  font-weight:700;
+  font-size:9.5px;
+  letter-spacing:.16em;
+  color:var(--red);
+  border:1.5px solid var(--red);
+  padding:2px 7px;
+  border-radius:2px;
+  text-transform:uppercase;
+  transform:rotate(-2.5deg);
+  background:rgba(215,124,110,0.06);
+  flex-shrink:0;
+}
+.masthead-rule{height:3px;background:var(--text);margin-top:6px}
+.masthead-rule-thin{height:1px;background:var(--border2);margin-top:0}
+.mh-strap{
+  font-family:'Playfair Display',Georgia,serif;
+  font-style:italic;
+  font-size:13px;
+  color:var(--text2);
+  text-align:center;
+  margin:6px 0;
+  letter-spacing:.01em;
+}
+@media(max-width:760px){
+  .masthead-top{grid-template-columns:1fr}
+  .mh-meta{justify-content:center;font-size:10px}
+  .mh-meta-l, .mh-meta-r{order:2}
+  .mh-wordmark{order:1}
+}
+
+/* Hide the older .hdr block CSS-side if any stragglers still emit it. */
+.hdr-top .live-badge{display:none}
+
+/* Sharpen the rounded-card aesthetic — most cards drop from 8-12px to 2-3px,
+   which reads as legal-document / dossier rather than SaaS-dashboard. */
+.dash-stat, .cb, .privacy-card, .vault-box, .add-form, .rep-card, .leg-bar, .grid .cell, .cta-card, .ib { border-radius: 2px !important; }
+
+/* EDITORIAL LEAD — replaces the dashboard's stat-row-of-cards. Big serif
+   number set off from a deck (description) and a tabular line of supporting
+   figures separated by ornament marks. Reads like the lead of a longform
+   investigative piece, not a SaaS hero. */
+.lead{padding:32px 0 28px;border-bottom:1px solid var(--border)}
+.lead-kicker{
+  font-family:'Inter',sans-serif;
+  font-size:10.5px;
+  font-weight:600;
+  text-transform:uppercase;
+  letter-spacing:.18em;
+  color:var(--teal);
+  margin-bottom:14px;
+  font-variant-caps:all-small-caps;
+}
+.lead-number{
+  font-family:'Playfair Display',Georgia,serif;
+  font-weight:800;
+  font-size:clamp(80px,15vw,168px);
+  line-height:.92;
+  letter-spacing:-0.04em;
+  color:var(--text);
+  font-variant-numeric:tabular-nums;
+}
+.lead-unit{font-size:0.55em;color:var(--teal);font-weight:700;margin-left:4px;letter-spacing:0}
+.lead-deck{
+  max-width:780px;
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:18px;
+  font-style:italic;
+  font-weight:600;
+  line-height:1.45;
+  color:var(--text2);
+  margin:14px 0 0;
+  letter-spacing:-0.005em;
+}
+.lead-deck em{font-style:normal;color:var(--text);font-weight:600}
+.lead-rule{
+  display:flex;align-items:center;justify-content:center;
+  margin:24px 0 16px;
+  position:relative;
+}
+.lead-rule::before, .lead-rule::after{
+  content:'';flex:1;height:1px;background:var(--border2);
+}
+.lead-rule-mark{
+  font-family:'Playfair Display',serif;
+  color:var(--text3);
+  font-size:18px;
+  padding:0 14px;
+  font-style:italic;
+}
+.lead-stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:0;
+  border-top:1px solid var(--border);
+  border-bottom:1px solid var(--border);
+}
+.lead-stats > div{
+  padding:14px 18px;
+  border-right:1px solid var(--border);
+}
+.lead-stats > div:last-child{border-right:none}
+.lead-stats dt{
+  font-family:'Inter',sans-serif;
+  font-size:10px;
+  font-weight:600;
+  text-transform:uppercase;
+  letter-spacing:.14em;
+  color:var(--text3);
+  margin-bottom:6px;
+}
+.lead-stats dd{margin:0}
+.lead-stats .num{
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:26px;
+  font-weight:700;
+  color:var(--text);
+  font-variant-numeric:tabular-nums;
+  display:block;
+  line-height:1;
+}
+.lead-stats .num-unit{font-size:0.7em;color:var(--text2);margin-left:1px}
+.lead-stats .src{
+  font-family:'Inter',sans-serif;
+  font-size:10px;
+  color:var(--text3);
+  font-style:italic;
+  margin-top:5px;
+  display:block;
+}
+@media(max-width:760px){
+  .lead-stats{grid-template-columns:1fr 1fr}
+  .lead-stats > div:nth-child(2){border-right:none}
+  .lead-stats > div:nth-child(1), .lead-stats > div:nth-child(2){border-bottom:1px solid var(--border)}
+  .lead-deck{font-size:15px}
+}
+/* Skip-to-main link — hidden off-screen until keyboard focus. WCAG 2.4.1.
+   Keyboard users hitting Tab first land on this, can jump past the nav. */
+.skip-link{position:absolute;left:-10000px;top:8px;z-index:9999;background:var(--teal);color:#041a12;padding:8px 14px;border-radius:4px;text-decoration:none;font-weight:600;font-size:13px}
+.skip-link:focus{left:12px;outline:2px solid var(--text);outline-offset:2px}
+/* Visible focus outline — most interactive elements were relying on default
+   browser focus rings which are invisible against the dark bg on Chrome. */
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--teal);outline-offset:2px;border-radius:3px}
 .app{max-width:1300px;margin:0 auto;padding:1.5rem;position:relative;z-index:1}
 .hdr{border-bottom:1px solid var(--border);margin-bottom:.25rem;padding:.5rem 0 .5rem}
 .hdr-top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem}
@@ -522,8 +753,14 @@ select.drop:disabled{opacity:.35;cursor:not-allowed}
 .leg-bar{background:#080a0e;border-bottom:1px solid var(--border);overflow:hidden;height:26px;display:none;align-items:center;margin:0 -1.5rem}
 .leg-bar.active{display:flex}
 .leg-label{font-size:9px;color:var(--text3);letter-spacing:.1em;text-transform:uppercase;padding:0 10px 0 1.5rem;border-right:1px solid var(--border);flex-shrink:0;height:100%;display:flex;align-items:center;background:var(--bg1)}
-.leg-track{display:flex;animation:ticker-scroll 90s linear infinite;white-space:nowrap;align-items:center;gap:0}
+/* User feedback: 90s felt too fast once more bills landed in the feed — the
+   longer the content loop, the faster it visually scrolls (constant px/s).
+   Bumped to 240s; `ticker-scroll-leg` is calibrated for the legislation bar
+   only (the dashboard stats bar still uses ticker-scroll at 60s). */
+.leg-track{display:flex;animation:ticker-scroll-leg 240s linear infinite;white-space:nowrap;align-items:center;gap:0}
 .leg-track:hover{animation-play-state:paused}
+@keyframes ticker-scroll-leg{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+@media (prefers-reduced-motion: reduce){.leg-track{animation:none!important}}
 .leg-item{display:inline-flex;align-items:center;gap:6px;padding:0 22px;font-size:10px;color:var(--text2);flex-shrink:0;text-decoration:none}
 .leg-item:hover{color:var(--teal)}
 .leg-item .leg-st{font-family:'DM Mono',monospace;color:var(--text3);font-size:9px}
@@ -559,6 +796,27 @@ select.drop:disabled{opacity:.35;cursor:not-allowed}
 .ticker-item{display:inline-flex;align-items:center;gap:8px;padding:0 32px;font-size:13px;color:var(--text2);letter-spacing:.02em;flex-shrink:0}
 .ticker-item strong{color:var(--teal);font-family:'DM Mono',monospace;font-size:14px}
 .ticker-sep{color:var(--text3);font-size:11px}
+/* Visually hidden but readable by screen readers. Used for a11y-only
+   parallel content (e.g. SR version of the scrolling ticker). */
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+/* Respect users who prefer reduced motion — stop the ticker scroll for them. */
+@media (prefers-reduced-motion: reduce){.ticker-track{animation:none!important}}
+/* Keyboard-shortcuts help overlay + floating "?" button. */
+.kbd-help{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(5,7,10,.78);backdrop-filter:blur(6px);z-index:1000;padding:20px}
+.kbd-help.open{display:flex}
+.kbd-help-inner{background:var(--bg2);border:1px solid var(--border);border-radius:10px;max-width:440px;width:100%;color:var(--text)}
+.kbd-help-hdr{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:1px solid var(--border)}
+.kbd-help-hdr h3{margin:0;font-size:13px;font-weight:600;color:var(--teal);letter-spacing:.03em}
+.kbd-help-hdr .kbd-close{background:transparent;border:none;color:var(--text2);font-size:20px;cursor:pointer;padding:0 6px;line-height:1}
+.kbd-help-hdr .kbd-close:hover{color:var(--text)}
+.kbd-help-body{padding:14px 18px;font-size:12px;line-height:1.9}
+.kbd-help-body .kbd-section{margin-top:10px;font-size:10px;color:var(--text3);text-transform:uppercase;letter-spacing:.08em;border-bottom:1px dashed var(--border2);padding-bottom:4px;margin-bottom:4px}
+.kbd-help-body .kbd-row{display:flex;align-items:center;gap:8px}
+.kbd-help-body .kbd-row span{color:var(--text2);flex:1}
+.kbd-help-body kbd{display:inline-block;min-width:22px;padding:1px 7px;background:#05070a;border:1px solid var(--border2);border-radius:4px;font-family:'DM Mono',monospace;font-size:11px;color:var(--teal);text-align:center}
+#kbdHelpFab{position:fixed;bottom:14px;right:14px;width:32px;height:32px;border-radius:50%;background:var(--bg2);border:1px solid var(--border2);color:var(--text2);font-family:'DM Mono',monospace;font-size:14px;font-weight:600;cursor:pointer;opacity:.55;transition:opacity .15s,color .15s;z-index:500}
+#kbdHelpFab:hover,#kbdHelpFab:focus-visible{opacity:1;color:var(--teal);outline:none;border-color:var(--teal)}
+@media(max-width:700px){#kbdHelpFab{display:none}}
 .tagline{font-size:12px;color:var(--teal);font-style:italic;margin-bottom:3px;font-family:'DM Mono',monospace;letter-spacing:.03em}
 
 
@@ -585,9 +843,13 @@ select.drop:disabled{opacity:.35;cursor:not-allowed}
      load. Now served from our own origin so no third-party sees traffic. -->
 <script src="/lib/d3.min.js"></script>
 <script src="/lib/topojson.min.js"></script>
-<script src="court_map_module.js?v=2026042307" defer></script>
+<script src="court_map_module.js?v=2026042701" defer></script>
 </head>
 <body>
+
+<!-- Skip-to-main-content link for keyboard users and screen readers.
+     Hidden off-screen until focused. WCAG 2.4.1 compliance. -->
+<a href="#main-content" class="skip-link">Skip to main content</a>
 
 <!-- State side-panel overlay. Opens when a user clicks a state bar on any
      comparison chart. Shows everything we have for that state — headline
@@ -610,17 +872,39 @@ select.drop:disabled{opacity:.35;cursor:not-allowed}
      _initChartExpand(); clicking enlarges the chart into this modal. We
      support next/previous navigation across the sibling .cb blocks inside
      the same pane so you can scan through every chart without closing. -->
-<div class="chart-modal" id="chartExpandModal" role="dialog" aria-modal="true">
+<div class="chart-modal" id="chartExpandModal" role="dialog" aria-modal="true" aria-labelledby="cmTitle">
   <div class="cm-hdr">
     <div class="cm-title" id="cmTitle">Chart</div>
     <div class="cm-nav">
-      <button type="button" onclick="_chartExpandPrev()" title="Previous chart">← Prev</button>
-      <button type="button" onclick="_chartExpandNext()" title="Next chart">Next →</button>
-      <button type="button" class="cm-close" onclick="_chartExpandClose()" title="Close (Esc)">× Close</button>
+      <button type="button" onclick="_chartExpandPrev()" title="Previous chart (← arrow)" aria-label="Previous chart">← Prev</button>
+      <button type="button" onclick="_chartExpandNext()" title="Next chart (→ arrow)" aria-label="Next chart">Next →</button>
+      <button type="button" class="cm-close" onclick="_chartExpandClose()" title="Close (Esc)" aria-label="Close expanded chart">× Close</button>
     </div>
   </div>
   <div class="cm-body" id="cmBody"></div>
+  <div style="position:absolute;bottom:8px;left:50%;transform:translateX(-50%);font-size:10px;color:var(--text3);font-family:'DM Mono',monospace;letter-spacing:.04em;pointer-events:none" aria-hidden="true">← → navigate · Esc close</div>
 </div>
+
+<!-- Keyboard-shortcuts overlay. Triggered by "?" or the bottom-right help pill. -->
+<div id="kbdHelp" class="kbd-help" role="dialog" aria-modal="true" aria-labelledby="kbdHelpTitle" aria-hidden="true">
+  <div class="kbd-help-inner">
+    <div class="kbd-help-hdr">
+      <h3 id="kbdHelpTitle">Keyboard shortcuts</h3>
+      <button type="button" class="kbd-close" onclick="_closeKbdHelp()" aria-label="Close keyboard shortcuts">×</button>
+    </div>
+    <div class="kbd-help-body">
+      <div class="kbd-row"><kbd>?</kbd><span>Open this help panel</span></div>
+      <div class="kbd-row"><kbd>Esc</kbd><span>Close the pin card, chart modal, or this panel</span></div>
+      <div class="kbd-section">Court map</div>
+      <div class="kbd-row"><kbd>Tab</kbd><span>Move focus between pins of the active state</span></div>
+      <div class="kbd-row"><kbd>Enter</kbd> <span>or</span> <kbd>Space</kbd><span>Open the focused pin's card</span></div>
+      <div class="kbd-section">Charts</div>
+      <div class="kbd-row"><kbd>Click</kbd> <span>or</span> <kbd>Enter</kbd><span>Expand a chart to full-screen</span></div>
+      <div class="kbd-row"><kbd>←</kbd> <kbd>→</kbd><span>Navigate between charts inside the expand view</span></div>
+    </div>
+  </div>
+</div>
+<button type="button" id="kbdHelpFab" onclick="_openKbdHelp()" aria-label="Show keyboard shortcuts (press ? anywhere)" title="Keyboard shortcuts (?)">?</button>
 
 <div class="app">
 
@@ -639,10 +923,13 @@ select.drop:disabled{opacity:.35;cursor:not-allowed}
 </div>
 
 <!-- SCROLLING STATS TICKER -->
-<div class="ticker-wrap" id="statsTicker">
-  <div class="ticker-track" id="tickerTrack">
+<div class="ticker-wrap" id="statsTicker" role="region" aria-label="Live platform statistics">
+  <div class="ticker-track" id="tickerTrack" aria-hidden="true">
     <!-- Items injected by JS, duplicated for seamless loop -->
   </div>
+  <!-- Screen-reader-only static version. aria-live=polite announces updates
+       without stealing focus; the visual marquee above is hidden from AT. -->
+  <ul id="tickerSR" class="sr-only" aria-live="polite" aria-atomic="true"></ul>
 </div>
 
 <!-- Warrant canary details modal -->
@@ -671,25 +958,32 @@ select.drop:disabled{opacity:.35;cursor:not-allowed}
     <button class="wc-m-close" onclick="closeWarrantDetails()">Close</button>
   </div>
 </div>
-<div class="hdr">
-  <div class="hdr-top">
-    <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap">
-      <h1 style="margin:0"><span style="color:var(--teal)">unsealed</span> <span style="font-size:12px;color:var(--text3);font-weight:400;letter-spacing:.04em">· The Best Interests of Who Foundation</span></h1>
-      <p class="tagline" style="margin:0">In the best interest of the truth.</p>
-      <div style="display:flex;gap:6px;flex-wrap:wrap" title="CHILD — Corruption Hidden In Legal Decisions · KIDS — Keeping Integrity in Domestic Systems">
-        <span style="font-size:9px;padding:2px 6px;border-radius:3px;background:rgba(192,88,88,.1);border:1px solid rgba(192,88,88,.25);color:#c05858">CHILD</span>
-        <span style="font-size:9px;padding:2px 6px;border-radius:3px;background:rgba(88,136,200,.1);border:1px solid rgba(88,136,200,.25);color:#5088c8">KIDS</span>
-      </div>
+<!-- Newspaper masthead. Wordmark in heavy serif at scale, full-width rule
+     beneath, small-caps dateline + file-number row in the gutter. Pulls
+     the whole page identity into "broadsheet / case-file" territory and
+     out of the generic-LLM-dashboard rhythm. -->
+<header class="masthead" role="banner">
+  <div class="masthead-top">
+    <div class="mh-meta mh-meta-l" aria-hidden="true">
+      <span class="mh-rule"></span>
+      <span>Vol. I · No. 1</span>
+      <span class="mh-dot">·</span>
+      <span id="mh-date">—</span>
     </div>
-    <div style="display:flex;flex-direction:column;align-items:flex-end;gap:6px">
-      <div class="live-badge"><div class="live-dot"></div>LIVE DATA</div>
-      <!-- Canary status moved to the single prominent banner at the top of the page.
-           Previously duplicated here as a stationary header indicator. -->
+    <h1 class="mh-wordmark"><span class="mh-amp">U</span>nsealed</h1>
+    <div class="mh-meta mh-meta-r" aria-hidden="true">
+      <span id="mh-counter">— Judges of record</span>
+      <span class="mh-dot">·</span>
+      <span class="mh-stamp">PUBLIC RECORD</span>
+      <span class="mh-rule"></span>
     </div>
   </div>
-</div>
+  <div class="masthead-rule"></div>
+  <p class="mh-strap">A clearinghouse for family-court records · "In the best interest of the truth."</p>
+  <div class="masthead-rule masthead-rule-thin"></div>
+</header>
 
-<nav class="nav" id="mainTabs">
+<nav class="nav" id="mainTabs" aria-label="Primary site navigation">
   <!-- DASHBOARD first — it's the home page -->
   <div class="nav-item">
     <button class="nav-btn active" id="nav-dashboard" onclick="showTab('dashboard')">🏠 Dashboard</button>
@@ -748,6 +1042,7 @@ select.drop:disabled{opacity:.35;cursor:not-allowed}
     </div>
   </div>
 </nav>
+<main id="main-content" role="main" tabindex="-1">
 
 <!-- DASHBOARD -->
 <div class="pane active" id="pane-dashboard">
@@ -767,23 +1062,39 @@ select.drop:disabled{opacity:.35;cursor:not-allowed}
   @media(max-width:768px){.cta-grid{grid-template-columns:1fr}.dash-stat-row{grid-template-columns:1fr 1fr}}
   </style>
 
-  <!-- KEY STATS BAR -->
-  <div class="dash-stat-row" id="dashStats">
-    <div class="dash-stat"><div class="ds-val" style="color:var(--amber)">$26.7B</div><div class="ds-lbl">IV-D collections / yr (US)</div><div class="ds-sub">HHS OCSE FY2024 — all 50 states</div></div>
-    <div class="dash-stat"><div class="ds-val" style="color:var(--red)">18%</div><div class="ds-lbl">National non-primary custody avg</div><div class="ds-sub">Census SIPP 2022 (public)</div></div>
-    <div class="dash-stat"><div class="ds-val" style="color:var(--blue)">$2,182</div><div class="ds-lbl">IV-D collected per child in case / yr</div><div class="ds-sub">$26.7B ÷ 12.2M children (FY2024)</div></div>
-    <div class="dash-stat"><div class="ds-val" style="color:var(--teal)" id="ds-judges">—</div><div class="ds-lbl">Judges tracked</div><div class="ds-sub" id="ds-jurisdictions">Loading…</div></div>
-  </div>
+  <!-- LEAD — editorial broadsheet treatment instead of 4 identical
+       rectangle stat tiles. The big figure becomes the page's lead;
+       supporting figures sit on a single tabular rule beneath, separated
+       by ornament marks. Breaks the AI-default "stats-row-of-cards"
+       rhythm without losing any information. -->
+  <section class="lead" role="region" aria-label="Headline figure">
+    <div class="lead-kicker">Annual federal IV-D distribution · FY2024</div>
+    <div class="lead-number">$26.7<span class="lead-unit">B</span></div>
+    <p class="lead-deck">distributed by HHS OCSE to states in FY2024 to run the family-court enforcement machine — flowing through every contested custody case as <em>fee-paid appointments, billable continuances, ordered evaluations, and revenue-tracked support arrears.</em></p>
+    <div class="lead-rule" aria-hidden="true"><span class="lead-rule-mark">§</span></div>
+    <dl class="lead-stats" role="region" aria-label="Supporting national figures">
+      <div><dt>Non-primary custody avg</dt><dd><span class="num">18<span class="num-unit">%</span></span><span class="src">Census SIPP 2022</span></dd></div>
+      <div><dt>IV-D per child in case / yr</dt><dd><span class="num">$2,182</span><span class="src">$26.7B ÷ 12.2M kids</span></dd></div>
+      <div><dt>Judges of record</dt><dd><span class="num" id="ds-judges">—</span><span class="src" id="ds-jurisdictions">Loading…</span></dd></div>
+      <div><dt>IV-D collected, all states / yr</dt><dd><span class="num">$26.7B</span><span class="src" id="ds-judges-lbl">HHS OCSE FY2024</span></dd></div>
+    </dl>
+  </section>
 
   <!-- SECOND ROW — pattern tiles driven by submission aggregates.
        These populate as submissions accumulate. Each tile is hidden until
        it has the minimum n required for the stat to be meaningful (stated
        in ds-sub). Avoids "0%" tiles that look like a bug. -->
-  <div class="dash-stat-row" id="dashStatsRow2" style="margin-top:10px">
-    <div class="dash-stat" id="tile-scra"    style="display:none"><div class="ds-val" style="color:var(--red)"    id="ds-scra-ignored">—</div><div class="ds-lbl">SCRA stays ignored</div><div class="ds-sub" id="ds-scra-sub">Among submitted military cases</div></div>
-    <div class="dash-stat" id="tile-bah"     style="display:none"><div class="ds-val" style="color:var(--amber)"  id="ds-bah-included">—</div><div class="ds-lbl">BAH/BAS in income calc</div><div class="ds-sub" id="ds-bah-sub">Military submissions</div></div>
-    <div class="dash-stat" id="tile-hm"      style="display:none"><div class="ds-val" style="color:var(--purple)" id="ds-hm-rubber">—</div><div class="ds-lbl">Hearing-master rubber-stamp</div><div class="ds-sub" id="ds-hm-sub">Judge signed verbatim</div></div>
-    <div class="dash-stat" id="tile-ivd-withdraw" style="display:none"><div class="ds-val" style="color:var(--red)" id="ds-ivd-withdraw">—</div><div class="ds-lbl">State continued after withdrawal</div><div class="ds-sub" id="ds-ivd-sub">45 CFR 303.11(b)(6) violations</div></div>
+  <div class="dash-stat-row" id="dashStatsRow2" role="region" aria-label="Submission-derived pattern statistics" style="margin-top:10px">
+    <div class="dash-stat" id="tile-scra"    role="group" aria-labelledby="ds-scra-lbl ds-scra-ignored ds-scra-sub" style="display:none"><div class="ds-val" style="color:var(--red)"    id="ds-scra-ignored" aria-live="polite">—</div><div class="ds-lbl" id="ds-scra-lbl">SCRA stays ignored</div><div class="ds-sub" id="ds-scra-sub">Among submitted military cases</div></div>
+    <div class="dash-stat" id="tile-bah"     role="group" aria-labelledby="ds-bah-lbl ds-bah-included ds-bah-sub" style="display:none"><div class="ds-val" style="color:var(--amber)"  id="ds-bah-included" aria-live="polite">—</div><div class="ds-lbl" id="ds-bah-lbl">BAH/BAS in income calc</div><div class="ds-sub" id="ds-bah-sub">Military submissions</div></div>
+    <div class="dash-stat" id="tile-hm"      role="group" aria-labelledby="ds-hm-lbl ds-hm-rubber ds-hm-sub" style="display:none"><div class="ds-val" style="color:var(--purple)" id="ds-hm-rubber" aria-live="polite">—</div><div class="ds-lbl" id="ds-hm-lbl">Hearing-master rubber-stamp</div><div class="ds-sub" id="ds-hm-sub">Judge signed verbatim</div></div>
+    <div class="dash-stat" id="tile-ivd-withdraw" role="group" aria-labelledby="ds-ivd-lbl ds-ivd-withdraw ds-ivd-sub" style="display:none"><div class="ds-val" style="color:var(--red)" id="ds-ivd-withdraw" aria-live="polite">—</div><div class="ds-lbl" id="ds-ivd-lbl">State continued after withdrawal</div><div class="ds-sub" id="ds-ivd-sub">45 CFR 303.11(b)(6) violations</div></div>
+  </div>
+  <!-- Empty-state placeholder — swapped in by renderAggregateTiles when no
+       submission-derived tiles qualify. Prevents the row from looking like
+       missing data. -->
+  <div id="dashStatsRow2Empty" style="display:none;margin-top:10px;padding:14px 16px;background:var(--bg2);border:1px dashed var(--border2);border-radius:8px;font-size:11.5px;color:var(--text2);line-height:1.7">
+    <strong style="color:var(--teal)">Submission-derived pattern statistics will appear here</strong> once we have at least 3 cases per pattern (SCRA, BAH/BAS inclusion, hearing-master rubber-stamp, IV-D withdrawal violation). No public submissions yet — <a href="#submit" onclick="event.preventDefault();showTab('submit')" style="color:var(--teal)">yours could be the first</a>. Nothing above this row depends on submissions — the judges, jurisdictions, IV-D incentive data, and legislative tracking all come from public records.
   </div>
 
   <!-- RECENT ACTIVITY — privacy-safe feed of released submissions. Uses
@@ -825,17 +1136,24 @@ select.drop:disabled{opacity:.35;cursor:not-allowed}
   <div class="ib" style="margin-bottom:1rem;font-size:11px">
     Pattern analysis updates automatically as cases are submitted. Charts below require a minimum of 10 cases per judge and 30 for chi-square significance.
   </div>
-  <div class="two-col">
-    <div class="cb"><h3>Custody distribution vs Census benchmark</h3><canvas id="custDistChart" height="200"></canvas></div>
-    <div class="cb"><h3>Days parents separated from children</h3><canvas id="daysChart" height="200"></canvas></div>
+  <!-- Shown only when allCases is empty. Explains why the allCases-dependent
+       charts below look empty and points the user at the submission form.
+       The submission-independent charts (Gag orders, Continuances, etc.)
+       render normally in either state. -->
+  <div id="emptyCasesNotice" style="display:none;margin-bottom:1rem;padding:12px 14px;background:rgba(80,196,168,.06);border:1px dashed rgba(80,196,168,.35);border-radius:8px;font-size:11.5px;color:var(--text2);line-height:1.7">
+    <strong style="color:var(--teal)">No case submissions yet.</strong> The charts below that need submitter-reported data (custody distribution, days without children, pro se outcomes, income inflation) will populate as cases are submitted. The charts on the Financial and Judges tabs don't need submissions — they're built from public records (ACF IV-D data, judge rosters, FEC, CourtListener). <a href="#submit" onclick="event.preventDefault();showTab('submit')" style="color:var(--teal)">Your case could be the first →</a>
   </div>
   <div class="two-col">
-    <div class="cb"><h3>Gag orders per judge — annual estimate</h3><canvas id="gagChart" height="200"></canvas></div>
-    <div class="cb"><h3>Pro se vs represented — avg custody %</h3><canvas id="proseChart" height="200"></canvas></div>
+    <div class="cb"><h3>Custody distribution vs Census benchmark</h3><canvas id="custDistChart" height="200" role="img" aria-label="Bar chart comparing custody outcome distribution in family court cases to the Census benchmark of roughly equal parenting time"></canvas></div>
+    <div class="cb"><h3>Days parents separated from children</h3><canvas id="daysChart" height="200" role="img" aria-label="Chart showing average days parents are separated from their children before a final custody order is entered"></canvas></div>
   </div>
   <div class="two-col">
-    <div class="cb"><h3>Income imputed vs actual — by state</h3><canvas id="inflChart" height="200"></canvas></div>
-    <div class="cb"><h3>Continuances per case — billing signal</h3><canvas id="continuanceChart" height="200"></canvas></div>
+    <div class="cb"><h3>Gag orders per judge — annual estimate</h3><canvas id="gagChart" height="200" role="img" aria-label="Bar chart of estimated gag orders issued per judge annually"></canvas></div>
+    <div class="cb"><h3>Pro se vs represented — avg custody %</h3><canvas id="proseChart" height="200" role="img" aria-label="Chart comparing average custody percentage awarded to pro se litigants versus represented parties"></canvas></div>
+  </div>
+  <div class="two-col">
+    <div class="cb"><h3>Income imputed vs actual — by state</h3><canvas id="inflChart" height="200" role="img" aria-label="Chart comparing court-imputed income to actual earned income by state"></canvas></div>
+    <div class="cb"><h3>Continuances per case — billing signal</h3><canvas id="continuanceChart" height="200" role="img" aria-label="Chart of average continuances per case, used as an indicator of billing inflation"></canvas></div>
   </div>
 </div>
 
@@ -1067,6 +1385,10 @@ select.drop:disabled{opacity:.35;cursor:not-allowed}
 .rep-textarea{width:100%;font-size:11px;padding:8px 9px;border-radius:5px;border:1px solid var(--border);background:var(--bg2);color:var(--text);font-family:inherit;resize:vertical;min-height:80px;margin-bottom:6px}
 .rep-input:focus,.rep-select:focus,.rep-textarea:focus{outline:none;border-color:rgba(80,196,168,.4)}
 .rep-section-lbl{font-size:9px;text-transform:uppercase;letter-spacing:.08em;color:var(--text3);margin-bottom:5px}
+/* Rep-row visibility: expander button toggles these by removing the class. */
+.rep-row-hidden{display:none !important}
+/* Checkbox accent matches the teal theme. */
+#rep-contact-cards input.rep-pick{accent-color:#50c4a8}
 @media(max-width:900px){.rep-wrap{grid-template-columns:1fr}.rep-sidebar{border-right:none;border-bottom:1px solid var(--border)}}
 </style>
 
@@ -1117,6 +1439,7 @@ select.drop:disabled{opacity:.35;cursor:not-allowed}
       </select>
     </div>
 
+    <div id="rep-selected-count" style="font-size:10.5px;color:var(--text3);margin-bottom:4px;text-align:center;font-style:italic">None selected — letter will address your full delegation</div>
     <button class="rep-gen-btn" onclick="generateRepLetter()">✦ Draft letter</button>
   </div>
 
@@ -1175,7 +1498,7 @@ select.drop:disabled{opacity:.35;cursor:not-allowed}
     </div>
   </div>
   <div class="stitle">State cost comparison — median contested case</div>
-  <div class="cb"><canvas id="stateCostChart" height="200"></canvas></div>
+  <div class="cb"><canvas id="stateCostChart" height="200" role="img" aria-label="Bar chart comparing median contested family-court case cost by state"></canvas></div>
 </div>
 
 <!-- SUBMIT -->
@@ -1661,6 +1984,57 @@ select.drop:disabled{opacity:.35;cursor:not-allowed}
         <div class="fg"><label>Support reaching child (%)</label><input type="number" id="f-passthrough" placeholder="100" min="0" max="100"/></div>
       </div>
     </div>
+
+    <!-- TIME LOST TO COURT APPEARANCES
+         Converts court appearances into dollars. Different leave-types
+         have different real costs:
+           • Unpaid leave  → direct wage loss (taxable income forgone)
+           • Sick / Vacation / PTO / Personal → paycheck is fine NOW but
+             the leave bank was depleted — real opportunity cost measured
+             at current hourly rate.
+           • Remote / flex → no direct loss (but often still reduces output).
+         Employer awareness + retaliation are tracked so we can flag the
+         "punished for attending court" pattern in aggregate.  -->
+    <div class="form-section">
+      <div class="form-section-title">Time lost to court appearances</div>
+      <div class="ib" style="margin-bottom:10px;font-size:11.5px;line-height:1.65">
+        Court doesn't just cost attorney fees. Every hearing takes you off the clock.
+        Enter how many full and half days you've missed for this case and how you covered them — we'll estimate the dollar cost based on the <strong>monthly income</strong> you already entered above, and surface it in aggregate so the <em>true</em> cost of a family-court case is visible.
+        <span id="court-cost-miss-income" style="display:none;color:var(--amber);margin-left:6px">← add your monthly income first for the live calculation</span>
+      </div>
+
+      <!-- Row 1: totals -->
+      <div class="fr4">
+        <div class="fg"><label>Full-day appearances (8h)</label><input type="number" id="f-court-days-full" placeholder="0" min="0" step="1" oninput="_recalcCourtCost()"/></div>
+        <div class="fg"><label>Half-day appearances (4h)</label><input type="number" id="f-court-days-half" placeholder="0" min="0" step="1" oninput="_recalcCourtCost()"/></div>
+        <div class="fg"><label>Travel hours per appearance (one-way)</label><input type="number" id="f-court-travel-hrs" placeholder="1" min="0" step="0.25" oninput="_recalcCourtCost()" title="Gets doubled for round-trip; added to every appearance."/></div>
+        <div class="fg"><label>Hourly wage override ($)</label><input type="number" id="f-court-wage-override" placeholder="auto" min="0" step="0.01" oninput="_recalcCourtCost()" title="Leave blank to derive from monthly income (÷ 173.33 hrs). Override for tips/commission/self-employed."/></div>
+      </div>
+
+      <!-- Row 2: leave-type breakdown -->
+      <div style="font-size:10.5px;color:var(--text3);margin:8px 0 4px 0;text-transform:uppercase;letter-spacing:.04em">Of those court days, how did you cover the time away from work?</div>
+      <div class="fr4">
+        <div class="fg"><label>Unpaid leave (days)</label><input type="number" id="f-court-days-unpaid" placeholder="0" min="0" step="0.5" oninput="_recalcCourtCost()" title="Direct paycheck loss — the category courts routinely ignore."/></div>
+        <div class="fg"><label>Sick days used</label><input type="number" id="f-court-days-sick" placeholder="0" min="0" step="0.5" oninput="_recalcCourtCost()"/></div>
+        <div class="fg"><label>Vacation days used</label><input type="number" id="f-court-days-vac" placeholder="0" min="0" step="0.5" oninput="_recalcCourtCost()"/></div>
+        <div class="fg"><label>PTO / personal days used</label><input type="number" id="f-court-days-pto" placeholder="0" min="0" step="0.5" oninput="_recalcCourtCost()"/></div>
+      </div>
+      <div class="fr4">
+        <div class="fg"><label>Worked remotely / flex</label><input type="number" id="f-court-days-flex" placeholder="0" min="0" step="0.5" oninput="_recalcCourtCost()" title="Paid normally, no bank depleted — informational only."/></div>
+        <div class="fg"><label>Employer knew</label><select id="f-court-emp-known"><option value="">N/A</option><option value="yes">Yes</option><option value="no">No — used generic leave</option><option value="partial">Partial — vague reason</option></select></div>
+        <div class="fg"><label>Employer retaliated</label><select id="f-court-emp-retal"><option value="0">No</option><option value="write">Yes — written discipline</option><option value="demote">Yes — demoted / pay cut</option><option value="fire">Yes — terminated</option><option value="pressure">Yes — pressured to settle</option></select></div>
+        <div class="fg"><label>Missed medical / other appts because of court?</label><select id="f-court-cascades"><option value="0">No</option><option value="1">Yes — 1-2 times</option><option value="2">Yes — routinely</option></select></div>
+      </div>
+
+      <!-- Live calculator output -->
+      <div id="court-cost-summary" style="margin-top:10px;padding:12px 14px;background:var(--bg2);border:1px dashed var(--border2);border-radius:6px;font-size:11.5px;color:var(--text2);line-height:1.7;display:none">
+        <div style="font-weight:600;color:var(--teal);margin-bottom:6px">Estimated total cost of court attendance</div>
+        <div id="court-cost-rows"></div>
+        <div id="court-cost-total" style="margin-top:6px;padding-top:6px;border-top:1px solid var(--border);font-weight:600"></div>
+        <div id="court-cost-note" style="font-size:10px;color:var(--text3);margin-top:6px;font-style:italic"></div>
+      </div>
+    </div>
+
     <div class="form-section">
       <div class="form-section-title">Enforcement, orders, gag orders</div>
       <div class="fr4">
@@ -1740,6 +2114,12 @@ select.drop:disabled{opacity:.35;cursor:not-allowed}
         <div class="fg"><label>How many substantiated?</label><input type="number" id="f-false-found" placeholder="0"/></div>
         <div class="fg"><label>CPS investigations</label><select id="f-cps"><option value="0">None</option><option value="1">1</option><option value="2">2</option><option value="3">3+</option></select></div>
         <div class="fg"><label>CPS outcomes</label><select id="f-cps-outcome"><option value="">N/A</option><option value="unfounded">All unfounded</option><option value="mixed">Some founded</option><option value="founded">All founded</option></select></div>
+      </div>
+      <div class="fr4">
+        <div class="fg"><label>Drug-use accusation?</label><select id="f-drug-acc"><option value="">None</option><option value="alleged">Alleged — no evidence</option><option value="test-neg">Alleged — tests returned negative</option><option value="test-mixed">Alleged — mixed test results</option><option value="test-pos">Alleged — positive test</option><option value="documented-false">Documented as false</option></select></div>
+        <div class="fg" data-gate="f-drug-acc" data-gate-when="alleged,test-neg,test-mixed,test-pos,documented-false"><label>Who raised the drug accusation?</label><select id="f-drug-acc-by"><option value="">Select...</option><option value="opposing">Opposing party</option><option value="cps">CPS / state</option><option value="gal">GAL / custody evaluator</option><option value="judge">Judge sua sponte</option><option value="third-party">Third party (family, neighbor)</option></select></div>
+        <div class="fg"><label>Alcohol-abuse accusation?</label><select id="f-alc-acc"><option value="">None</option><option value="alleged">Alleged — no evidence</option><option value="test-neg">Alleged — tests returned negative (e.g. SoberLink, PEth, EtG)</option><option value="test-mixed">Alleged — mixed test results</option><option value="test-pos">Alleged — positive test</option><option value="documented-false">Documented as false</option></select></div>
+        <div class="fg" data-gate="f-alc-acc" data-gate-when="alleged,test-neg,test-mixed,test-pos,documented-false"><label>Who raised the alcohol accusation?</label><select id="f-alc-acc-by"><option value="">Select...</option><option value="opposing">Opposing party</option><option value="cps">CPS / state</option><option value="gal">GAL / custody evaluator</option><option value="judge">Judge sua sponte</option><option value="third-party">Third party</option></select></div>
       </div>
       <div class="fr4">
         <div class="fg"><label>Drug testing ordered?</label><select id="f-drug-test"><option value="0">No</option><option value="1">Yes — once</option><option value="2">Yes — ongoing</option></select></div>
@@ -2156,8 +2536,8 @@ select.drop:disabled{opacity:.35;cursor:not-allowed}
   <div class="ib">Appeals expose judicial error rates and the financial barrier to correcting them. Transcripts alone run $1,800–$5,200. The system is designed to make error correction prohibitively expensive for average families.</div>
   <div class="metrics" id="appealMetrics"></div>
   <div class="two-col">
-    <div class="cb"><h3>Outcomes</h3><canvas id="aoChart" height="200"></canvas></div>
-    <div class="cb"><h3>Average cost by component</h3><canvas id="acChart" height="200"></canvas></div>
+    <div class="cb"><h3>Outcomes</h3><canvas id="aoChart" height="200" role="img" aria-label="Chart of ancillary-order outcomes — frequency of different orders issued in contested cases"></canvas></div>
+    <div class="cb"><h3>Average cost by component</h3><canvas id="acChart" height="200" role="img" aria-label="Chart showing average case cost broken down by component (attorney fees, evaluations, experts, etc.)"></canvas></div>
   </div>
   <div id="appealList"></div>
   <div class="stitle">Submit an appeal record</div>
@@ -2204,8 +2584,8 @@ select.drop:disabled{opacity:.35;cursor:not-allowed}
   </div>
   <div style="margin-bottom:1rem;line-height:2.4" id="networkViz"></div>
   <div class="two-col">
-    <div class="cb"><h3>AFCC judges — appointment rates per case type</h3><canvas id="afccJudgeChart" height="230"></canvas></div>
-    <div class="cb"><h3>AFCC vs non-AFCC appointees — % recommending mother primary</h3><canvas id="afccBiasChart" height="230"></canvas></div>
+    <div class="cb"><h3>AFCC judges — appointment rates per case type</h3><canvas id="afccJudgeChart" height="230" role="img" aria-label="Chart of appointment rates of AFCC-affiliated judges across different family-court case types"></canvas></div>
+    <div class="cb"><h3>AFCC vs non-AFCC appointees — % recommending mother primary</h3><canvas id="afccBiasChart" height="230" role="img" aria-label="Chart comparing the percentage of AFCC-affiliated versus non-AFCC appointees recommending the mother as primary custodial parent"></canvas></div>
   </div>
 </div>
 
@@ -2213,6 +2593,11 @@ select.drop:disabled{opacity:.35;cursor:not-allowed}
 <div class="pane" id="pane-elections">
   <div class="ib amber">In 39 states, at least some family-court judges are selected by election. Their campaign donors are often the same attorneys who appear in their courtrooms. Vote-them-out is the single most direct accountability tool available in those states.</div>
   <div class="metrics" id="electionMetrics"></div>
+
+  <!-- "Who funds the status quo" moved to the top — this is an evergreen
+       data block that renders on every tab visit regardless of any filter. -->
+  <div class="stitle">Lobbying money — who funds the status quo</div>
+  <div id="lobbyTable" style="margin-bottom:1rem"></div>
 
   <div class="stitle">Generate a voter guide for your county</div>
   <div class="add-form">
@@ -2223,9 +2608,6 @@ select.drop:disabled{opacity:.35;cursor:not-allowed}
     <button class="btn amber" onclick="generateVoterGuide()">Generate voter guide</button>
     <div id="voterGuideOutput" style="margin-top:1rem"></div>
   </div>
-
-  <div class="stitle">Lobbying money — who funds the status quo</div>
-  <div id="lobbyTable" style="margin-bottom:1rem"></div>
 
   <div class="stitle">How judges are selected, by state</div>
   <div id="electionsMethodTable" style="margin-bottom:1rem"></div>
@@ -2258,6 +2640,11 @@ select.drop:disabled{opacity:.35;cursor:not-allowed}
   <div class="metrics" id="legMetrics"></div>
   <div class="controls">
     <label>Level:</label><select id="leg-level" onchange="filterLeg()"><option value="">All</option><option value="federal">Federal</option><option value="state">State</option></select>
+    <!-- State picker — only visible when Level = State. Options are populated
+         from the actual feed in filterLeg() so we only show states that
+         currently have bills. -->
+    <label id="leg-state-label" style="display:none">State:</label>
+    <select id="leg-state" onchange="filterLeg()" style="display:none"><option value="">All states</option></select>
     <label>Status:</label><select id="leg-status" onchange="filterLeg()"><option value="">All</option><option value="active">Active</option><option value="committee">In committee</option><option value="dead">Dead/failed</option></select>
   </div>
   <div id="legCards"></div>
@@ -2269,14 +2656,14 @@ select.drop:disabled{opacity:.35;cursor:not-allowed}
   <div class="metrics" id="childMetrics"></div>
   <div class="three-col" id="childImpactStats"></div>
   <div class="two-col">
-    <div class="cb"><h3>Children's stated preference vs court order</h3><canvas id="prefChart" height="200"></canvas></div>
-    <div class="cb"><h3>Days parents separated from children — before any order</h3><canvas id="sepDaysChart" height="200"></canvas></div>
+    <div class="cb"><h3>Children's stated preference vs court order</h3><canvas id="prefChart" height="200" role="img" aria-label="Chart comparing children's stated custodial preference to the custody arrangement ordered by the court"></canvas></div>
+    <div class="cb"><h3>Days parents separated from children — before any order</h3><canvas id="sepDaysChart" height="200" role="img" aria-label="Chart showing how many days elapse between filing and any custody order being entered"></canvas></div>
   </div>
   <div class="two-col">
-    <div class="cb"><h3>Primary reason for separation from children</h3><canvas id="sepReasonChart" height="200"></canvas></div>
+    <div class="cb"><h3>Primary reason for separation from children</h3><canvas id="sepReasonChart" height="200" role="img" aria-label="Chart showing the distribution of primary reasons reported for separation from children"></canvas></div>
     <div class="cb"><h3>Foster care pipeline — CPS to adoption with federal revenue</h3><div id="fosterPipeline" style="padding:8px"></div></div>
   </div>
-  <div class="cb" style="margin-bottom:1rem"><h3>Average days without children — by state</h3><canvas id="daysByStateChart" height="170"></canvas></div>
+  <div class="cb" style="margin-bottom:1rem"><h3>Average days without children — by state</h3><canvas id="daysByStateChart" height="170" role="img" aria-label="Bar chart of average days parents spend without their children, grouped by state"></canvas></div>
   <div class="stitle">Adult children submission — were you a child in a contested custody case?</div>
   <div class="ib" style="font-size:11px">Your voice is the most powerful data on this platform. Courts dismiss parent concerns as self-interested. They cannot dismiss the voices of the children those proceedings affected. Same zero-knowledge architecture — your identity is never collected.</div>
   <div class="add-form">
@@ -2307,14 +2694,14 @@ select.drop:disabled{opacity:.35;cursor:not-allowed}
   <div class="ib red">The financial architecture of family court is structural. Every professional is paid per appointment. Every continuance is a billing event. Every order is a revenue node. This section maps total extraction per family.</div>
   <div class="metrics" id="finMetrics"></div>
   <div class="two-col">
-    <div class="cb"><h3 id="incomeChartTitle">IV-D collections distributed by state — top 20</h3><canvas id="incomeChart" height="220"></canvas></div>
-    <div class="cb"><h3 id="supportPctChartTitle">Arrears owed by state — top 20</h3><canvas id="supportPctChart" height="220"></canvas></div>
+    <div class="cb"><h3 id="incomeChartTitle">IV-D collections distributed by state — top 20</h3><canvas id="incomeChart" height="220" role="img" aria-label="Bar chart of the top 20 states ranked by total IV-D child-support collections distributed"></canvas></div>
+    <div class="cb"><h3 id="supportPctChartTitle">Arrears owed by state — top 20</h3><canvas id="supportPctChart" height="220" role="img" aria-label="Bar chart of the top 20 states ranked by total child-support arrears owed"></canvas></div>
   </div>
   <div class="two-col">
-    <div class="cb"><h3 id="inkindChartTitle">National IV-D money flow — admin spend vs collections, 8 fiscal years</h3><canvas id="inkindChart" height="200"></canvas></div>
-    <div class="cb"><h3 id="arrearsChartTitle">Current-support distributed vs arrears backlog</h3><canvas id="arrearsChart" height="200"></canvas></div>
+    <div class="cb"><h3 id="inkindChartTitle">National IV-D money flow — admin spend vs collections, 8 fiscal years</h3><canvas id="inkindChart" height="200" role="img" aria-label="Time series chart of national IV-D administrative expenditures versus total collections over eight fiscal years"></canvas></div>
+    <div class="cb"><h3 id="arrearsChartTitle">Current-support distributed vs arrears backlog</h3><canvas id="arrearsChart" height="200" role="img" aria-label="Chart comparing current-support dollars distributed to the total arrears backlog"></canvas></div>
   </div>
-  <div class="cb" style="margin-bottom:1rem"><h3 id="totalCostChartTitle">Federal incentive pool estimate by state — top 15</h3><canvas id="totalCostChart" height="200"></canvas></div>
+  <div class="cb" style="margin-bottom:1rem"><h3 id="totalCostChartTitle">Federal incentive pool estimate by state — top 15</h3><canvas id="totalCostChart" height="200" role="img" aria-label="Bar chart of the top 15 states by estimated federal IV-D incentive pool share"></canvas></div>
   <div class="metrics" id="enfMetrics"></div>
 
   <!-- Bonus / incentive compensation explainer. Federal IV-D incentive money
@@ -2407,15 +2794,25 @@ select.drop:disabled{opacity:.35;cursor:not-allowed}
   </div>
 
   <div class="two-col">
-    <div class="cb"><h3>IV-D measure #3 — Current Support Collection Rate</h3><canvas id="stateEquityChart" height="280"></canvas></div>
-    <div class="cb"><h3>IV-D measure #4 — Arrears Collection (cases paying / cases with arrears)</h3><canvas id="stateInflChart" height="280"></canvas></div>
+    <div class="cb"><h3>IV-D measure #3 — Current Support Collection Rate</h3><canvas id="stateEquityChart" height="280" role="img" aria-label="State-by-state bar chart of IV-D current-support collection rate with federal incentive threshold bands"></canvas></div>
+    <div class="cb"><h3>IV-D measure #4 — Arrears Collection (cases paying / cases with arrears)</h3><canvas id="stateInflChart" height="280" role="img" aria-label="State-by-state bar chart of IV-D arrears collection rate with federal incentive threshold bands"></canvas></div>
   </div>
   <div class="two-col">
-    <div class="cb"><h3>IV-D measure #1 — Paternity Establishment %</h3><canvas id="statePepChart" height="280"></canvas></div>
-    <div class="cb"><h3>IV-D measure #2 — Support Order Establishment %</h3><canvas id="stateOrderChart" height="280"></canvas></div>
+    <div class="cb"><h3>IV-D measure #1 — Paternity Establishment %</h3><canvas id="statePepChart" height="280" role="img" aria-label="State-by-state bar chart of IV-D paternity establishment percentage with federal incentive threshold bands"></canvas></div>
+    <div class="cb"><h3>IV-D measure #2 — Support Order Establishment %</h3><canvas id="stateOrderChart" height="280" role="img" aria-label="State-by-state bar chart of IV-D support order establishment percentage with federal incentive threshold bands"></canvas></div>
   </div>
   <div class="two-col">
-    <div class="cb" style="grid-column:span 2"><h3>IV-D measure #5 — Cost-Effectiveness Ratio ($ collected per $1 spent)</h3><canvas id="stateCostEffChart" height="280"></canvas></div>
+    <div class="cb" style="grid-column:span 2"><h3>IV-D measure #5 — Cost-Effectiveness Ratio ($ collected per $1 spent)</h3><canvas id="stateCostEffChart" height="280" role="img" aria-label="State-by-state bar chart of IV-D cost-effectiveness ratio — dollars collected per dollar of program spending, with federal incentive threshold bands"></canvas></div>
+  </div>
+  <!-- Custody share by state — Census P60 (where published) overlaid with
+       submission-derived figures. Where both exist for a state, both bars
+       sit side-by-side for visual comparison. -->
+  <div class="two-col">
+    <div class="cb" style="grid-column:span 2">
+      <h3>Custodial-mother share by state — Census P60 vs submission-derived</h3>
+      <canvas id="custodyShareChart" height="280" role="img" aria-label="Bar chart comparing custodial-mother percentage by state from Census P60 versus aggregated platform submissions"></canvas>
+      <div id="custodyShareNote" style="font-size:10.5px;color:var(--text3);line-height:1.6;margin-top:8px;font-style:italic"></div>
+    </div>
   </div>
   <div class="stitle">OCSE / ACF multi-year fraud indicators</div>
   <div id="acfDisclaimer" style="font-size:10.5px;color:var(--text3);line-height:1.7;padding:10px 12px;background:var(--bg3);border:1px dashed var(--border2);border-radius:6px;margin-bottom:12px"></div>
@@ -2435,31 +2832,54 @@ select.drop:disabled{opacity:.35;cursor:not-allowed}
 
 <!-- EVIDENCE VAULT -->
 <div class="pane" id="pane-evidence">
-  <div class="ib teal">Cryptographically timestamp your documents without uploading them. Your file never leaves your device — only its mathematical fingerprint is recorded permanently on the Arweave blockchain. Use this to prove a document existed and was unaltered at a specific date.</div>
+  <div class="ib teal">Compute a cryptographic fingerprint (SHA-256) of any document — entirely in your browser. The file never leaves your device. Save or email the resulting <strong>proof bundle</strong> to preserve a record of the document's exact byte-for-byte content at a specific moment. Later, anyone can re-hash the same file and confirm it matches the record.</div>
   <div class="vault-box">
-    <div style="font-size:13px;font-weight:500;color:var(--teal);margin-bottom:.75rem">Document Timestamping — Blockchain Proof of Existence</div>
-    <p style="font-size:11px;color:var(--text2);line-height:1.7;margin-bottom:1rem">Select any document from your case. We compute its cryptographic hash (SHA-256) in your browser. The hash is published to the Arweave blockchain — creating a permanent, tamper-proof timestamp. If anyone later claims the document was altered, this record proves it was not. <strong>Your document never leaves your device.</strong></p>
+    <div style="font-size:13px;font-weight:500;color:var(--teal);margin-bottom:.75rem">Document Fingerprinting — local SHA-256 proof</div>
+    <p style="font-size:11px;color:var(--text2);line-height:1.7;margin-bottom:1rem">Pick any document. We compute its SHA-256 hash in-browser using the Web Crypto API — <strong>nothing is uploaded</strong>. A proof bundle containing the hash, filename, size, and the moment you generated it becomes a portable record you can email to yourself, your attorney, or a notary. If the document is altered, the hash will differ — re-running the hash later proves the bytes changed. The strength of the timestamp comes from where you preserve the bundle (email headers, a court filing, a lawyer's file) — not from this website.</p>
     <div class="fg"><label>Select document (stays on your device)</label><input type="file" id="vaultFile" onchange="processVaultFile()" style="font-size:11px;color:var(--text2)"/></div>
     <div id="vaultResult" style="display:none">
       <div style="font-size:11px;font-weight:500;color:var(--text2);margin-bottom:6px">Document fingerprint (SHA-256 hash)</div>
       <div class="hash-display" id="vaultHash"></div>
-      <div style="font-size:11px;color:var(--text2);margin-bottom:.75rem">Timestamp: <span id="vaultTimestamp" style="color:var(--teal);font-family:monospace"></span></div>
-      <div class="ib teal" style="font-size:11px;margin-bottom:.75rem">Simulated blockchain timestamp. In production, this hash is published to Arweave — cost: fractions of a cent. The Arweave transaction ID becomes your permanent proof-of-existence receipt. No court can dispute a blockchain timestamp.</div>
+      <div style="font-size:11px;color:var(--text2);margin-bottom:.75rem">Computed at: <span id="vaultTimestamp" style="color:var(--teal);font-family:monospace"></span></div>
+      <div class="ib teal" style="font-size:11px;margin-bottom:.75rem"><strong>How to make this timestamp count:</strong> Either anchor the hash to the Bitcoin blockchain via OpenTimestamps below (free, trustless) <em>or</em> download the proof bundle and email it to yourself, your attorney, or a third-party notary service. The receiving email provider's server logs the arrival time. Either approach establishes a strong "exists-no-later-than" timestamp.</div>
       <div class="fg"><label>Add document description (optional — helps you identify it later)</label><input type="text" id="vaultDesc" placeholder="2023-03-15 Income imputation order"/></div>
-      <button class="btn teal" onclick="saveVaultEntry()">Save timestamp receipt</button>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <button class="btn teal" onclick="saveVaultEntry()">Save to this browser's vault</button>
+        <button class="btn" onclick="downloadVaultBundle()" title="Download a portable JSON proof bundle you can email or archive">Download proof bundle (.json)</button>
+        <button class="btn" id="vaultOtsBtn" onclick="anchorVaultOTS()" title="Submit this hash to OpenTimestamps — it will be published on the Bitcoin blockchain within 6–24 hours">⛓ Anchor to Bitcoin (OpenTimestamps)</button>
+      </div>
+      <div id="vaultOtsResult" style="display:none;margin-top:10px"></div>
     </div>
   </div>
-  <div class="stitle">Your timestamped documents</div>
+  <div class="stitle">Your saved document fingerprints</div>
+  <div style="font-size:10.5px;color:var(--text3);line-height:1.6;margin-bottom:10px;padding:8px 10px;background:var(--bg3);border:1px dashed var(--border2);border-radius:5px"><strong>Storage:</strong> Entries here are stored only in this browser's local storage. Clearing browser data will erase them. For durable records, always <strong>download the proof bundle</strong> and email or archive it.</div>
   <div id="vaultEntries"></div>
-  <div class="stitle">What this protects against</div>
+
+  <div class="stitle">Verify a file against a saved hash</div>
+  <div class="vault-box">
+    <div style="font-size:11px;color:var(--text2);line-height:1.7;margin-bottom:.75rem">Already have a proof bundle (from yourself or someone else)? Upload the document and paste the original hash — we'll tell you whether the file matches byte-for-byte.</div>
+    <div class="fg"><label>File to check</label><input type="file" id="vaultVerifyFile" style="font-size:11px;color:var(--text2)"/></div>
+    <div class="fg"><label>Original SHA-256 hash <span style="color:var(--text3);font-weight:400;font-size:10.5px">— or load from a proof bundle</span></label><input type="text" id="vaultVerifyHash" placeholder="a1b2c3…" style="font-family:'DM Mono',monospace;font-size:11px"/></div>
+    <div class="fg"><label>Proof bundle (.json) — auto-fills the hash above</label><input type="file" id="vaultVerifyBundle" accept="application/json,.json" onchange="_loadVaultVerifyBundle()" style="font-size:11px;color:var(--text2)"/></div>
+    <button class="btn teal" onclick="verifyVaultFile()">Check match</button>
+    <div id="vaultVerifyResult" style="margin-top:10px;display:none"></div>
+  </div>
+
+  <div class="stitle">What this actually protects against (and what it doesn't)</div>
   <div class="privacy-card">
-    <h3 style="color:var(--teal)">Common scenarios where blockchain timestamps matter</h3>
+    <h3 style="color:var(--teal)">Genuine use cases</h3>
     <ul>
-      <li><strong>Income documentation:</strong> Timestamp your pay stubs and W-2s immediately. If a court later imputes a different income, your timestamped documents prove what you actually earned at that date.</li>
-      <li><strong>Court orders:</strong> Timestamp every order you receive immediately. If an order is later claimed to have been modified, your timestamp proves the original text.</li>
-      <li><strong>Communications:</strong> Timestamp screenshots of texts and emails while they are fresh. Establishes they were not altered before submission.</li>
-      <li><strong>CPS reports:</strong> If you receive an unfounded CPS report, timestamp it immediately. Creates an immutable record that the investigation was closed without findings.</li>
-      <li><strong>Financial records:</strong> Timestamp bank statements, credit card records, and receipts showing your actual spending on children — proving in-kind contributions courts routinely ignore.</li>
+      <li><strong>Tampering detection:</strong> If anyone modifies a document even by a single byte, its SHA-256 will differ. A preserved earlier hash proves the change occurred.</li>
+      <li><strong>Income documentation:</strong> Hash pay stubs + W-2s when you receive them and email yourself the bundle. If a court later imputes a different income, the archived email shows the documents were in your possession and unchanged as of the email's server-stamped arrival date.</li>
+      <li><strong>Court orders:</strong> Hash every order you receive. If an order is later claimed to have been amended, the archived hash proves the original text was different.</li>
+      <li><strong>Screenshots of communications:</strong> Hash texts / emails while fresh, then email the bundle to a fixed address. The email headers become a third-party time witness.</li>
+      <li><strong>CPS reports:</strong> Hash received copies immediately. Creates a record that fixes the document's state at the moment it was generated.</li>
+    </ul>
+    <h3 style="color:var(--amber);margin-top:14px">What this does <strong>NOT</strong> do</h3>
+    <ul style="color:var(--text2)">
+      <li><strong>It does not prove a document is authentic.</strong> SHA-256 proves the bytes haven't changed — not that the document itself is real, unforged, or legally valid.</li>
+      <li><strong>It does not create a legally admissible timestamp on its own.</strong> The timestamp you see above is generated by your own browser's clock. To establish a credible date, you must preserve the proof bundle somewhere an adversary can't alter — typically your own email inbox (the provider's server-side arrival time becomes the witness), a certified-mail envelope, or a notary.</li>
+      <li><strong>Automatic blockchain anchoring is opt-in.</strong> Nothing leaves your browser unless you click <em>Anchor to Bitcoin</em> — that button submits only the hash (never the file contents) to public OpenTimestamps calendar servers, which aggregate the hash into a Merkle root that gets published to Bitcoin within 6–24 hours. Without clicking it, no network request is made and the timestamp is purely local.</li>
     </ul>
   </div>
 </div>
@@ -2757,7 +3177,10 @@ let JURISDICTIONS = [];  // all jurisdictions (populated + pending) for state/co
 
 async function loadJudgesFromJSON() {
   try {
-    const r = await fetch('judges_verified.json');
+    // cache:'no-cache' forces ETag revalidation on every page load so new
+    // judge rolls land without requiring a hard refresh. Server sends 304 if
+    // unchanged, so this is cheap when nothing's new.
+    const r = await fetch('judges_verified.json', {cache:'no-cache'});
     if (!r.ok) throw new Error('HTTP ' + r.status);
     const db = await r.json();
 
@@ -2862,10 +3285,75 @@ async function loadJudgesFromJSON() {
     if (typeof updateAll    === 'function') updateAll();
     const pendingJx = JURISDICTIONS.filter(jx => jx.status === 'pending').length;
     console.log(`Unsealed: loaded ${JUDGES.length} judges across ${JURISDICTIONS.length} jurisdictions (${pendingJx} pending).`);
+    // Deep-link support: #judges?state=X&county=Y pre-populates the filters
+    // and switches to the Judges tab. Used by /state.html row click-through.
+    _applyDeepLink();
   } catch(e) {
     console.warn('Could not load judges_verified.json:', e.message);
   }
 }
+
+// Parse location.hash for deep-link params. Supported forms:
+//   #judges?judge=j_id            — open a specific judge's detail
+//   #judges?state=X&county=Y      — filter by state + county
+//   #judges?state=X               — filter by state
+//   #courtmap                     — switch to map tab
+//   #<tabname>                    — switch to any tab
+// Used by state.html county rows AND by the court map pin-card judge clicks.
+function _applyDeepLink() {
+  try {
+    var hash = (window.location.hash || '').replace(/^#/, '');
+    if (!hash) return;
+    var qIdx = hash.indexOf('?');
+    var tab  = qIdx >= 0 ? hash.slice(0, qIdx) : hash;
+    var qs   = qIdx >= 0 ? hash.slice(qIdx + 1) : '';
+    var params = {};
+    qs.split('&').forEach(function(kv) {
+      if (!kv) return;
+      var eq = kv.indexOf('=');
+      var k = decodeURIComponent(eq >= 0 ? kv.slice(0, eq) : kv);
+      var v = decodeURIComponent(eq >= 0 ? kv.slice(eq + 1) : '');
+      params[k] = v;
+    });
+    if (tab === 'judges') {
+      if (typeof showTab === 'function') showTab('judges');
+      // Specific judge requested — open that detail directly.
+      if (params.judge) {
+        setTimeout(function() {
+          var exists = (typeof JUDGES !== 'undefined') && JUDGES.some(function(j){return j.id === params.judge;});
+          if (exists && typeof selJudge === 'function') {
+            selJudge(params.judge);
+          } else {
+            console.warn('Deep-link judge not found in roster:', params.judge);
+          }
+        }, 120);
+        return;
+      }
+      // Otherwise state/county filter deep-link.
+      var stateEl = document.getElementById('j-state');
+      if (stateEl && params.state) {
+        stateEl.value = params.state;
+        if (typeof onJStateChange === 'function') onJStateChange();
+      }
+      setTimeout(function() {
+        var countyEl = document.getElementById('j-county');
+        if (countyEl && params.county) {
+          countyEl.value = params.county;
+          if (typeof filterJudges === 'function') filterJudges();
+        }
+      }, 80);
+    } else if (tab === 'courtmap' && typeof showTab === 'function') {
+      showTab('courtmap');
+    } else if (tab && typeof showTab === 'function') {
+      showTab(tab);
+    }
+  } catch(e) { console.warn('deep-link parse failed:', e); }
+}
+// Expose for same-page re-fire (map pin click re-sets the hash to the same
+// value, which normally doesn't trigger hashchange). Call directly.
+window._applyDeepLink = _applyDeepLink;
+// Also listen for hashchange so back/forward navigation and external links work.
+window.addEventListener('hashchange', function(){ _applyDeepLink(); });
 
 const ATTORNEYS = []; /* stripped — load from judges_verified.json via API */
 
@@ -2951,7 +3439,7 @@ let netDrawn=false,apDrawn=false;
 async function loadData(){
   // Try to load from server first
   try {
-    const r = await fetch('/api_submit.php', {method:'GET', headers:{'Content-Type':'application/json'}});
+    const r = await fetch('/api_submit.php', {method:'GET', cache:'no-store', headers:{'Content-Type':'application/json'}});
     if (r.ok) {
       const d = await r.json();
       // Expose the pending (not-yet-released) count so the UI can show
@@ -3126,14 +3614,23 @@ function _chartExpandOpen(id){
     _expandIdx = 0;
   }
   _chartExpandRender();
-  document.getElementById('chartExpandModal').classList.add('open');
+  const modal = document.getElementById('chartExpandModal');
+  modal.classList.add('open');
   document.body.style.overflow = 'hidden';
+  // Remember where focus was so we can restore it on close — a11y basic.
+  _chartExpandPrevFocus = document.activeElement;
+  // Move focus into the modal so keyboard arrow/Esc shortcuts work without a manual click first.
+  try { modal.querySelector('.cm-close')?.focus({preventScroll:true}); } catch(e){}
 }
+let _chartExpandPrevFocus = null;
 function _chartExpandClose(){
   document.getElementById('chartExpandModal').classList.remove('open');
   document.body.style.overflow = '';
   try { if (_expandChart) { _expandChart.destroy(); _expandChart = null; } } catch(e){}
   document.getElementById('cmBody').innerHTML = '';
+  // Restore focus so keyboard users don't lose their place.
+  try { _chartExpandPrevFocus && _chartExpandPrevFocus.focus && _chartExpandPrevFocus.focus({preventScroll:true}); } catch(e){}
+  _chartExpandPrevFocus = null;
 }
 function _chartExpandPrev(){ if (_expandIdx > 0) { _expandIdx--; _chartExpandRender(); } }
 function _chartExpandNext(){ if (_expandIdx < _expandList.length - 1) { _expandIdx++; _chartExpandRender(); } }
@@ -3149,7 +3646,9 @@ function _chartExpandRender(){
   // Destroy prior expanded chart and rebuild
   try { if (_expandChart) _expandChart.destroy(); } catch(e){}
   const body = document.getElementById('cmBody');
-  body.innerHTML = '<canvas id="cmCanvas" style="width:100%;height:100%"></canvas>';
+  // Forward aria-label from source canvas so screen readers get the description in the expanded view too
+  const ariaLbl = (orig && orig.getAttribute('aria-label')) || hdr || t || 'Chart';
+  body.innerHTML = '<canvas id="cmCanvas" role="img" aria-label="'+ariaLbl.replace(/"/g,'&quot;')+'" style="width:100%;height:100%"></canvas>';
   // Clone cfg so we can tweak fonts for full-size display
   const big = JSON.parse(JSON.stringify(cfg));
   big.options = big.options || {};
@@ -3172,6 +3671,34 @@ document.addEventListener('keydown', function(ev){
   if (ev.key === 'Escape') _chartExpandClose();
   else if (ev.key === 'ArrowLeft') _chartExpandPrev();
   else if (ev.key === 'ArrowRight') _chartExpandNext();
+});
+
+// "?" anywhere opens the keyboard-shortcuts help overlay. Escape closes.
+// Gated off input/textarea/contenteditable so typing "?" in a form field
+// doesn't trigger it.
+function _openKbdHelp(){
+  var el = document.getElementById('kbdHelp');
+  if (!el) return;
+  el.classList.add('open');
+  el.setAttribute('aria-hidden','false');
+  try { el.querySelector('.kbd-close')?.focus({preventScroll:true}); } catch(e){}
+}
+function _closeKbdHelp(){
+  var el = document.getElementById('kbdHelp');
+  if (!el) return;
+  el.classList.remove('open');
+  el.setAttribute('aria-hidden','true');
+}
+document.addEventListener('keydown', function(ev){
+  var t = ev.target;
+  var isEditable = t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable);
+  if (!isEditable && (ev.key === '?' || (ev.key === '/' && ev.shiftKey))) {
+    ev.preventDefault();
+    _openKbdHelp();
+  } else if (ev.key === 'Escape' && document.getElementById('kbdHelp')?.classList.contains('open')) {
+    ev.preventDefault();
+    _closeKbdHelp();
+  }
 });
 
 // Threshold-BANDS plugin. Draws colored shaded regions between threshold
@@ -3271,6 +3798,54 @@ const ThresholdLinesPlugin = {
 };
 try { if (typeof Chart !== 'undefined' && Chart.register) Chart.register(ThresholdLinesPlugin); } catch(e) {}
 
+// Color-blind-safe cue: draws the IV-D tier earned (e.g. "100", "80", "0")
+// as small text above each bar. Color-blind users who can't reliably tell
+// red-orange-gold-lime-teal apart still get an unambiguous numeric tier.
+// Attach via `options.plugins.tierLabels = { compute: v => '80' }`.
+// IMPORTANT: the value MUST be an object with a `compute` function, not a
+// bare function. Chart.js v3+ treats any bare function on options.plugins.*
+// as a "scriptable option" and invokes it with a context object, which
+// throws "Cannot convert object to primitive value" when the function tries
+// `ctx >= N`. That error aborts chart paint on every subsequent canvas, so
+// a bare function here silently blanks every chart registered after it.
+// Chart.js v3+ runs scriptable-option resolution recursively through every
+// property on options.plugins.<registeredPluginId>. ANY function value there,
+// bare or nested, gets invoked with a Chart.js context object. `ctx >= 80`
+// then throws "Cannot convert object to primitive value" which aborts paint
+// on every subsequent chart. We side-channel the compute function through a
+// registry keyed by canvas id so Chart.js's option resolver never sees it.
+window._tierLabelFns = window._tierLabelFns || {};
+const TierLabelsPlugin = {
+  id: 'tierLabels',
+  afterDatasetsDraw(chart) {
+    const compute = window._tierLabelFns && window._tierLabelFns[chart.canvas && chart.canvas.id];
+    if (typeof compute !== 'function') return;
+    const ctx = chart.ctx;
+    ctx.save();
+    ctx.font = '600 9.5px "Inter", system-ui, sans-serif';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'bottom';
+    chart.data.datasets.forEach((ds, di) => {
+      const meta = chart.getDatasetMeta(di);
+      if (!meta || meta.hidden) return;
+      meta.data.forEach((el, i) => {
+        const v = ds.data[i];
+        const txt = compute(v);
+        if (txt == null || txt === '') return;
+        const p = el.getCenterPoint ? el.getCenterPoint() : {x: el.x, y: el.y};
+        const yTop = (el.base != null && el.y != null) ? Math.min(el.y, el.base) : p.y;
+        ctx.fillStyle = 'rgba(8,10,14,0.72)';
+        const w = ctx.measureText(txt).width + 6, h = 12;
+        ctx.fillRect(p.x - w/2, yTop - h - 2, w, h);
+        ctx.fillStyle = '#e6e4df';
+        ctx.fillText(txt, p.x, yTop - 3);
+      });
+    });
+    ctx.restore();
+  }
+};
+try { if (typeof Chart !== 'undefined' && Chart.register) Chart.register(TierLabelsPlugin); } catch(e) {}
+
 // 5-tier IV-D bands. Kept intentionally SUBTLE — bars carry the signal,
 // bands are ambient context. Label text always light because the label
 // pill renders on a near-black backdrop.
@@ -3357,6 +3932,13 @@ function confidencePill(status){
   return `<span style="display:inline-block;padding:2px 7px;border-radius:3px;font-size:9px;letter-spacing:0.04em;text-transform:uppercase;font-weight:500;color:${status.color};border:1px solid ${status.color}55;background:${status.color}11" title="${status.note}">${status.label}</span>`;
 }
 
+// Exposed on window so other modules (e.g. court_map_module.js) can render
+// a judge's grade + damaging stats without duplicating the scoring formula.
+// Function declarations are hoisted so these bindings resolve even though
+// the functions are defined below.
+window.corruptionIndex = corruptionIndex;
+window.dataStatus = dataStatus;
+
 function corruptionIndex(j){
   const s=j.s;
   // Divide-by-zero guard: when annual=0 these components are meaningless.
@@ -3397,26 +3979,81 @@ async function _jproxy(url) {
   }
 }
 
-// Fetch CourtListener: people search → person detail + positions + political + disclosures.
+// Fetch CourtListener: people search → person detail + positions + political +
+// disclosures + opinion-search mentions. Opinion-search runs in parallel with
+// the person-detail calls — it keys off the judge's name (not person id)
+// because the trial judges we track are rarely in CL's people database, but
+// their names still appear inside appellate opinions when reversed / remanded.
 async function fetchJudgeCourtListener(name, state) {
   const np = _parseJudgeName(name);
   if (!np.full) return null;
+  // Kick off opinion search in parallel with the people lookup — it's useful
+  // even when there's no people match (most state trial judges aren't in CL's
+  // people corpus, but their names do appear in appellate opinions).
+  const opinionsPromise = _fetchJudgeOpinions(np, state);
+
   const search = await _jproxy('api_courtlistener.php?op=search_people&q=' + encodeURIComponent(np.full));
-  if (!search.ok || !search.data || !search.data.results || !search.data.results.length) return {person:null};
-  // Prefer a result whose positions reference the judge's state; otherwise take first.
+  if (!search.ok || !search.data || !search.data.results || !search.data.results.length) {
+    const opinions = await opinionsPromise;
+    return { person:null, opinions };
+  }
   const match = search.data.results[0];
   const pid = match.id;
-  const [pos, pol, disc] = await Promise.all([
+  const [pos, pol, disc, opinions] = await Promise.all([
     _jproxy('api_courtlistener.php?op=positions&person=' + pid),
     _jproxy('api_courtlistener.php?op=political&person=' + pid),
     _jproxy('api_courtlistener.php?op=disclosures&person=' + pid),
+    opinionsPromise,
   ]);
   return {
     person:      match,
     positions:   (pos.ok  && pos.data  && pos.data.results)  || [],
     political:   (pol.ok  && pol.data  && pol.data.results)  || [],
     disclosures: (disc.ok && disc.data && disc.data.results) || [],
+    opinions:    opinions || null,
   };
+}
+
+// Helper: search CourtListener opinions for the judge's name. Scoped to the
+// state's CL court-slug family when we have a mapping, which sharpens recall
+// (a common surname like "Smith" would otherwise produce thousands of matches
+// across the country).
+const _CL_STATE_SLUGS = {
+  // Each entry = array of CourtListener court-slug prefixes to try. Appellate
+  // courts are where reversal mentions surface most often.
+  'Pennsylvania':   ['pa', 'pasuperct'],
+  'New York':       ['ny', 'nyappdiv', 'nyappterm'],
+  'California':     ['cal', 'calctapp'],
+  'Florida':        ['fla', 'fladistctapp'],
+  'Texas':          ['tex', 'texapp'],
+  'Illinois':       ['ill', 'illappct'],
+  'Ohio':           ['ohio', 'ohioctapp'],
+  'Michigan':       ['mich', 'michctapp'],
+  'Georgia':        ['ga', 'gactapp'],
+  'New Jersey':     ['nj', 'njsuperappdiv'],
+  'Virginia':       ['va', 'vactapp'],
+  'Massachusetts':  ['mass', 'massappct'],
+  'Washington':     ['wash', 'washctapp'],
+  'North Carolina': ['nc', 'ncctapp'],
+  'Arizona':        ['ariz', 'arizctapp'],
+  'Colorado':       ['colo', 'coloctapp'],
+};
+async function _fetchJudgeOpinions(np, state) {
+  if (!np || !np.full) return null;
+  // Put the full name in quotes to require an exact-phrase match.
+  const q = '"' + np.full.replace(/^(Hon\.|Judge|Justice)\s+/i, '').trim() + '"';
+  const slugs = _CL_STATE_SLUGS[state] || [];
+  // Try state-scoped first (if we have slugs), fall back to nationwide.
+  for (const slug of slugs) {
+    const r = await _jproxy('api_courtlistener.php?op=search_opinions&q=' + encodeURIComponent(q) + '&court=' + encodeURIComponent(slug));
+    if (r && r.ok && r.data && r.data.results && r.data.results.length) {
+      return { scope: slug, q, results: r.data.results.slice(0, 10), count: r.data.count || r.data.results.length };
+    }
+  }
+  // Nationwide fallback — only if no state slug hit or state unmapped.
+  const r = await _jproxy('api_courtlistener.php?op=search_opinions&q=' + encodeURIComponent(q));
+  if (!r || !r.ok || !r.data || !r.data.results) return null;
+  return { scope: 'nationwide', q, results: r.data.results.slice(0, 10), count: r.data.count || r.data.results.length };
 }
 
 // Fetch FEC donations where this judge appears as a contributor.
@@ -3612,6 +4249,32 @@ function _renderEnrichment(container, j, data) {
     }
   }
 
+  // Opinion-search results — surface any published appellate opinion that
+  // mentions the judge by name. These are frequently reversals, remands, or
+  // petition denials — the single most concrete accountability signal.
+  if (data.cl && data.cl.opinions && data.cl.opinions.results && data.cl.opinions.results.length) {
+    const op = data.cl.opinions;
+    const scopeLabel = op.scope === 'nationwide' ? 'nationwide search' : ('scope: ' + op.scope);
+    parts.push(`<div style="background:var(--bg3);padding:10px 12px;border-radius:6px;margin-bottom:8px">
+      <div style="font-size:9px;color:var(--text3);text-transform:uppercase;letter-spacing:.06em;margin-bottom:5px">Published opinions mentioning this judge · ${_esc(scopeLabel)} · ${op.count} total</div>
+      <div style="font-size:10px;color:var(--text3);margin-bottom:6px;font-style:italic">Often reversals, remands, or appellate citations. Click through to read the opinion.</div>
+      ${op.results.slice(0,8).map(o=>{
+        const url = o.absolute_url ? 'https://www.courtlistener.com'+o.absolute_url : '';
+        const caseName = o.caseName || o.caseNameShort || 'Unnamed opinion';
+        const court = o.court || o.court_id || '';
+        const date  = o.dateFiled || o.date_filed || '';
+        const snippet = (o.snippet || '').replace(/<[^>]+>/g,'').slice(0,180);
+        return `<div style="font-size:11px;color:var(--text2);padding:5px 0;border-bottom:1px dashed var(--border2)">
+          <div>${url?`<a href="${_safeUrl(url)}" target="_blank" style="color:var(--teal);font-weight:500">${_esc(caseName)} ↗</a>`:`<strong>${_esc(caseName)}</strong>`}</div>
+          <div style="font-size:10px;color:var(--text3);margin-top:1px">${_esc(court)}${date?` · ${_esc(date)}`:''}</div>
+          ${snippet?`<div style="font-size:10px;color:var(--text3);margin-top:3px;line-height:1.5;font-style:italic">"…${_esc(snippet)}…"</div>`:''}
+        </div>`;
+      }).join('')}
+      ${op.count>8?`<div style="font-size:10px;color:var(--text3);margin-top:5px;text-align:center">Showing 8 of ${op.count} — <a href="https://www.courtlistener.com/?q=${encodeURIComponent(op.q)}${op.scope!=='nationwide'?'&court='+encodeURIComponent(op.scope):''}&type=o" target="_blank" style="color:var(--teal)">see all on CourtListener ↗</a></div>`:''}
+      <div style="font-size:9px;color:var(--text3);margin-top:6px;font-style:italic">Name-based match — verify the judge in each opinion is this jurist before drawing conclusions (common surnames can produce false positives).</div>
+    </div>`);
+  }
+
   if (data.fec && data.fec.donations && data.fec.donations.length) {
     const total = data.fec.donations.reduce((s,d)=>s+(d.amount||0),0);
     parts.push(`<div style="background:var(--bg3);padding:10px 12px;border-radius:6px;margin-bottom:8px">
@@ -3763,7 +4426,8 @@ const SOURCES_BY_TAB = {
     {name:'Community case submissions', url:'', desc:'Most recent anonymous accounts'},
   ],
   evidence:      [
-    {name:'Arweave',     url:'https://www.arweave.org/', desc:'Blockchain timestamp for document-hash verification'},
+    {name:'Web Crypto API (SHA-256)', url:'https://developer.mozilla.org/en-US/docs/Web/API/SubtleCrypto/digest', desc:'In-browser cryptographic hashing; no file content leaves your device'},
+    {name:'OpenTimestamps',           url:'https://opentimestamps.org', desc:'Optional — submits just the SHA-256 hash to public calendar servers for Bitcoin-blockchain anchoring (6–24h)'},
   ],
   journalists:   [
     {name:'All of the above — community submissions + OCSE + FEC + CourtListener + FollowTheMoney', url:'', desc:'Bulk export for research available on request'},
@@ -3852,8 +4516,8 @@ async function openStateSidePanel(stateName){
   // Pull in parallel from the data sources we already have cached.
   const acf = await (typeof loadACFData === 'function' ? loadACFData() : Promise.resolve(_ACF_DATA));
   let judgesJson = null, appealsJson = null;
-  try { judgesJson = await fetch('/judges_verified.json').then(r=>r.json()); } catch(e){}
-  try { appealsJson = await fetch('/appeals_courts.json').then(r=>r.json()); } catch(e){}
+  try { judgesJson = await fetch('/judges_verified.json', {cache:'no-cache'}).then(r=>r.json()); } catch(e){}
+  try { appealsJson = await fetch('/appeals_courts.json', {cache:'no-cache'}).then(r=>r.json()); } catch(e){}
 
   const sd = acf && acf.states && acf.states[stateName];
   const latest = (acf && acf.fiscalYearsCovered || []).slice(-1)[0];
@@ -3960,6 +4624,142 @@ function _mihMhaForZip(bah, zip) {
   for (const z in bah.zipToMha) { if (z.startsWith(pref3)) return bah.zipToMha[z]; }
   return null;
 }
+// ============================================================
+// COURT-TIME-LOST CALCULATOR
+// ============================================================
+// Converts appearances into estimated dollars. Fires on any input change in
+// the new Time-Lost-to-Court section. Hides itself when nothing's entered.
+// Pulls hourly rate from f-court-wage-override if the user set it, otherwise
+// derives from monthly income ÷ 173.33 hrs (US BLS mean 40-hour week).
+//
+// The math is intentionally conservative:
+//   • 1 full day = 8 hours × hourly rate.
+//   • 1 half day = 4 hours × hourly rate.
+//   • Travel hours are ADDED to every appearance (round-trip × # appearances).
+//   • Leave-type mix:
+//       unpaid          → direct wage loss (real paycheck gone)
+//       sick / vac / PTO → bank-depletion opportunity cost (equal $ but
+//                           conceptually different — flagged separately)
+//       flex / remote   → informational, no loss
+//   • Unallocated hours (full+half total minus categorised days) are
+//     assumed unpaid for a conservative upper bound, and a note explains.
+function _val(id, def=0){
+  const el = document.getElementById(id);
+  if (!el) return def;
+  const v = parseFloat(el.value);
+  return isFinite(v) ? v : def;
+}
+function _recalcCourtCost(){
+  const summary = document.getElementById('court-cost-summary');
+  const rows    = document.getElementById('court-cost-rows');
+  const totalEl = document.getElementById('court-cost-total');
+  const noteEl  = document.getElementById('court-cost-note');
+  const missEl  = document.getElementById('court-cost-miss-income');
+  if (!summary || !rows || !totalEl || !noteEl) return;
+
+  const full   = _val('f-court-days-full');
+  const half   = _val('f-court-days-half');
+  const travelOneWay = _val('f-court-travel-hrs');
+  const unpaid = _val('f-court-days-unpaid');
+  const sick   = _val('f-court-days-sick');
+  const vac    = _val('f-court-days-vac');
+  const pto    = _val('f-court-days-pto');
+  const flex   = _val('f-court-days-flex');
+
+  // Nothing entered yet → stay hidden.
+  if (full+half+unpaid+sick+vac+pto+flex === 0) {
+    summary.style.display = 'none';
+    if (missEl) missEl.style.display = 'none';
+    return;
+  }
+
+  // Hourly rate.
+  let hourly = _val('f-court-wage-override', 0);
+  let hourlyNote = '';
+  if (!hourly) {
+    const monthly = _val('f-income', 0);
+    if (monthly > 0) {
+      // 2080 hours/year / 12 months = 173.33 hrs/month. BLS convention.
+      hourly = monthly / 173.33;
+      hourlyNote = 'Hourly rate derived from $' + monthly.toLocaleString() + '/mo ÷ 173.33 hrs = $' + hourly.toFixed(2) + '/hr.';
+    }
+  } else {
+    hourlyNote = 'Using your override: $' + hourly.toFixed(2) + '/hr.';
+  }
+  if (!hourly) {
+    // No wage info — show the breakdown as hours, not dollars.
+    const totalHrs = full*8 + half*4 + (full+half) * 2 * travelOneWay;
+    summary.style.display = '';
+    if (missEl) missEl.style.display = '';
+    rows.innerHTML =
+      '<div>Total hours lost: <strong>' + totalHrs.toFixed(1) + '</strong> ' +
+      '(<span>' + full + ' full × 8h + ' + half + ' half × 4h + ' + (2*travelOneWay).toFixed(1) + 'h round-trip × ' + (full+half) + ' trips</span>)</div>';
+    totalEl.innerHTML = '';
+    noteEl.textContent = 'Enter your monthly income above (or an hourly wage override) to see the dollar cost.';
+    return;
+  }
+  if (missEl) missEl.style.display = 'none';
+
+  // Direct "seat time" — hours actually in / travelling to court.
+  const hoursFull  = full * 8;
+  const hoursHalf  = half * 4;
+  const hoursTravel = (full + half) * 2 * travelOneWay;
+  const hoursTotal = hoursFull + hoursHalf + hoursTravel;
+
+  // Allocate those hours across the declared leave-buckets (by day).
+  // Convert half-days to 0.5 day-units for the allocation math.
+  const totalDayUnits = full + half * 0.5;
+  const allocatedDayUnits = unpaid + sick + vac + pto + flex;
+  const unallocatedDayUnits = Math.max(0, totalDayUnits - allocatedDayUnits);
+
+  // Per-day-unit hours (avg) = total seat hours / day-units, so day-weights
+  // give a reasonable split between unpaid vs PTO buckets. Travel is shared
+  // proportionally across ALL appearances (you travelled for each one).
+  const hoursPerDayUnit = totalDayUnits > 0 ? hoursTotal / totalDayUnits : 8;
+
+  // Dollar loss per bucket.
+  const loss = (days) => days * hoursPerDayUnit * hourly;
+  const dUnpaid = loss(unpaid);
+  const dSick   = loss(sick);
+  const dVac    = loss(vac);
+  const dPto    = loss(pto);
+  const dFlex   = loss(flex);
+  const dUnallocated = loss(unallocatedDayUnits);
+
+  // Direct paycheck loss = unpaid + any unallocated hours (assumed unpaid for
+  // conservative upper bound).
+  const directLoss = dUnpaid + dUnallocated;
+  // Depleted-bank loss = sick + vacation + PTO (real opportunity cost).
+  const bankLoss   = dSick + dVac + dPto;
+  const grandTotal = directLoss + bankLoss;  // flex days don't count as loss
+
+  const fmt = n => '$' + Math.round(n).toLocaleString();
+  const parts = [];
+  parts.push('<div style="display:grid;grid-template-columns:1fr auto;gap:4px 14px">');
+  if (dUnpaid > 0) parts.push('<div>Unpaid leave ('+unpaid+' days)</div><div style="color:var(--red);font-family:monospace">'+fmt(dUnpaid)+'</div>');
+  if (dSick > 0)   parts.push('<div>Sick days depleted ('+sick+')</div><div style="color:var(--amber);font-family:monospace">'+fmt(dSick)+'</div>');
+  if (dVac > 0)    parts.push('<div>Vacation days depleted ('+vac+')</div><div style="color:var(--amber);font-family:monospace">'+fmt(dVac)+'</div>');
+  if (dPto > 0)    parts.push('<div>PTO / personal days depleted ('+pto+')</div><div style="color:var(--amber);font-family:monospace">'+fmt(dPto)+'</div>');
+  if (dUnallocated > 0) parts.push('<div>Unallocated hours (treated as unpaid)</div><div style="color:var(--red);font-family:monospace">'+fmt(dUnallocated)+'</div>');
+  if (dFlex > 0)   parts.push('<div>Worked remotely / flex ('+flex+' days)</div><div style="color:var(--text3);font-family:monospace">— not a loss</div>');
+  parts.push('</div>');
+  rows.innerHTML = parts.join('');
+  totalEl.innerHTML =
+    '<div style="display:grid;grid-template-columns:1fr auto;gap:4px 14px">' +
+    '<div>Direct paycheck loss</div><div style="color:var(--red);font-family:monospace">'+fmt(directLoss)+'</div>' +
+    '<div>Leave-bank depleted (opportunity cost)</div><div style="color:var(--amber);font-family:monospace">'+fmt(bankLoss)+'</div>' +
+    '<div style="font-size:13px;padding-top:4px;border-top:1px dashed var(--border2);margin-top:2px"><strong>Total court-time cost</strong></div><div style="color:var(--teal);font-family:monospace;font-size:14px;padding-top:4px;border-top:1px dashed var(--border2);margin-top:2px"><strong>'+fmt(grandTotal)+'</strong></div>' +
+    '</div>';
+  noteEl.innerHTML = _esc(hourlyNote) + ' Seat time: ' + hoursTotal.toFixed(1) + 'h across ' + (full+half) + ' appearance' + (full+half===1?'':'s') + '. Not included: child-care, missed medical, opposing-counsel continuances.';
+  summary.style.display = '';
+}
+// Re-run the calc whenever the monthly-income input changes, so the cost
+// updates if the user enters court days first and income second.
+document.addEventListener('DOMContentLoaded', function(){
+  const inc = document.getElementById('f-income');
+  if (inc) inc.addEventListener('input', _recalcCourtCost);
+});
+
 async function _autofillMilPay(forcePush){
   const rank = (document.getElementById('f-mil-rank')||{}).value;
   const yos  = (document.getElementById('f-mil-yos')||{}).value;
@@ -4046,6 +4846,10 @@ document.addEventListener('DOMContentLoaded', function(){
 // evidence we don't have.
 function renderAggregateTiles(){
   const cases = Array.isArray(allCases) ? allCases : [];
+  // Track whether any of the 4 tiles qualified; if not, swap the whole
+  // row for an explanatory placeholder so an empty row doesn't read as
+  // "broken".
+  let anyVisible = false;
   // Military / SCRA aggregate.
   const mil = cases.filter(c => c.milStatus && c.milStatus !== '0' && c.milStatus !== 0);
   const milActive = mil.filter(c => ['active','reserve','guard','dependent'].includes(String(c.milStatus)));
@@ -4054,13 +4858,13 @@ function renderAggregateTiles(){
     const ignored = scraReq.filter(c => ['denied','ignored'].includes(String(c.scraOutcome))).length;
     const pct = Math.round(ignored / scraReq.length * 100);
     const tile = document.getElementById('tile-scra');
-    if (tile) { tile.style.display = ''; document.getElementById('ds-scra-ignored').textContent = pct + '%'; document.getElementById('ds-scra-sub').textContent = ignored + ' of ' + scraReq.length + ' SCRA requests denied or ignored'; }
+    if (tile) { anyVisible = true; tile.style.display = ''; document.getElementById('ds-scra-ignored').textContent = pct + '%'; document.getElementById('ds-scra-sub').textContent = ignored + ' of ' + scraReq.length + ' SCRA requests denied or ignored'; }
   }
   const bahCases = mil.filter(c => c.milBahIncluded && ['1','2'].includes(String(c.milBahIncluded)));
   if (mil.length >= 3) {
     const bahPct = Math.round(bahCases.length / mil.length * 100);
     const tile = document.getElementById('tile-bah');
-    if (tile) { tile.style.display = ''; document.getElementById('ds-bah-included').textContent = bahPct + '%'; document.getElementById('ds-bah-sub').textContent = bahCases.length + ' of ' + mil.length + ' military cases'; }
+    if (tile) { anyVisible = true; tile.style.display = ''; document.getElementById('ds-bah-included').textContent = bahPct + '%'; document.getElementById('ds-bah-sub').textContent = bahCases.length + ' of ' + mil.length + ' military cases'; }
   }
   // Hearing-master rubber-stamp rate.
   const hmCases = cases.filter(c => c.hmUsed && !['0',''].includes(String(c.hmUsed)));
@@ -4068,7 +4872,7 @@ function renderAggregateTiles(){
     const rubber = hmCases.filter(c => ['no','minor'].includes(String(c.hmModified))).length;
     const pct = Math.round(rubber / hmCases.length * 100);
     const tile = document.getElementById('tile-hm');
-    if (tile) { tile.style.display = ''; document.getElementById('ds-hm-rubber').textContent = pct + '%'; document.getElementById('ds-hm-sub').textContent = rubber + ' of ' + hmCases.length + ' hearing-officer recommendations signed verbatim or with only minor edits'; }
+    if (tile) { anyVisible = true; tile.style.display = ''; document.getElementById('ds-hm-rubber').textContent = pct + '%'; document.getElementById('ds-hm-sub').textContent = rubber + ' of ' + hmCases.length + ' hearing-officer recommendations signed verbatim or with only minor edits'; }
   }
   // IV-D state-continued-after-withdrawal (45 CFR 303.11(b)(6) violation pattern).
   const ivdCases = cases.filter(c => c.ivdInvolvement && c.ivdInvolvement !== 'none' && c.ivdInvolvement !== '');
@@ -4076,7 +4880,19 @@ function renderAggregateTiles(){
     const violations = ivdCases.filter(c => String(c.ivdInvolvement).startsWith('active-against')).length;
     const pct = Math.round(violations / ivdCases.length * 100);
     const tile = document.getElementById('tile-ivd-withdraw');
-    if (tile) { tile.style.display = ''; document.getElementById('ds-ivd-withdraw').textContent = pct + '%'; document.getElementById('ds-ivd-sub').textContent = violations + ' of ' + ivdCases.length + ' IV-D cases where state actively advocated against submitter'; }
+    if (tile) { anyVisible = true; tile.style.display = ''; document.getElementById('ds-ivd-withdraw').textContent = pct + '%'; document.getElementById('ds-ivd-sub').textContent = violations + ' of ' + ivdCases.length + ' IV-D cases where state actively advocated against submitter'; }
+  }
+  // Toggle the row-2 empty-state message. Visible only when row 2 is empty.
+  const row2     = document.getElementById('dashStatsRow2');
+  const emptyMsg = document.getElementById('dashStatsRow2Empty');
+  if (row2 && emptyMsg) {
+    if (anyVisible) {
+      row2.style.display     = '';
+      emptyMsg.style.display = 'none';
+    } else {
+      row2.style.display     = 'none';
+      emptyMsg.style.display = '';
+    }
   }
 }
 function renderPendingNote(){
@@ -4127,6 +4943,10 @@ function renderCorruptionRanking(){
 // DASHBOARD CHARTS
 // ============================================================
 function renderDashCharts(){
+  // Empty-state notice — refreshed every call (not gated by chartsDrawn)
+  // so it disappears the moment the first submission lands.
+  const _emptyNotice = document.getElementById('emptyCasesNotice');
+  if (_emptyNotice) _emptyNotice.style.display = (allCases && allCases.length > 0) ? 'none' : '';
   if(chartsDrawn.dash)return;chartsDrawn.dash=true;
   const bins=Array(10).fill(0);allCases.forEach(c=>{bins[Math.min(9,Math.floor((c.pct||14)/10))]++;});
   mkChart('custDistChart',{type:'bar',data:{labels:['0-10','10-20','20-30','30-40','40-50','50-60','60-70','70-80','80-90','90+'],datasets:[{label:'Cases',data:bins,backgroundColor:'rgba(120,174,224,0.7)'},{label:'Census expected',data:Array(10).fill(allCases.length/10),type:'line',borderColor:'#f09090',borderDash:[4,4],borderWidth:1.5,pointRadius:0,fill:false}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{labels:{font:{size:9},boxWidth:8,color:'#9a9690'}}},scales:{y:{ticks:TC,grid:GC},x:{ticks:{...TC,font:{size:9}},grid:{display:false}}}}});
@@ -4164,12 +4984,12 @@ function renderPatterns(){
     <div class="proof-box"><div class="proof-title">PROOF 3 — Income imputation without evidence</div><div class="proof-stat">+${avgi}% avg inflation</div><div class="proof-explain">In ${ir}% of submitted cases, courts imputed income above documented W2. Average inflation: +${avgi}%. The legal standard requires documentary basis. Community reports show no evidentiary basis cited in the majority of cases.</div><div class="proof-verdict">FINDING: Income routinely inflated without the legal evidentiary basis required by child support guidelines in every state.</div></div>
   </div>
   <div class="two-col">
-    <div class="cb"><h3>Custody % — clustering proves template (highlighted peaks)</h3><canvas id="patternDistChart" height="220"></canvas></div>
-    <div class="cb"><h3>PO timing — same-day filing pattern</h3><canvas id="patternPOChart" height="220"></canvas></div>
+    <div class="cb"><h3>Custody % — clustering proves template (highlighted peaks)</h3><canvas id="patternDistChart" height="220" role="img" aria-label="Histogram of awarded custody percentages with peaks highlighted where outcomes cluster, indicating templated rulings"></canvas></div>
+    <div class="cb"><h3>PO timing — same-day filing pattern</h3><canvas id="patternPOChart" height="220" role="img" aria-label="Chart showing the distribution of time between case filing and protective order issuance, highlighting same-day pattern"></canvas></div>
   </div>
   <div class="two-col">
-    <div class="cb"><h3>Actual income vs court-imputed — per case</h3><canvas id="patternInfChart" height="200"></canvas></div>
-    <div class="cb"><h3>Continuances/case vs dataset average</h3><canvas id="patternContChart" height="200"></canvas></div>
+    <div class="cb"><h3>Actual income vs court-imputed — per case</h3><canvas id="patternInfChart" height="200" role="img" aria-label="Per-case scatter comparing actual reported income to the income imputed by the court"></canvas></div>
+    <div class="cb"><h3>Continuances/case vs dataset average</h3><canvas id="patternContChart" height="200" role="img" aria-label="Chart comparing continuances-per-case to the dataset average, flagging outliers"></canvas></div>
   </div>
   <div class="proof-box" style="margin-top:1rem"><div class="proof-title">WHAT THIS MEANS FOR LEGISLATORS AND JOURNALISTS</div><div class="proof-explain">These three proofs establish that submitted cases are not receiving individualized judicial determinations. They are receiving templates. The chi-square result (p${pv<0.0001?'<0.0001':'='+pvd}) is publishable in any peer-reviewed statistics journal. The same-day PO unfounded rate is ${Math.round(ufpct/31)}x the CDC national benchmark. The income imputation pattern violates the explicit statutory standard in every state that has one. This data supports: (1) federal oversight legislation requiring outcome reporting by judge; (2) mandatory equal parenting presumption; (3) removal of Title IV-D performance incentives that reward higher support orders; (4) judicial conduct investigations for judges with extreme clustering.</div></div>`;
   setTimeout(()=>{
@@ -4763,6 +5583,7 @@ if (document.readyState === 'loading') {
       contempt:'f-contempt', jail:'f-jail', viol:'f-viol',
       po:'f-po', poTiming:'f-po-timing', gag:'f-gag', sealed:'f-sealed',
       falseAlleg:'f-false-alleg', falseFound:'f-false-found', cps:'f-cps', cpsOutcome:'f-cps-outcome',
+      drugAcc:'f-drug-acc', drugAccBy:'f-drug-acc-by', alcoholAcc:'f-alc-acc', alcoholAccBy:'f-alc-acc-by',
       drugTest:'f-drug-test', drugCost:'f-drug-cost', drugResult:'f-drug-result',
       supVis:'f-sup-vis', supVisCost:'f-sup-vis-cost', reuni:'f-reuni', reuniCost:'f-reuni-cost',
       classes:'f-classes', gal:'f-gal', galName:'f-gal-name', galCost:'f-gal-cost', galPays:'f-gal-pays',
@@ -4775,6 +5596,15 @@ if (document.readyState === 'loading') {
       oppDonated:'f-opp-donated', recusal:'f-recusal',
       numChildren:'f-num-children', appearances:'f-appearances',
       continuances:'f-continuances', contOpp:'f-cont-opp', monthsFirstOrder:'f-months-first-order',
+      // Court-time-lost calculator — keeps the breakdown so we can aggregate
+      // "dollars lost to court attendance" in addition to attorney fees.
+      courtDaysFull:'f-court-days-full', courtDaysHalf:'f-court-days-half',
+      courtTravelHrs:'f-court-travel-hrs', courtWageOverride:'f-court-wage-override',
+      courtDaysUnpaid:'f-court-days-unpaid', courtDaysSick:'f-court-days-sick',
+      courtDaysVac:'f-court-days-vac', courtDaysPto:'f-court-days-pto',
+      courtDaysFlex:'f-court-days-flex',
+      courtEmployerKnew:'f-court-emp-known', courtEmployerRetaliated:'f-court-emp-retal',
+      courtCascades:'f-court-cascades',
       daysNoChild:'f-days-no-child', sepReason:'f-sep-reason',
       emerOrder:'f-emer-order', emerDays:'f-emer-days',
       lostRights:'f-lost-rights', removed:'f-removed', fosterDays:'f-foster-days',
@@ -5110,9 +5940,12 @@ function _contribCasesForJudge(judgeName){
 }
 function _kAnonOk(judgeName){ return _contribCasesForJudge(judgeName).length >= K_ANON_THRESHOLD; }
 
-function selJudge(id){
+async function selJudge(id){
   selJ=id;filterJudges();
   const j=JUDGES.find(x=>x.id===id);if(!j)return;
+  // Ensure pay scales are loaded so _judgePayBlock(j) has data to render.
+  // Cached after first call; safe to await on every judge click.
+  if (!_PAY_SCALES) { try { await loadPayScales(); } catch(e) {} }
   const s=j.s,r=jRev(j),ci=corruptionIndex(j),ds=dataStatus(j),insufficient=ds.level==='insufficient';
   // K-anonymity protects the SUBMITTER, not the judge. Judge identity and
   // court-system info are public record and are always visible — that's
@@ -5146,6 +5979,7 @@ function selJudge(id){
     </div>`;
   })()}
   ${metricsBlock}
+  ${_judgePayBlock(j)}
   ${j.campaignFinance.length?`<div class="stitle">Campaign Finance (public record)</div>${j.campaignFinance.map(d=>`<div class="cf-item"><div class="cf-donor">${_esc(d.donor)}${d.role?` (${_esc(d.role)})`:''}</div><div style="display:flex;gap:8px;align-items:center"><div class="cf-date">${_esc(d.date)}</div><div style="font-size:9px;padding:2px 7px;border-radius:3px;background:${d.caseWithin&&d.caseWithin!=='N/A'?'var(--redbg)':'var(--bg3)'};color:${d.caseWithin&&d.caseWithin!=='N/A'?'var(--red)':'var(--text3)'}">Within: ${_esc(d.caseWithin)}</div><div class="cf-amt">$${d.amount.toLocaleString()}</div></div></div>`).join('')}`:''}
   ${j.nextElection?`<div class="stitle">Electoral accountability</div><div style="background:var(--amberbg);border-radius:6px;padding:10px;font-size:11px;color:var(--text2);line-height:1.7">Next election: <strong style="color:var(--amber)">${_esc(j.nextElection)}</strong> · ${_esc(j.electionCounty)}, ${_esc(j.state)}<br>✓ Vote against them · ✓ Share this profile with voters · ✓ Support their opponent · ✓ Contact local journalists about their campaign finance record</div>`:''}
   <div class="stitle">Public records (CourtListener · FEC · FollowTheMoney)</div>
@@ -5157,6 +5991,10 @@ function selJudge(id){
     <div class="fg"><label>Description — full names of attorneys/appointees in official capacity appropriate</label><textarea id="jc-desc" placeholder="Document the pattern factually..."></textarea></div>
     <button class="btn primary" onclick="submitJC('${j.id}')">Submit report</button>
     <div id="jc-ok-${j.id}" style="display:none" class="ok">Submitted.</div>
+  </div>
+  <div style="margin-top:14px;padding-top:10px;border-top:1px dashed var(--border2);font-size:10.5px;color:var(--text3);line-height:1.6">
+    Spot a data error? <a href="#" onclick="event.preventDefault();_openDataIssue('${_esc(j.id)}')" style="color:var(--teal);text-decoration:none;border-bottom:1px dotted var(--text3)">Report inaccuracy in this profile</a>
+    — wrong name, wrong court, retired/moved, etc. Data corrections are reviewed separately from pattern reports.
   </div>`;
   document.getElementById('jDetail').classList.add('active');
   document.getElementById('jDetail').scrollIntoView({behavior:'smooth',block:'nearest'});
@@ -5172,6 +6010,99 @@ function submitJC(jid){
   const el=document.getElementById('jcl-'+jid);if(el)el.innerHTML+=`<div class="ci"><strong>${_esc(c.type)}</strong>: ${_esc(c.desc)}<div class="cim">${_esc(c.year)} · ${_esc(c.outcome)}</div></div>`;
   document.getElementById('jc-ok-'+jid).style.display='block';document.getElementById('jc-desc').value='';filterJudges();
   setTimeout(()=>{const e=document.getElementById('jc-ok-'+jid);if(e)e.style.display='none';},4000);
+}
+
+// Data-inaccuracy reporter. Kept separate from pattern complaints so corrections
+// don't pollute the judge's complaint log. Submits to /api_submit.php with
+// type=data_issue so the operator can triage them in a dedicated queue.
+function _openDataIssue(jid){
+  // Look the judge up by id so we don't need to pass the name through
+  // an HTML attribute (escaping double-nested quotes is fragile).
+  var judge = (typeof JUDGES !== 'undefined') ? JUDGES.find(function(x){return x.id===jid;}) : null;
+  var jname = judge ? judge.name : '';
+  var el = document.getElementById('dataIssueModal');
+  if (!el) {
+    el = document.createElement('div');
+    el.id = 'dataIssueModal';
+    el.className = 'kbd-help';  // reuse modal styling
+    el.setAttribute('role', 'dialog');
+    el.setAttribute('aria-modal', 'true');
+    el.setAttribute('aria-labelledby', 'dataIssueTitle');
+    el.innerHTML = '<div class="kbd-help-inner" style="max-width:520px">'
+      + '<div class="kbd-help-hdr">'
+      +   '<h3 id="dataIssueTitle">Report data inaccuracy</h3>'
+      +   '<button type="button" class="kbd-close" onclick="_closeDataIssue()" aria-label="Close">×</button>'
+      + '</div>'
+      + '<div class="kbd-help-body" style="font-size:12px">'
+      +   '<div style="font-size:11px;color:var(--text3);margin-bottom:10px;line-height:1.6">Flag a factual problem with this profile (wrong name, retired/resigned, moved courts, wrong county, etc.). These go to a separate review queue — they are <em>not</em> posted as a pattern complaint.</div>'
+      +   '<div style="font-size:11px;color:var(--text2);margin-bottom:8px"><strong>Subject:</strong> <span id="dataIssueJudge" style="color:var(--teal)"></span></div>'
+      +   '<div class="fg"><label>Issue type</label><select id="diType">'
+      +     '<option value="name">Name is wrong / misspelled</option>'
+      +     '<option value="court">Wrong court or division assignment</option>'
+      +     '<option value="county">Wrong county</option>'
+      +     '<option value="status">Retired / resigned / deceased</option>'
+      +     '<option value="moved">Moved to a different court</option>'
+      +     '<option value="duplicate">Duplicate of another entry</option>'
+      +     '<option value="missing">Missing contact info / address</option>'
+      +     '<option value="other">Other factual error</option>'
+      +   '</select></div>'
+      +   '<div class="fg"><label>What\'s wrong + source (a court directory, order, or news article that documents the correct value)</label>'
+      +     '<textarea id="diDesc" rows="4" placeholder="E.g. This judge retired in 2024 per AO 2024-41. Source: https://..." style="width:100%;font-family:inherit;font-size:12px"></textarea>'
+      +   '</div>'
+      +   '<div class="fg"><label>Your email <em style="color:var(--text3);font-weight:400">(optional — only if you want a reply)</em></label>'
+      +     '<input type="email" id="diEmail" placeholder="you@example.com" style="width:100%;font-family:inherit;font-size:12px"/>'
+      +   '</div>'
+      +   '<div style="display:flex;gap:8px;justify-content:flex-end;margin-top:8px"><button class="btn" onclick="_closeDataIssue()">Cancel</button><button class="btn teal" onclick="_submitDataIssue()">Submit correction</button></div>'
+      +   '<div id="diResult" style="margin-top:10px;font-size:11px;display:none"></div>'
+      + '</div>'
+      + '</div>';
+    document.body.appendChild(el);
+  }
+  el.dataset.jid = jid;
+  document.getElementById('dataIssueJudge').textContent = String(jname || '(unknown)');
+  document.getElementById('diDesc').value = '';
+  document.getElementById('diEmail').value = '';
+  var r = document.getElementById('diResult'); if (r) { r.style.display='none'; r.innerHTML=''; }
+  el.classList.add('open');
+  try { el.querySelector('.kbd-close')?.focus({preventScroll:true}); } catch(e){}
+}
+function _closeDataIssue(){
+  var el = document.getElementById('dataIssueModal');
+  if (el) el.classList.remove('open');
+}
+async function _submitDataIssue(){
+  var el = document.getElementById('dataIssueModal');
+  var out = document.getElementById('diResult');
+  if (!el || !out) return;
+  var jid = el.dataset.jid || '';
+  var jname = document.getElementById('dataIssueJudge').textContent || '';
+  var type = document.getElementById('diType').value;
+  var desc = document.getElementById('diDesc').value.trim();
+  var email = document.getElementById('diEmail').value.trim();
+  if (!desc || desc.length < 20) {
+    out.style.display = 'block';
+    out.innerHTML = '<span style="color:var(--amber)">Please describe the error in at least a sentence so we can triage it (min 20 chars).</span>';
+    return;
+  }
+  out.style.display = 'block';
+  out.innerHTML = '<span style="color:var(--text3)">Submitting…</span>';
+  try {
+    var payload = new FormData();
+    payload.append('type',   'data_issue');
+    payload.append('judgeId', jid);
+    payload.append('judge',   jname);
+    payload.append('issue',   type);
+    payload.append('desc',    desc);
+    if (email) payload.append('email', email);
+    var r = await fetch('api_data_issue.php', { method: 'POST', body: payload, credentials: 'omit' });
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    var j = null;
+    try { j = await r.json(); } catch(e) {}
+    out.innerHTML = '<span style="color:var(--teal)"><strong>Submitted.</strong> The correction has been queued for review. Thank you.</span>';
+    setTimeout(_closeDataIssue, 1500);
+  } catch (err) {
+    out.innerHTML = '<span style="color:var(--red)">Could not submit: ' + _esc(String(err.message||err)) + '. Please try again or email corrections@unsealed.is.</span>';
+  }
 }
 
 // ============================================================
@@ -5561,6 +6492,17 @@ function renderElections(){
       <tbody>${methodRows}</tbody>
     </table>`;
 
+  // Lobby money — renders unconditionally on every tab visit. This is the
+  // "who funds the status quo" evergreen data block and must show regardless
+  // of whether the user has filtered by state for the judge-election list.
+  document.getElementById('lobbyTable').innerHTML=[
+    {org:'Texas Family Law Foundation (TFLF)',state:'TX',amount:284000,year:2023,purpose:'Oppose equal parenting, support judicial election of members'},
+    {org:'National Child Support Association',state:'Federal',amount:1200000,year:2023,purpose:'Preserve Title IV-D incentive structure'},
+    {org:'Florida Bar Family Law Section',state:'FL',amount:180000,year:2023,purpose:'Opposed equal parenting before 2023 passage'},
+    {org:'Ohio Domestic Relations Attorneys Association',state:'OH',amount:95000,year:2023,purpose:'Oppose equal parenting and judicial accountability reporting'},
+    {org:'AFCC (Association of Family and Conciliation Courts)',state:'Federal',amount:'—',year:'ongoing',purpose:'Trains GALs, PCs, and custody evaluators; promotes shared-parenting-skeptical frameworks'},
+  ].map(l=>`<div class="cf-item"><div><div style="font-size:11px;font-weight:500;color:var(--text2)">${_esc(l.org)}</div><div style="font-size:10px;color:var(--text3)">${_esc(l.state)} · ${_esc(l.year)} · ${_esc(l.purpose)}</div></div><div class="cf-amt">${typeof l.amount==='number'?'$'+l.amount.toLocaleString():_esc(l.amount)}</div></div>`).join('');
+
   // Cards for judges with upcoming elections. Require a state pick unless
   // the user explicitly flipped the "show all" flag.
   if (!fState && !window._electionsShowAllStates) {
@@ -5589,14 +6531,6 @@ function renderElections(){
       </div>`;
     }).join('') + (filtered.length > 200 ? `<div style="font-size:10px;color:var(--text3);text-align:center;margin-top:6px">Showing 200 of ${filtered.length}. Filter by state/year to narrow.</div>` : '');
   }
-
-  document.getElementById('lobbyTable').innerHTML=[
-    {org:'Texas Family Law Foundation (TFLF)',state:'TX',amount:284000,year:2023,purpose:'Oppose equal parenting, support judicial election of members'},
-    {org:'National Child Support Association',state:'Federal',amount:1200000,year:2023,purpose:'Preserve Title IV-D incentive structure'},
-    {org:'Florida Bar Family Law Section',state:'FL',amount:180000,year:2023,purpose:'Opposed equal parenting before 2023 passage'},
-    {org:'Ohio Domestic Relations Attorneys Association',state:'OH',amount:95000,year:2023,purpose:'Oppose equal parenting and judicial accountability reporting'},
-    {org:'AFCC (Association of Family and Conciliation Courts)',state:'Federal',amount:'—',year:'ongoing',purpose:'Trains GALs, PCs, and custody evaluators; promotes shared-parenting-skeptical frameworks'},
-  ].map(l=>`<div class="cf-item"><div><div style="font-size:11px;font-weight:500;color:var(--text2)">${l.org}</div><div style="font-size:10px;color:var(--text3)">${l.state} · ${l.year} · ${l.purpose}</div></div><div class="cf-amt">${typeof l.amount==='number'?'$'+l.amount.toLocaleString():l.amount}</div></div>`).join('');
 }
 
 // Populate the county dropdown with counties from the selected state. Sources:
@@ -5641,12 +6575,45 @@ function generateVoterGuide(){
 async function filterLeg(){
   // Hydrate LEGISLATION on first call from the cron-populated feed.
   await _loadLegislationFromFeed();
-  const level=document.getElementById('leg-level').value,status=document.getElementById('leg-status').value;
-  const list=LEGISLATION.filter(l=>(!level||l.level===level)&&(!status||l.status===status));
-  const active=LEGISLATION.filter(l=>l.status==='active').length,dead=LEGISLATION.filter(l=>l.status==='dead').length,committee=LEGISLATION.filter(l=>l.status==='committee').length;
+  const level    = document.getElementById('leg-level').value;
+  const status   = document.getElementById('leg-status').value;
+  const stateSel = document.getElementById('leg-state');
+  const stateLbl = document.getElementById('leg-state-label');
+  // Show/hide the state picker based on Level selection. Populate its
+  // options from the unique set of states that currently have bills so
+  // a user in Ohio sees "Ohio" instead of a generic 50-state list.
+  const showStatePicker = (level === 'state');
+  if (stateSel && stateLbl) {
+    stateSel.style.display = showStatePicker ? '' : 'none';
+    stateLbl.style.display = showStatePicker ? '' : 'none';
+    if (showStatePicker && stateSel.options.length <= 1) {
+      const states = [...new Set(
+        LEGISLATION.filter(l => l.level === 'state' && l.state).map(l => l.state)
+      )].sort();
+      stateSel.innerHTML = '<option value="">All states</option>' +
+        states.map(s => `<option>${_esc(s)}</option>`).join('');
+    }
+    // If the user switched AWAY from State, clear any state selection so
+    // it doesn't secretly filter when they switch back.
+    if (!showStatePicker) stateSel.value = '';
+  }
+  const stateFilter = showStatePicker ? (stateSel ? stateSel.value : '') : '';
+  const list = LEGISLATION.filter(l =>
+    (!level       || l.level === level) &&
+    (!status      || l.status === status) &&
+    (!stateFilter || l.state === stateFilter)
+  );
+  const active    = LEGISLATION.filter(l=>l.status==='active').length;
+  const dead      = LEGISLATION.filter(l=>l.status==='dead').length;
+  const committee = LEGISLATION.filter(l=>l.status==='committee').length;
   document.getElementById('legMetrics').innerHTML=`<div class="metric"><div class="ml">Bills tracked</div><div class="mv">${LEGISLATION.length}</div></div><div class="metric"><div class="ml">Active/enacted</div><div class="mv green">${active}</div></div><div class="metric"><div class="ml">In committee</div><div class="mv amber">${committee}</div></div><div class="metric"><div class="ml">Dead/failed</div><div class="mv red">${dead}</div></div>`;
   if(!LEGISLATION.length){
     document.getElementById('legCards').innerHTML = '<div style="padding:24px;text-align:center;color:var(--text3);font-size:11.5px;line-height:1.7;background:var(--bg2);border:1px solid var(--border);border-radius:6px">Legislation feed is empty. The daily harvester at <code>fetch_legislation.php</code> scans the 119th Congress for bills whose titles contain family-court keywords (custody, child support, parental rights, foster care, GAL, etc.). Bills with titles that don\'t mention these specific terms are missed — many federal family-policy bills use generic names. State-legislature coverage requires a LegiScan API key, which is not yet configured.</div>';
+    return;
+  }
+  if (!list.length) {
+    document.getElementById('legCards').innerHTML =
+      `<div class="ib" style="color:var(--text3);padding:18px;text-align:center;font-size:11.5px">No bills match the current filter. Try loosening the status or state selection.</div>`;
     return;
   }
   // Escape every third-party-sourced string before it touches innerHTML.
@@ -5664,15 +6631,19 @@ async function filterLeg(){
   const lblColor={active:'var(--green)',committee:'var(--amber)',dead:'var(--text3)'};
   document.getElementById('legCards').innerHTML=list.map(l=>{
     const name    = esc(l.name);
-    const state   = esc(l.level==='federal'?'Federal':(l.state||''));
+    const stateLabel = esc(l.level==='federal'?'Federal':(l.state||''));
     const sponsor = esc(l.sponsor||'Sponsor TBD');
     const status  = esc((l.status||'').toUpperCase());
     const summary = esc(l.summary||'');
     const opposedBy = esc(l.opposedBy||'');
     const url     = safeUrl(l.contactUrl);
+    // Link-label adapts to the bill's source: federal bills resolve to
+    // Congress.gov; state bills resolve to the state legislature's own
+    // bill page (we prefer the official state domain in curated_bills.json).
+    const linkLabel = l.level==='federal' ? 'View on Congress.gov ↗' : `View on ${stateLabel} legislature ↗`;
     const statusClass = ['active','committee','dead'].includes(l.status) ? l.status : 'committee';
     const bg = statusClass==='active'?'var(--greenbg)':statusClass==='committee'?'var(--amberbg)':'var(--bg3)';
-    return `<div class="bill-card ${statusClass}"><div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:5px"><div><div style="font-size:12px;font-weight:500">${name}</div><div style="font-size:10px;color:var(--text3)">${state} · ${sponsor}</div></div><span class="bill-status" style="background:${bg};color:${lblColor[statusClass]}">${status}</span></div><div style="font-size:11px;color:var(--text2);line-height:1.6;margin-bottom:6px">${summary}</div>${opposedBy?`<div style="font-size:10px;color:var(--red);margin-bottom:6px">Opposed by: ${opposedBy}</div>`:''}<a href="${url}" target="_blank" rel="noopener" class="btn teal" style="font-size:10px;padding:4px 10px;text-decoration:none;display:inline-block">View on Congress.gov ↗</a></div>`;
+    return `<div class="bill-card ${statusClass}"><div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:5px"><div><div style="font-size:12px;font-weight:500">${name}</div><div style="font-size:10px;color:var(--text3)">${stateLabel} · ${sponsor}</div></div><span class="bill-status" style="background:${bg};color:${lblColor[statusClass]}">${status}</span></div><div style="font-size:11px;color:var(--text2);line-height:1.6;margin-bottom:6px">${summary}</div>${opposedBy?`<div style="font-size:10px;color:var(--red);margin-bottom:6px">Opposed by: ${opposedBy}</div>`:''}<a href="${url}" target="_blank" rel="noopener" class="btn teal" style="font-size:10px;padding:4px 10px;text-decoration:none;display:inline-block">${linkLabel}</a></div>`;
   }).join('');
 }
 
@@ -6286,6 +7257,100 @@ async function loadACFData(){
   }
 }
 
+// Judicial pay scales — loaded once per session. Keyed by state (+ federal).
+// Each entry has status=verified|pending + positions map. Judges whose state
+// is marked "verified" get a full compensation block; "pending" states get
+// a short "pay scale not yet verified — see NCSC" link.
+let _PAY_SCALES = null;
+async function loadPayScales(){
+  if(_PAY_SCALES) return _PAY_SCALES;
+  try{
+    const r = await fetch('judicial_pay_scales.json?_=' + Date.now(), {cache:'no-store'});
+    if(!r.ok) throw new Error('HTTP ' + r.status);
+    _PAY_SCALES = await r.json();
+    return _PAY_SCALES;
+  }catch(e){
+    _PAY_SCALES = {states:{}, federal:{}, _error: e.message};
+    return _PAY_SCALES;
+  }
+}
+
+// Render the compensation block for a judge. Uses the court field to guess
+// which position in the pay scale to highlight (trial_general / trial_family /
+// appellate / supreme). Returns empty string if the judge's state isn't in
+// the pay-scale file at all.
+function _judgePayBlock(j){
+  if (!_PAY_SCALES || !j || !j.state) return '';
+  const st = _PAY_SCALES.states && _PAY_SCALES.states[j.state];
+  if (!st) return '';
+  const ncscUrl = (_PAY_SCALES._meta && _PAY_SCALES._meta.ncscTrackerUrl) || 'https://www.ncsc.org/salarytracker/explore-the-data';
+
+  // Pending states: short attribution block pointing at NCSC.
+  if (st.status === 'pending') {
+    return `<div class="stitle">Judicial compensation</div>
+      <div style="background:var(--bg3);border-radius:6px;padding:10px 12px;margin-bottom:1rem;font-size:11px;color:var(--text2);line-height:1.65">
+        Pay-scale figure for ${_esc(j.state)} not yet verified against a primary-source document on this platform. ${_esc(st.note||'')}
+        <div style="margin-top:6px"><a href="${_safeUrl(ncscUrl)}" target="_blank" rel="noopener" style="color:var(--teal);text-decoration:none">Current figures via NCSC Salary Tracker ↗</a></div>
+      </div>`;
+  }
+
+  // Verified (or partially-verified) — pick the row that best matches this
+  // judge's role. Default to trial_family if present, otherwise trial_general.
+  const pos = st.positions || {};
+  const courtLower = (j.court||'').toLowerCase();
+  let chosen = null, chosenKey = null;
+  if (/family|domestic|probate|juvenile|j&dr/.test(courtLower) && pos.trial_family) {
+    chosen = pos.trial_family; chosenKey = 'trial_family';
+  } else if (/appellate|appeal|superior court/.test(courtLower) && pos.appellate) {
+    chosen = pos.appellate; chosenKey = 'appellate';
+  } else if (/supreme/.test(courtLower) && pos.supreme) {
+    chosen = pos.supreme; chosenKey = 'supreme';
+  } else if (pos.trial_general) {
+    chosen = pos.trial_general; chosenKey = 'trial_general';
+  } else if (pos.trial_family) {
+    chosen = pos.trial_family; chosenKey = 'trial_family';
+  }
+  if (!chosen || chosen.salary == null) return '';
+
+  const salaryFmt = '$' + Number(chosen.salary).toLocaleString();
+  const colaLine = st.colaMechanism
+    ? `<div style="font-size:10.5px;color:var(--text3);margin-top:6px;line-height:1.6"><strong>COLA:</strong> ${_esc(st.colaMechanism.type||'')} — ${_esc(st.colaMechanism.statute||'')}${st.colaMechanism.latestAdjustment ? ' (latest ' + _esc(String(st.colaMechanism.latestAdjustment.percent)) + '% for ' + _esc(String(st.colaMechanism.latestAdjustment.year)) + ')' : ''}. Current base already reflects the COLA — not a separate line.</div>`
+    : '';
+  const supplementsLine = (st.countySupplements && st.countySupplements.applicable === false)
+    ? `<div style="font-size:10.5px;color:var(--text3);margin-top:4px;line-height:1.6"><strong>County supplements:</strong> none permitted. Every ${_esc(j.state)} judge at this level earns the same state-set base.</div>`
+    : '';
+  const housingLine = (st.housingAllowance && st.housingAllowance.applicable === false)
+    ? `<div style="font-size:10.5px;color:var(--text3);margin-top:4px;line-height:1.6"><strong>Housing/locality allowance:</strong> none.</div>`
+    : '';
+  const familyNote = st.familyCourtNote
+    ? `<div style="font-size:10.5px;color:var(--text2);margin-top:8px;padding:7px 10px;background:var(--bg2);border-left:3px solid var(--teal);border-radius:3px;line-height:1.65">${_esc(st.familyCourtNote)}</div>`
+    : '';
+  const verifiedBadge = st.status === 'verified'
+    ? `<span style="font-size:9.5px;color:#3cc8aa;background:rgba(60,200,170,.12);padding:2px 7px;border-radius:3px;margin-left:8px;font-weight:600;letter-spacing:.04em;text-transform:uppercase">Verified · ${_esc(String(st.year||''))}</span>`
+    : `<span style="font-size:9.5px;color:#f0b840;background:rgba(240,184,64,.12);padding:2px 7px;border-radius:3px;margin-left:8px;font-weight:600;letter-spacing:.04em;text-transform:uppercase">Partial · ${_esc(String(st.year||''))}</span>`;
+
+  return `<div class="stitle">Judicial compensation ${verifiedBadge}</div>
+    <div style="background:var(--bg3);border-radius:6px;padding:12px 14px;margin-bottom:1rem">
+      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap">
+        <div>
+          <div style="font-size:11px;color:var(--text3);text-transform:uppercase;letter-spacing:.04em">Annual base salary</div>
+          <div style="font-size:24px;font-weight:700;font-family:'DM Mono',monospace;color:var(--text)">${salaryFmt}</div>
+          <div style="font-size:10.5px;color:var(--text3);margin-top:2px">${_esc(chosen.title||chosenKey)}${chosen.courtName?' · '+_esc(chosen.courtName):''}</div>
+        </div>
+        <div style="text-align:right;max-width:60%">
+          <div style="font-size:10px;color:var(--text3);text-transform:uppercase;letter-spacing:.04em">Citation</div>
+          <div style="font-size:10.5px;color:var(--text2);line-height:1.5">${_esc(st.citation||'')}</div>
+          ${st.sourceUrl ? `<a href="${_safeUrl(st.sourceUrl)}" target="_blank" rel="noopener" style="font-size:10.5px;color:var(--teal);text-decoration:none">View primary source ↗</a>` : ''}
+        </div>
+      </div>
+      ${chosen.note ? `<div style="font-size:10.5px;color:var(--text2);margin-top:6px;line-height:1.6"><em>${_esc(chosen.note)}</em></div>` : ''}
+      ${colaLine}
+      ${supplementsLine}
+      ${housingLine}
+      ${familyNote}
+    </div>`;
+}
+
 // Census ACS fetch — single-parent household counts via the api_census.php
 // proxy. The Census API is keyless, so proxy exists only for caching (90-day
 // TTL) and consistent error handling. Result shape: {StateName: count}.
@@ -6783,7 +7848,16 @@ async function renderStateGrades(){
     if (v >= 50) return 'rgba(210,80,20,1)';       // deep orange — 50% floor
     return 'rgba(180,50,50,1)';                     // deep red — zero incentive
   };
-  mkChart('stateEquityChart',{type:'bar',data:{labels:states,datasets:[{label:'Collection rate (OCSE %)',data:rateData,backgroundColor:rateData.map(_colorForTier)}]},options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},onClick:function(evt, elems){if(elems&&elems[0]){const st=states[elems[0].index];if(st) openStateSidePanel(st);}},plugins:{legend:{display:false},title:{display:true,text:'Current Support Collection Rate (FY'+latestYear+') — bar color = actual IV-D tier the state earns',color:'#d6d4d0',font:{size:13,weight:'600'}},tooltip:{backgroundColor:'rgba(8,10,14,0.95)',titleFont:{size:13,weight:'600'},bodyFont:{size:12},padding:10,callbacks:{label:function(ctx){const v=ctx.raw;const t=_tierForColl(v);return ['Collection rate: '+v+'%','Tier: '+t.label,'IV-D reward: '+(t.appl==null?'—':t.appl+'%'),'(click bar for full state profile)'];}}},thresholdBands:IVD_THRESHOLD_BANDS_COLL},scales:{y:{ticks:{...TC,callback:v=>v+'%'},grid:GC,max:100},x:{ticks:{...TC,font:{size:8},maxRotation:75,minRotation:75},grid:{display:false}}}}});
+  // Register per-chart tier-label compute functions. These live in a
+  // side-channel registry (window._tierLabelFns) so Chart.js's scriptable-
+  // option resolver never sees them. Without this, Chart.js would invoke
+  // the function with its own context object and throw, blanking every
+  // chart drawn after the first.
+  const _tierLabelCollFn = v => { const t = _tierForColl(v); return t.appl == null ? '' : t.appl + '%'; };
+  window._tierLabelFns['stateEquityChart'] = _tierLabelCollFn;
+  window._tierLabelFns['stateInflChart']   = _tierLabelCollFn;
+  window._tierLabelFns['stateOrderChart']  = _tierLabelCollFn;
+  mkChart('stateEquityChart',{type:'bar',data:{labels:states,datasets:[{label:'Collection rate (OCSE %)',data:rateData,backgroundColor:rateData.map(_colorForTier)}]},options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},onClick:function(evt, elems){if(elems&&elems[0]){const st=states[elems[0].index];if(st) openStateSidePanel(st);}},plugins:{legend:{display:false},title:{display:true,text:'Current Support Collection Rate (FY'+latestYear+') — bar color + "tier %" label = IV-D tier earned',color:'#d6d4d0',font:{size:13,weight:'600'}},tooltip:{backgroundColor:'rgba(8,10,14,0.95)',titleFont:{size:13,weight:'600'},bodyFont:{size:12},padding:10,callbacks:{label:function(ctx){const v=ctx.raw;const t=_tierForColl(v);return ['Collection rate: '+v+'%','Tier: '+t.label,'IV-D reward: '+(t.appl==null?'—':t.appl+'%'),'(click bar for full state profile)'];}}},thresholdBands:IVD_THRESHOLD_BANDS_COLL},scales:{y:{ticks:{...TC,callback:v=>v+'%'},grid:GC,max:100},x:{ticks:{...TC,font:{size:8},maxRotation:75,minRotation:75},grid:{display:false}}}}});
 
   const arrData = rows.map(r => r.arrRate != null ? +(r.arrRate*100).toFixed(1) : 0);
   // Arrears collection scoring uses the same 50/60/70/75/80 structure. Here
@@ -6873,6 +7947,110 @@ async function renderStateGrades(){
     if (v >= 2.0) return {appl:40,  label:'$2-$2.50 (40% applicable)'};
     return {appl:0, label:'Below $2 — $0 incentive'};
   };
+  // Build the custodial-mother share comparison chart — Census P60 vs
+  // submission-derived for the same state list, side-by-side. Pulls the
+  // public submission feed + census_custody.json. Skipped silently if the
+  // data isn't reachable.
+  (async function _buildCustodyShareChart(){
+    let census = null, feed = null;
+    try { census = await fetch('census_custody.json', {cache:'no-cache'}).then(r=>r.json()); } catch(e){}
+    try { feed   = await fetch('/api_submit.php',     {cache:'no-store'}).then(r=>r.json()); } catch(e){}
+    const allCases = (feed && Array.isArray(feed.cases)) ? feed.cases : [];
+    // Aggregate per-state: { state: {n, motherPct} }
+    const subAgg = {};
+    allCases.forEach(c => {
+      if (!c || !c.state || !c.custody) return;
+      const s = c.state, cu = String(c.custody).toLowerCase();
+      const isMom = cu.indexOf('mother') >= 0;
+      if (!subAgg[s]) subAgg[s] = {n:0, mom:0};
+      subAgg[s].n++; if (isMom) subAgg[s].mom++;
+    });
+    const labels = states.slice();  // closure: same list as the IV-D charts
+    const censusData = labels.map(name => {
+      const s = census && census.states && census.states[name];
+      return s && typeof s.custodialMotherPct === 'number' ? s.custodialMotherPct : null;
+    });
+    const submittedData = labels.map(name => {
+      const a = subAgg[name];
+      if (!a || a.n < 5) return null;  // suppression threshold
+      return +(a.mom / a.n * 100).toFixed(1);
+    });
+    const subN = labels.map(name => (subAgg[name] && subAgg[name].n) || 0);
+    const censusNat = (census && census.national && census.national.custodialMotherPct) || 79.9;
+    // Footer note explains source mix + suppression rules.
+    const noteEl = document.getElementById('custodyShareNote');
+    if (noteEl) {
+      const nWithCensus = censusData.filter(v => v != null).length;
+      const nWithSub    = submittedData.filter(v => v != null).length;
+      noteEl.innerHTML =
+        '<strong>Census P60 (red dot)</strong>: only published for the ' + nWithCensus + ' largest state' + (nWithCensus===1?'':'s') + '. ' +
+        '<strong>Submission feed (gold bar)</strong>: live aggregate of public submissions, suppressed below 5 cases — currently ' + nWithSub + ' state' + (nWithSub===1?'':'s') + ' over threshold. ' +
+        'The dashed line at ' + censusNat + '% is the national Census benchmark — bars / dots far above it suggest the contested-case subset skews toward custodial-mother outcomes (the platform attracts non-custodial-parent submitters).';
+    }
+    mkChart('custodyShareChart', {
+      type: 'bar',
+      data: {
+        labels: labels,
+        datasets: [
+          {
+            label: 'Census P60 (custodial mother %)',
+            data: censusData,
+            type: 'scatter',
+            showLine: false,
+            pointStyle: 'circle',
+            pointRadius: 5,
+            pointBackgroundColor: 'rgba(193,64,64,0.95)',
+            pointBorderColor: 'rgba(193,64,64,1)',
+            pointBorderWidth: 1.5,
+          },
+          {
+            label: 'Submission-derived (n≥5)',
+            data: submittedData,
+            backgroundColor: submittedData.map((v,i) => subN[i] >= 30 ? 'rgba(217,160,72,0.85)' : 'rgba(217,160,72,0.45)'),
+            borderColor: 'rgba(217,160,72,1)',
+            borderWidth: 1,
+          },
+        ],
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        onClick: function(evt, elems){ if(elems && elems[0]){ const st = labels[elems[0].index]; if(st) openStateSidePanel(st); } },
+        plugins: {
+          legend: { labels: { color: '#d8d5cd', font: {size: 11}, boxWidth: 14 } },
+          title: { display: true, text: 'Custodial-mother % — Census benchmark vs platform submissions', color: '#d6d4d0', font: {size: 13, weight: '600'} },
+          tooltip: {
+            backgroundColor: 'rgba(8,10,14,0.95)',
+            callbacks: {
+              label: function(ctx){
+                const name = labels[ctx.dataIndex];
+                if (ctx.dataset.label.indexOf('Census') === 0) {
+                  return ctx.raw == null ? 'Census: not published for ' + name : 'Census P60: ' + ctx.raw + '% mother (' + name + ')';
+                }
+                const a = subAgg[name];
+                return ctx.raw == null
+                  ? 'Submitted: n=' + (a ? a.n : 0) + ' (below threshold of 5)'
+                  : 'Submitted: ' + ctx.raw + '% mother · n=' + (a ? a.n : '?');
+              },
+            },
+          },
+          // Reference line at the national benchmark.
+          thresholdBands: [{
+            from: censusNat - 0.5, to: censusNat + 0.5,
+            label: 'National Census P60 · ' + censusNat + '%',
+            color: 'rgba(193,64,64,0.18)',
+            labelColor: '#f0a8a8', borderTop: 'rgba(193,64,64,0.6)', fontPx: 11,
+          }],
+        },
+        scales: {
+          y: { ticks: { ...TC, callback: v => v + '%' }, grid: GC, min: 0, max: 100, title: { display: true, text: '% custodial parents who are mothers', color: '#9a9690', font: {size:11} } },
+          x: { ticks: { ...TC, font: {size: 8}, maxRotation: 75, minRotation: 75 }, grid: { display: false } },
+        },
+      },
+    });
+  })();
+
+  window._tierLabelFns['stateCostEffChart'] = v => { const t = _tierForCE(v); return t.appl == null ? '' : t.appl + '%'; };
   mkChart('stateCostEffChart',{type:'bar',data:{labels:states,datasets:[{label:'Cost-effectiveness ($ per $1)',data:costEffData,backgroundColor:costEffData.map(v=>v>=5?'rgba(80,206,178,0.9)':v>=3.5?'rgba(176,220,100,0.8)':v>=2.5?'rgba(245,200,70,0.85)':v>=2?'rgba(245,110,40,0.85)':'rgba(210,40,40,0.9)')}]},options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},onClick:function(evt, elems){if(elems&&elems[0]){const st=states[elems[0].index];if(st) openStateSidePanel(st);}},plugins:{legend:{display:false},title:{display:true,text:'Cost-effectiveness ratio by state (FY'+latestYear+') — $ collected per $1 administrative spend',color:'#d6d4d0',font:{size:13,weight:'600'}},tooltip:{backgroundColor:'rgba(8,10,14,0.95)',titleFont:{size:13,weight:'600'},bodyFont:{size:12},padding:10,callbacks:{label:function(ctx){const v=ctx.raw;const t=_tierForCE(v);return ['$'+v.toFixed(2)+' collected per $1 spent','Tier: '+t.label,'IV-D reward: '+(t.appl==null?'—':t.appl+'%'),'(click bar for full state profile)'];}}},thresholdBands:CE_BANDS},scales:{y:{ticks:{...TC,callback:v=>'$'+v.toFixed(1)},grid:GC,max:10},x:{ticks:{...TC,font:{size:8},maxRotation:75,minRotation:75},grid:{display:false}}}}});
 
   const gc={F:'rgba(240,144,144,0.15)',D:'rgba(240,128,64,0.15)',C:'rgba(240,184,64,0.15)',B:'rgba(128,196,80,0.15)',A:'rgba(80,228,144,0.15)'};
@@ -6907,21 +8085,240 @@ async function processVaultFile(){
   document.getElementById('vaultHash').textContent=hashHex;
   document.getElementById('vaultTimestamp').textContent=new Date().toISOString()+' (UTC)';
   document.getElementById('vaultResult').style.display='block';
+  // Reset any prior anchor UI state — new file means any stored OTS proof is
+  // for a different hash and shouldn't be offered alongside this result.
+  window._lastVaultOts = null;
+  var or = document.getElementById('vaultOtsResult'); if (or) { or.style.display='none'; or.innerHTML=''; }
+  var btn = document.getElementById('vaultOtsBtn');
+  if (btn) { btn.disabled = false; btn.textContent = '⛓ Anchor to Bitcoin (OpenTimestamps)'; }
 }
 
 async function saveVaultEntry(){
   const hash=document.getElementById('vaultHash').textContent;if(!hash)return;
-  const entry={hash,desc:document.getElementById('vaultDesc').value||'Untitled document',timestamp:new Date().toISOString(),file:document.getElementById('vaultFile').files[0]?.name||'unknown'};
+  const fileInput = document.getElementById('vaultFile');
+  const f = fileInput && fileInput.files[0];
+  const entry={
+    hash,
+    desc:document.getElementById('vaultDesc').value||'Untitled document',
+    timestamp:document.getElementById('vaultTimestamp').textContent.replace(/\s*\(UTC\)\s*$/,'') || new Date().toISOString(),
+    file: f ? f.name : 'unknown',
+    size: f ? f.size : null,
+  };
+  // If the user already anchored this hash in this session, carry the OTS
+  // proof through so it persists with the entry.
+  if (window._lastVaultOts && window._lastVaultOts.hash === hash) {
+    entry.ots_base64   = window._lastVaultOts.ots_base64;
+    entry.ots_calendar = window._lastVaultOts.calendar;
+  }
   vaultEntries.push(entry);await saveAll();renderVault();
   document.getElementById('vaultResult').style.display='none';
   document.getElementById('vaultFile').value='';
   document.getElementById('vaultDesc').value='';
+  var or = document.getElementById('vaultOtsResult'); if (or) { or.style.display='none'; or.innerHTML=''; }
+  var btn = document.getElementById('vaultOtsBtn');
+  if (btn) { btn.disabled = false; btn.textContent = '⛓ Anchor to Bitcoin (OpenTimestamps)'; }
+  window._lastVaultOts = null;
 }
 
 function renderVault(){
   const el=document.getElementById('vaultEntries');if(!el)return;
-  if(!vaultEntries.length){el.innerHTML='<div class="no-results">No timestamped documents yet.</div>';return;}
-  el.innerHTML=vaultEntries.slice().reverse().map(e=>`<div class="vault-box"><div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:6px"><div style="font-size:12px;font-weight:500;color:var(--teal)">${_esc(e.desc)}</div><div style="font-size:10px;color:var(--text3)">${_esc(e.timestamp)}</div></div><div style="font-size:10px;color:var(--text3);margin-bottom:4px">File: ${_esc(e.file)}</div><div class="hash-display">${_esc(e.hash)}</div><div style="font-size:10px;color:var(--text3);line-height:1.6">This hash proves "${_esc(e.desc)}" existed in its exact current form on ${_esc(e.timestamp)}. If anyone claims the document was created or modified after this date, this record is proof they are wrong. In production, this hash is published to the Arweave blockchain — a permanent, publicly verifiable timestamp.</div></div>`).join('');
+  if(!vaultEntries.length){el.innerHTML='<div class="no-results">No document fingerprints saved yet.</div>';return;}
+  el.innerHTML=vaultEntries.slice().reverse().map((e,revIdx)=>{
+    const realIdx = vaultEntries.length - 1 - revIdx;
+    const anchoredBadge = e.ots_base64
+      ? '<span style="display:inline-block;margin-left:8px;padding:1px 7px;font-size:9px;background:rgba(247,147,26,.12);color:#f7931a;border:1px solid rgba(247,147,26,.4);border-radius:3px;letter-spacing:.04em;font-weight:600;vertical-align:middle">⛓ BTC-ANCHORED</span>'
+      : '';
+    const otsBtn = e.ots_base64
+      ? '<button class="btn" style="font-size:10px;padding:4px 10px" onclick="_downloadOtsFromEntry(' + realIdx + ')">Download .ots proof</button>'
+      : '';
+    return `<div class="vault-box"><div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:6px"><div style="font-size:12px;font-weight:500;color:var(--teal)">${_esc(e.desc)}${anchoredBadge}</div><div style="font-size:10px;color:var(--text3)">${_esc(e.timestamp)}</div></div><div style="font-size:10px;color:var(--text3);margin-bottom:4px">File: ${_esc(e.file||'(no name)')}${e.size?' · '+_esc(String(e.size))+' bytes':''}</div><div class="hash-display">${_esc(e.hash)}</div><div style="font-size:10px;color:var(--text3);line-height:1.6;margin-bottom:8px">${e.ots_base64?`This hash has been anchored to the Bitcoin blockchain via OpenTimestamps (calendar: <code style="font-size:9.5px">${_esc(e.ots_calendar||'—')}</code>). Run <code>ots upgrade</code> on the .ots file ~24h after anchoring to attach the on-chain block header.`:`This hash identifies the exact byte sequence of "${_esc(e.desc)}" at the moment it was computed. Preserve this bundle somewhere an adversary cannot modify (your email inbox, a lawyer, a notary) to establish a defensible "exists-no-later-than" timestamp.`}</div><div style="display:flex;gap:6px;flex-wrap:wrap"><button class="btn" style="font-size:10px;padding:4px 10px" onclick='downloadVaultBundle(${realIdx})'>Download proof bundle</button>${otsBtn}<button class="btn" style="font-size:10px;padding:4px 10px;background:var(--bg3)" onclick='navigator.clipboard&&navigator.clipboard.writeText(${JSON.stringify(e.hash)})'>Copy hash</button></div></div>`;
+  }).join('');
+}
+
+function _downloadOtsFromEntry(idx){
+  const e = vaultEntries[idx];
+  if (!e || !e.ots_base64) return;
+  const bin = atob(e.ots_base64);
+  const arr = new Uint8Array(bin.length);
+  for (let i=0; i<bin.length; i++) arr[i] = bin.charCodeAt(i);
+  const blob = new Blob([arr], {type:'application/octet-stream'});
+  const url  = URL.createObjectURL(blob);
+  const a    = document.createElement('a');
+  const safeName = (e.desc||'document').replace(/[^A-Za-z0-9_-]+/g,'_').slice(0,40) || 'document';
+  a.href = url; a.download = 'unsealed-proof-' + safeName + '.ots';
+  document.body.appendChild(a); a.click();
+  setTimeout(function(){ document.body.removeChild(a); URL.revokeObjectURL(url); }, 100);
+}
+
+// Build a portable JSON proof bundle for a single entry (or the current
+// pre-save result). Includes the hash algorithm explicitly so anyone
+// re-verifying later can reproduce the computation without reading our code.
+// Index is optional — if omitted we bundle the current result screen.
+function downloadVaultBundle(idx){
+  let entry;
+  if (idx != null && vaultEntries[idx]) {
+    entry = vaultEntries[idx];
+  } else {
+    const hash = document.getElementById('vaultHash').textContent;
+    const timestamp = document.getElementById('vaultTimestamp').textContent.replace(/\s*\(UTC\)\s*$/,'');
+    const fileEl = document.getElementById('vaultFile');
+    entry = {
+      hash, timestamp,
+      desc: document.getElementById('vaultDesc').value || 'Untitled document',
+      file: fileEl && fileEl.files[0] ? fileEl.files[0].name : 'unknown',
+      size: fileEl && fileEl.files[0] ? fileEl.files[0].size : null,
+      ots_base64: window._lastVaultOts && window._lastVaultOts.hash === hash ? window._lastVaultOts.ots_base64 : null,
+      ots_calendar: window._lastVaultOts && window._lastVaultOts.hash === hash ? window._lastVaultOts.calendar : null,
+    };
+  }
+  if (!entry || !entry.hash) return;
+  const bundle = {
+    format: 'unsealed-proof-bundle',
+    version: 2,
+    algorithm: 'SHA-256',
+    hash: entry.hash,
+    timestamp_utc: entry.timestamp,
+    filename: entry.file,
+    byte_length: entry.size || null,
+    description: entry.desc,
+    generator: 'unsealed.is — client-side Web Crypto API',
+    ots: entry.ots_base64 ? {
+      calendar:      entry.ots_calendar,
+      proof_base64:  entry.ots_base64,
+      format:        '.ots',
+      verify_with:   'https://opentimestamps.org — paste the proof, or use the `ots verify` CLI. Run `ots upgrade` after 6–24 h to attach the Bitcoin block attestation.',
+    } : null,
+    verify_instructions: 'To verify the file: recompute SHA-256 (e.g. `sha256sum filename` on Linux/macOS, or `CertUtil -hashfile filename SHA256` on Windows) and compare to the hash above. A match proves byte-for-byte integrity. '
+      + (entry.ots_base64
+           ? 'This bundle also includes an OpenTimestamps calendar commitment (ots.proof_base64). Decode the base64 into a .ots file and run `ots verify filename.ots` (after running `ots upgrade`) to confirm the Bitcoin-blockchain anchor.'
+           : 'To establish a defensible "exists-no-later-than" date, preserve this bundle in an adversary-resistant store (email to yourself, lawyer, notary), or re-open the document in the vault and click "Anchor to Bitcoin" for a trustless blockchain timestamp.'),
+  };
+  const blob = new Blob([JSON.stringify(bundle, null, 2)], {type:'application/json'});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  const safeName = (entry.desc || 'document').replace(/[^A-Za-z0-9_-]+/g,'_').slice(0,40) || 'document';
+  a.href = url; a.download = 'unsealed-proof-'+safeName+'.json';
+  document.body.appendChild(a); a.click();
+  setTimeout(function(){ document.body.removeChild(a); URL.revokeObjectURL(url); }, 100);
+}
+
+// Submit the current hash to an OpenTimestamps calendar server via our PHP
+// proxy. Server returns a base64-encoded .ots proof; we stash it in memory so
+// the next downloadVaultBundle() call packs it into the JSON and also offer a
+// direct .ots binary download.
+async function anchorVaultOTS(){
+  const hashEl = document.getElementById('vaultHash');
+  const btn    = document.getElementById('vaultOtsBtn');
+  const out    = document.getElementById('vaultOtsResult');
+  if (!hashEl || !out || !btn) return;
+  const hash = (hashEl.textContent || '').trim().toLowerCase();
+  if (!/^[0-9a-f]{64}$/.test(hash)) {
+    out.style.display = 'block';
+    out.innerHTML = '<div class="ib amber" style="font-size:11px">No hash to anchor yet — select a file first.</div>';
+    return;
+  }
+  btn.disabled = true;
+  btn.textContent = '⟳ Anchoring…';
+  out.style.display = 'block';
+  out.innerHTML = '<div style="font-size:11px;color:var(--text3)">Submitting hash to OpenTimestamps calendar…</div>';
+  try {
+    const fd = new FormData();
+    fd.append('hash', hash);
+    const r = await fetch('api_ots.php', { method: 'POST', body: fd, credentials: 'omit' });
+    const j = await r.json();
+    if (!r.ok || !j.ok) throw new Error(j.error || ('HTTP ' + r.status));
+    // Stash on window so downloadVaultBundle() can pick it up.
+    window._lastVaultOts = { hash: j.hash, ots_base64: j.ots_base64, calendar: j.calendar };
+    // Offer a direct .ots file download button.
+    out.innerHTML =
+      '<div class="ib teal" style="font-size:11.5px"><strong>Anchored.</strong> Calendar commitment received from <code style="font-size:10.5px">' + _esc(j.calendar) + '</code>. ' +
+      'The commitment will become a full Bitcoin-blockchain timestamp within 6–24 hours, when the calendar publishes its Merkle root on-chain. ' +
+      'Your <em>proof bundle</em> now includes the OTS proof — download it below and keep the .ots file safe.</div>' +
+      '<div style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap">' +
+      '<button class="btn" onclick="_downloadOtsRaw(\'' + _esc(hash) + '\')">Download .ots proof file</button>' +
+      '<button class="btn teal" onclick="downloadVaultBundle()">Download bundle (.json + .ots)</button>' +
+      '</div>' +
+      '<div style="font-size:10px;color:var(--text3);margin-top:8px;line-height:1.6">To verify later, install the OpenTimestamps CLI (<code>pip install opentimestamps-client</code>) then run <code>ots upgrade yourfile.ots</code> (after 6–24 h) and <code>ots verify yourfile.ots</code>. Or use the drag-and-drop verifier at <a href="https://opentimestamps.org" target="_blank" style="color:var(--teal)">opentimestamps.org ↗</a>.</div>';
+    btn.textContent = '✓ Anchored';
+  } catch (err) {
+    out.innerHTML = '<div class="ib red" style="font-size:11px"><strong>Anchoring failed:</strong> ' + _esc(String(err.message||err)) + '. You can still use the local proof bundle, or retry later.</div>';
+    btn.disabled = false;
+    btn.textContent = '⛓ Anchor to Bitcoin (OpenTimestamps)';
+  }
+}
+
+function _downloadOtsRaw(hash){
+  if (!window._lastVaultOts || window._lastVaultOts.hash !== hash) return;
+  const b64 = window._lastVaultOts.ots_base64;
+  // Decode base64 → Uint8Array for a binary download.
+  const bin = atob(b64);
+  const arr = new Uint8Array(bin.length);
+  for (let i=0; i<bin.length; i++) arr[i] = bin.charCodeAt(i);
+  const blob = new Blob([arr], {type:'application/octet-stream'});
+  const url  = URL.createObjectURL(blob);
+  const a    = document.createElement('a');
+  const descEl = document.getElementById('vaultDesc');
+  const safeName = ((descEl && descEl.value) || hash.slice(0,12)).replace(/[^A-Za-z0-9_-]+/g,'_').slice(0,40) || hash.slice(0,12);
+  a.href = url; a.download = 'unsealed-proof-' + safeName + '.ots';
+  document.body.appendChild(a); a.click();
+  setTimeout(function(){ document.body.removeChild(a); URL.revokeObjectURL(url); }, 100);
+}
+
+// Auto-fill the SHA-256 input from a dropped proof bundle. Accepts our own
+// v1/v2 format; pulls the bundle's `hash` field and also surfaces the
+// description so the user can confirm they loaded the right bundle.
+async function _loadVaultVerifyBundle(){
+  const bEl  = document.getElementById('vaultVerifyBundle');
+  const hEl  = document.getElementById('vaultVerifyHash');
+  const out  = document.getElementById('vaultVerifyResult');
+  const file = bEl && bEl.files && bEl.files[0];
+  if (!file || !hEl) return;
+  try {
+    const txt = await file.text();
+    const j = JSON.parse(txt);
+    if (j && j.format === 'unsealed-proof-bundle' && typeof j.hash === 'string' && /^[0-9a-f]{64}$/i.test(j.hash)) {
+      hEl.value = j.hash.toLowerCase();
+      if (out) {
+        out.style.display = 'block';
+        const anchored = j.ots && j.ots.proof_base64 ? ' · <strong style="color:#f7931a">BTC-anchored</strong>' : '';
+        out.innerHTML = '<div style="font-size:11px;color:var(--text3)">Loaded hash from bundle: <strong style="color:var(--teal)">'+_esc(j.description||'(no description)')+'</strong> · '+_esc(j.timestamp_utc||'')+anchored+'. Now pick the file to check and click "Check match."</div>';
+      }
+    } else {
+      if (out) { out.style.display = 'block'; out.innerHTML = '<div class="ib amber" style="font-size:11px">That JSON file isn\'t an unsealed proof bundle (format header missing). Paste the 64-character hash manually above, or pick a different file.</div>'; }
+    }
+  } catch (err) {
+    if (out) { out.style.display = 'block'; out.innerHTML = '<div class="ib red" style="font-size:11px">Could not read bundle: '+_esc(String(err.message||err))+'</div>'; }
+  }
+}
+
+async function verifyVaultFile(){
+  const fileEl = document.getElementById('vaultVerifyFile');
+  const hashEl = document.getElementById('vaultVerifyHash');
+  const out = document.getElementById('vaultVerifyResult');
+  if (!fileEl || !hashEl || !out) return;
+  const file = fileEl.files && fileEl.files[0];
+  const expected = (hashEl.value||'').trim().toLowerCase().replace(/[^a-f0-9]/g,'');
+  if (!file)    { out.style.display='block'; out.innerHTML = '<div class="ib amber" style="font-size:11px">Choose a file to check.</div>'; return; }
+  if (expected.length !== 64) { out.style.display='block'; out.innerHTML = '<div class="ib amber" style="font-size:11px">Paste the 64-character SHA-256 hash you want to compare against.</div>'; return; }
+  out.style.display='block';
+  out.innerHTML = '<div style="font-size:11px;color:var(--text3)">Hashing file…</div>';
+  try {
+    const buf = await file.arrayBuffer();
+    const hashBuf = await crypto.subtle.digest('SHA-256', buf);
+    const actual = Array.from(new Uint8Array(hashBuf)).map(b=>b.toString(16).padStart(2,'0')).join('');
+    if (actual === expected) {
+      out.innerHTML =
+        '<div class="ib teal" style="font-size:11.5px"><strong>Match.</strong> This file is byte-for-byte identical to the version recorded in the proof bundle.</div>' +
+        '<div class="hash-display" style="margin-top:6px">'+_esc(actual)+'</div>';
+    } else {
+      out.innerHTML =
+        '<div class="ib red" style="font-size:11.5px"><strong>Does NOT match.</strong> At least one byte has changed since the original hash was recorded.</div>' +
+        '<div style="font-size:10px;color:var(--text3);margin-top:6px">Expected</div><div class="hash-display">'+_esc(expected)+'</div>' +
+        '<div style="font-size:10px;color:var(--text3);margin-top:6px">Actual</div><div class="hash-display">'+_esc(actual)+'</div>';
+    }
+  } catch (err) {
+    out.innerHTML = '<div class="ib red" style="font-size:11px">Could not hash file: '+_esc(String(err.message||err))+'</div>';
+  }
 }
 
 // ============================================================
@@ -8495,35 +9892,71 @@ async function _toggleRepDetail(btn){
   panel.innerHTML = html;
 }
 
+// Toggle a "+ N more" expander: flip each hidden rep-row to visible and
+// replace the expander button text.
+function _expandReps(btn){
+  const box = btn.closest('.rep-chamber');
+  if (!box) return;
+  const hiddens = box.querySelectorAll('.rep-row-hidden');
+  hiddens.forEach(r => r.classList.remove('rep-row-hidden'));
+  btn.remove();
+}
+// Toggle a single "Select all in this chamber" checkbox.
+function _selectAllReps(cb){
+  const box = cb.closest('.rep-chamber');
+  if (!box) return;
+  box.querySelectorAll('input.rep-pick').forEach(x => { x.checked = cb.checked; });
+  _updateSelectedRepCount();
+}
+// Keep a "N selected" counter visible so the user knows how many reps
+// their letter will address before they generate it.
+function _updateSelectedRepCount(){
+  const n = document.querySelectorAll('#rep-contact-cards input.rep-pick:checked').length;
+  const c = document.getElementById('rep-selected-count');
+  if (c) c.textContent = n ? (n + ' rep' + (n===1?'':'s') + ' selected') : 'None selected — letter will address your full delegation';
+}
+
 function _renderFederalCards(reps, state){
   if(!reps.length){
     return `<div class="rep-card"><p style="color:var(--text3);font-size:10px">Could not load live federal reps — showing generic links below.</p></div>`;
   }
   const senators = reps.filter(r => /senate/i.test(r.chamber));
   const house    = reps.filter(r => /house/i.test(r.chamber));
-  // Each row has its own expand button that pulls (on click) campaign
-  // contributions + recent bills sponsored. Law-firm donors are pinned to
-  // the top of the contribution list by the server-side sorter in
-  // api_fec.php?op=candidate_contribs.
-  const row = r => `<div class="rep-row" data-bioguide="${_escHtml(r.bioguide||'')}" data-name="${_escHtml(r.name||'')}" data-state="${_escHtml(r.state||state||'')}" style="padding:4px 0;border-bottom:1px dashed var(--border);font-size:11px">
+  // Every row now has a checkbox so the user can pick which reps their
+  // letter is addressed to. `_toggleRepDetail` still pulls FEC donations
+  // + recent sponsored bills on click.
+  const row = (r, hiddenIdx) => `<div class="rep-row ${hiddenIdx ? 'rep-row-hidden' : ''}" data-bioguide="${_escHtml(r.bioguide||'')}" data-name="${_escHtml(r.name||'')}" data-state="${_escHtml(r.state||state||'')}" data-party="${_escHtml(r.party||'')}" data-district="${_escHtml(r.district||'')}" data-chamber="${_escHtml(r.chamber||'')}" data-url="${_safeUrl(r.url||'')}" style="padding:4px 0;border-bottom:1px dashed var(--border);font-size:11px">
     <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
-      <span>${_escHtml(r.name)}${_partyBadge(r.party)}${r.district?` <span style="color:var(--text3);font-size:10px">· Dist ${_escHtml(r.district)}</span>`:''}</span>
-      <div style="display:flex;gap:6px;align-items:center">
+      <label style="display:flex;align-items:center;gap:8px;cursor:pointer;flex:1;min-width:0">
+        <input type="checkbox" class="rep-pick" onchange="_updateSelectedRepCount()" style="flex-shrink:0;cursor:pointer">
+        <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${_escHtml(r.name)}${_partyBadge(r.party)}${r.district?` <span style="color:var(--text3);font-size:10px">· Dist ${_escHtml(r.district)}</span>`:''}</span>
+      </label>
+      <div style="display:flex;gap:6px;align-items:center;flex-shrink:0">
         ${r.url ? `<a class="rep-link" href="${_safeUrl(r.url)}" target="_blank" rel="noopener">↗</a>` : ''}
         <button onclick="_toggleRepDetail(this)" style="font-size:9.5px;padding:3px 8px;border-radius:4px;border:1px solid var(--border);background:var(--bg3);color:var(--text2);cursor:pointer;font-family:inherit">Details ▾</button>
       </div>
     </div>
     <div class="rep-detail" style="display:none;margin-top:8px;padding:8px 10px;background:var(--bg3);border-radius:5px;font-size:10.5px;line-height:1.7;color:var(--text2)"></div>
   </div>`;
+  // House of 30+ is unwieldy — show first 8, then a "show all" toggle that
+  // reveals the rest in place.
+  const renderChamber = (arr, cap) => {
+    return arr.map((r, i) => row(r, i >= cap)).join('') +
+      (arr.length > cap ? `<button type="button" onclick="_expandReps(this)" style="margin-top:6px;font-size:10px;padding:4px 10px;border-radius:4px;border:1px solid var(--border);background:var(--bg3);color:var(--teal);cursor:pointer;font-family:inherit">Show all ${arr.length} ▾</button>` : '');
+  };
   return `
-    <div class="rep-card">
-      <h4>🏛 US Senate — ${_escHtml(state)} <span style="font-size:9px;color:var(--text3);font-weight:400;margin-left:6px">live · congress.gov</span></h4>
-      ${senators.length ? senators.map(row).join('') : '<p style="font-size:10px;color:var(--text3)">No current senators returned.</p>'}
+    <div class="rep-card rep-chamber">
+      <h4>🏛 US Senate — ${_escHtml(state)} <span style="font-size:9px;color:var(--text3);font-weight:400;margin-left:6px">live · congress.gov</span>
+        ${senators.length > 1 ? `<label style="font-size:10px;color:var(--text3);font-weight:400;margin-left:10px;cursor:pointer"><input type="checkbox" onchange="_selectAllReps(this)" style="vertical-align:middle;margin-right:4px">Select all</label>` : ''}
+      </h4>
+      ${senators.length ? renderChamber(senators, 10) : '<p style="font-size:10px;color:var(--text3)">No current senators returned.</p>'}
       <div style="margin-top:6px"><a class="rep-link" href="https://www.judiciary.senate.gov/contact" target="_blank" rel="noopener">Senate Judiciary Cmte ↗</a></div>
     </div>
-    <div class="rep-card">
-      <h4>🏛 US House — ${_escHtml(state)} <span style="font-size:9px;color:var(--text3);font-weight:400;margin-left:6px">${house.length} members</span></h4>
-      ${house.length ? house.map(row).join('') : '<p style="font-size:10px;color:var(--text3)">No current House members returned.</p>'}
+    <div class="rep-card rep-chamber">
+      <h4>🏛 US House — ${_escHtml(state)} <span style="font-size:9px;color:var(--text3);font-weight:400;margin-left:6px">${house.length} members</span>
+        ${house.length > 1 ? `<label style="font-size:10px;color:var(--text3);font-weight:400;margin-left:10px;cursor:pointer"><input type="checkbox" onchange="_selectAllReps(this)" style="vertical-align:middle;margin-right:4px">Select all</label>` : ''}
+      </h4>
+      ${house.length ? renderChamber(house, 8) : '<p style="font-size:10px;color:var(--text3)">No current House members returned.</p>'}
       <div style="margin-top:6px"><a class="rep-link" href="https://judiciary.house.gov/about/contact.htm" target="_blank" rel="noopener">House Judiciary Cmte ↗</a></div>
     </div>`;
 }
@@ -8537,17 +9970,23 @@ function _renderStateCards(legs, state){
   }
   const upper = legs.filter(l => /upper|senate/i.test(l.chamber));
   const lower = legs.filter(l => /lower|house|assembly/i.test(l.chamber));
-  const row = r => `<div style="display:flex;justify-content:space-between;align-items:center;padding:3px 0;border-bottom:1px dashed var(--border);font-size:10.5px">
-    <span>${_escHtml(r.name)}${_partyBadge(r.party)}${r.district?` <span style="color:var(--text3);font-size:10px">· ${_escHtml(r.district)}</span>`:''}</span>
-    ${r.url ? `<a class="rep-link" href="${_safeUrl(r.url)}" target="_blank" rel="noopener">↗</a>` : ''}
+  const row = (r, hiddenIdx) => `<div class="rep-row ${hiddenIdx ? 'rep-row-hidden' : ''}" data-name="${_escHtml(r.name||'')}" data-state="${_escHtml(state)}" data-party="${_escHtml(r.party||'')}" data-district="${_escHtml(r.district||'')}" data-chamber="${_escHtml(r.chamber||'')}" data-url="${_safeUrl(r.url||'')}" data-level="state" style="display:flex;justify-content:space-between;align-items:center;padding:3px 0;border-bottom:1px dashed var(--border);font-size:10.5px">
+    <label style="display:flex;align-items:center;gap:8px;cursor:pointer;flex:1;min-width:0">
+      <input type="checkbox" class="rep-pick" onchange="_updateSelectedRepCount()" style="flex-shrink:0;cursor:pointer">
+      <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${_escHtml(r.name)}${_partyBadge(r.party)}${r.district?` <span style="color:var(--text3);font-size:10px">· ${_escHtml(r.district)}</span>`:''}</span>
+    </label>
+    ${r.url ? `<a class="rep-link" href="${_safeUrl(r.url)}" target="_blank" rel="noopener" style="flex-shrink:0">↗</a>` : ''}
   </div>`;
-  const cap = (arr, n=8) => arr.slice(0, n);
+  const renderChamber = (arr, cap) => {
+    return arr.map((r, i) => row(r, i >= cap)).join('') +
+      (arr.length > cap ? `<button type="button" onclick="_expandReps(this)" style="margin-top:6px;font-size:10px;padding:4px 10px;border-radius:4px;border:1px solid var(--border);background:var(--bg3);color:var(--teal);cursor:pointer;font-family:inherit">Show all ${arr.length} ▾</button>` : '');
+  };
   return `
-    <div class="rep-card">
+    <div class="rep-card rep-chamber">
       <h4>🏛 ${_escHtml(state)} Legislature <span style="font-size:9px;color:var(--text3);font-weight:400;margin-left:6px">live · openstates</span></h4>
       <p style="font-size:10px">State legislators control family court jurisdiction, support guidelines, and judicial conduct commissions.</p>
-      ${upper.length ? `<div style="margin-top:6px"><div class="rep-section-lbl">Upper chamber (${upper.length})</div>${cap(upper).map(row).join('')}${upper.length>8?`<div style="font-size:9px;color:var(--text3);margin-top:3px">+ ${upper.length-8} more</div>`:''}</div>` : ''}
-      ${lower.length ? `<div style="margin-top:8px"><div class="rep-section-lbl">Lower chamber (${lower.length})</div>${cap(lower).map(row).join('')}${lower.length>8?`<div style="font-size:9px;color:var(--text3);margin-top:3px">+ ${lower.length-8} more</div>`:''}</div>` : ''}
+      ${upper.length ? `<div class="rep-chamber" style="margin-top:6px"><div class="rep-section-lbl">Upper chamber (${upper.length}) <label style="font-size:9.5px;color:var(--text3);font-weight:400;margin-left:8px;cursor:pointer"><input type="checkbox" onchange="_selectAllReps(this)" style="vertical-align:middle;margin-right:3px">Select all</label></div>${renderChamber(upper, 8)}</div>` : ''}
+      ${lower.length ? `<div class="rep-chamber" style="margin-top:8px"><div class="rep-section-lbl">Lower chamber (${lower.length}) <label style="font-size:9.5px;color:var(--text3);font-weight:400;margin-left:8px;cursor:pointer"><input type="checkbox" onchange="_selectAllReps(this)" style="vertical-align:middle;margin-right:3px">Select all</label></div>${renderChamber(lower, 8)}</div>` : ''}
     </div>`;
 }
 
@@ -8658,13 +10097,39 @@ async function generateRepLetter() {
 
   const stateStats = fin ? `${state} IV-D data (HHS OCSE FY${fin.year||''}): $${fin.ivd}M collected annually, ${fin.cases.toLocaleString()} open cases, $${fin.avg_order}/month average order, $${fin.arrears}M in total arrears, $${fin.incentive}M federal incentive, ${fin.workers||'?'} IV-D staff (FTE).` : '';
 
-  // Pull real rep names for the letter prompt.
-  const fed   = _REP_CACHE.federal[ab] || [];
-  const sens  = fed.filter(r => /senate/i.test(r.chamber)).map(r => `${r.name}${r.party?' ('+r.party.charAt(0)+')':''}`).slice(0,2);
-  const reps  = fed.filter(r => /house/i.test(r.chamber)).map(r => `${r.name}${r.party?' ('+r.party.charAt(0)+')':''}${r.district?' dist '+r.district:''}`).slice(0,10);
-  const stateLegs = _REP_CACHE.state[ab.toLowerCase()] || [];
-  const upperLeg  = stateLegs.filter(l => /upper|senate/i.test(l.chamber||'')).slice(0,3).map(l => l.name);
-  const lowerLeg  = stateLegs.filter(l => /lower|house|assembly/i.test(l.chamber||'')).slice(0,3).map(l => l.name);
+  // Pull real rep names for the letter prompt. If the user checked specific
+  // reps in the delegation panel, honor that selection — the letter is
+  // addressed only to those names. Otherwise fall back to the full sample
+  // of the delegation (senators, first 10 House, sample of state legs).
+  const selectedRows = Array.from(document.querySelectorAll('#rep-contact-cards .rep-row')).filter(r => {
+    const cb = r.querySelector('input.rep-pick');
+    return cb && cb.checked;
+  });
+  const selected = selectedRows.map(r => ({
+    name:     r.dataset.name || '',
+    party:    r.dataset.party || '',
+    district: r.dataset.district || '',
+    chamber:  (r.dataset.chamber || '').toLowerCase(),
+    level:    r.dataset.level === 'state' ? 'state' : 'federal',
+    url:      r.dataset.url || '',
+  }));
+  const fmt = r => `${r.name}${r.party?' ('+r.party.charAt(0)+')':''}${r.district?' dist '+r.district:''}`;
+  let sens, reps, upperLeg, lowerLeg;
+  if (selected.length) {
+    const fedSel   = selected.filter(r => r.level === 'federal');
+    const stateSel = selected.filter(r => r.level === 'state');
+    sens     = fedSel.filter(r => /senate/.test(r.chamber)).map(fmt);
+    reps     = fedSel.filter(r => /house/.test(r.chamber)).map(fmt);
+    upperLeg = stateSel.filter(r => /upper|senate/.test(r.chamber)).map(r => r.name);
+    lowerLeg = stateSel.filter(r => /lower|house|assembly/.test(r.chamber)).map(r => r.name);
+  } else {
+    const fed   = _REP_CACHE.federal[ab] || [];
+    sens  = fed.filter(r => /senate/i.test(r.chamber)).map(r => `${r.name}${r.party?' ('+r.party.charAt(0)+')':''}`).slice(0,2);
+    reps  = fed.filter(r => /house/i.test(r.chamber)).map(r => `${r.name}${r.party?' ('+r.party.charAt(0)+')':''}${r.district?' dist '+r.district:''}`).slice(0,10);
+    const stateLegs = _REP_CACHE.state[ab.toLowerCase()] || [];
+    upperLeg  = stateLegs.filter(l => /upper|senate/i.test(l.chamber||'')).slice(0,3).map(l => l.name);
+    lowerLeg  = stateLegs.filter(l => /lower|house|assembly/i.test(l.chamber||'')).slice(0,3).map(l => l.name);
+  }
 
   // Latest ACF snapshot for the state (collection rate, arrears, caseload).
   let acfLine = '';
@@ -8685,7 +10150,18 @@ async function generateRepLetter() {
 
   const zipLine = /^[0-9]{5}$/.test(zip) ? `Constituent's ZIP: ${zip} — if the federal delegation list includes a House member whose district covers that ZIP, prefer that rep for the House salutation.` : '';
 
-  const repNamesBlock = (sens.length || reps.length || upperLeg.length || lowerLeg.length)
+  // If the constituent ticked specific reps, tell the AI to address ONLY
+  // those — no "Dear [Name]" placeholder fallback. This is the clear-intent
+  // case and the letter should name them directly.
+  const explicitSelection = selected.length > 0;
+  const selectionBanner = explicitSelection
+    ? `The constituent SPECIFICALLY SELECTED these ${selected.length} recipient${selected.length===1?'':'s'}. Address the letter to them directly by name (no bracketed placeholders). If multiple, list all in the recipients block and open with a collective salutation like "Dear Senators Smith and Jones" or "Dear Members of the Pennsylvania State Senate".
+Selected recipients:
+${selected.map(r => `- ${r.name}${r.party?' ('+r.party+')':''}${r.district?' dist '+r.district:''}${r.chamber?' · '+r.chamber:''}${r.level==='state'?' · state':' · federal'}`).join('\n')}`
+    : '';
+
+  const repNamesBlock = explicitSelection ? selectionBanner :
+    (sens.length || reps.length || upperLeg.length || lowerLeg.length)
     ? `Current federal delegation for ${state}:
 - US Senators: ${sens.join('; ') || '(unknown)'}
 - US House (top of list): ${reps.join('; ') || '(unknown)'}
@@ -8816,30 +10292,125 @@ function collectDbProfile() {
 </script>
 <script>
 
+// Live ticker values — all derived from the JUDGES roster and ACF data,
+// no hardcoded counts. Judge/state counts update as new batches land;
+// IV-D dollar totals come from the ACF file the ticker used to lie about.
+function _tickerJudgesTracked(){
+  try { return Array.isArray(window.JUDGES) ? window.JUDGES.length : 0; } catch(e){ return 0; }
+}
+function _tickerStatesCovered(){
+  try {
+    var set = new Set();
+    (window.JURISDICTIONS || []).forEach(function(j){
+      if (j && j.state && (j.status === 'populated' || (j.judgeCount || 0) > 0)) set.add(j.state);
+    });
+    (window.JUDGES || []).forEach(function(j){ if (j && j.state) set.add(j.state); });
+    return set.size;
+  } catch(e){ return 0; }
+}
+function _tickerACFTotals(){
+  // Derived from _ACF_DATA if already loaded. If not loaded, kicks off a
+  // load and the ticker refreshes when it completes.
+  var out = { collected: null, arrears: null, caseload: null, perChild: null, year: null };
+  try {
+    var acf = window._ACF_DATA;
+    if (!acf || !acf.states) return out;
+    var years = acf.fiscalYearsCovered || [];
+    var yr = years.length ? years[years.length-1] : null;
+    var totC = 0, totA = 0, totCL = 0, totKids = 0;
+    Object.values(acf.states).forEach(function(st){
+      var m = st.metrics || {};
+      if (m.distributedCollections && m.distributedCollections[yr] != null) totC += m.distributedCollections[yr];
+      if (m.arrears               && m.arrears[yr]               != null) totA += m.arrears[yr];
+      if (m.caseload              && m.caseload[yr]              != null) totCL += m.caseload[yr];
+      if (m.childrenInCases       && m.childrenInCases[yr]       != null) totKids += m.childrenInCases[yr];
+    });
+    out.collected = totC;
+    out.arrears   = totA;
+    out.caseload  = totCL;
+    out.perChild  = totKids > 0 ? Math.round(totC / totKids) : null;
+    out.year      = yr;
+  } catch(e){}
+  return out;
+}
+function _fmtBig$(v){
+  if (v == null) return '—';
+  if (v >= 1e9) return '$' + (v/1e9).toFixed(1) + 'B';
+  if (v >= 1e6) return '$' + (v/1e6).toFixed(1) + 'M';
+  return '$' + Math.round(v).toLocaleString();
+}
+function _fmtBigCount(v){
+  if (v == null) return '—';
+  if (v >= 1e6) return (v/1e6).toFixed(1) + 'M';
+  if (v >= 1e3) return (v/1e3).toFixed(0) + 'K';
+  return String(v);
+}
+
 function buildTicker() {
   var track = document.getElementById('tickerTrack');
   if (!track) return;
+  var acf = _tickerACFTotals();
+  var yrLabel = acf.year ? ' (FY' + acf.year + ')' : '';
   var items = [
-    { label: 'Cases in tracker',       val: function(){ return (allCases||[]).length; },             fmt: function(v){ return v.toLocaleString(); } },
-    { label: 'Avg non-primary custody',val: function(){ var c=allCases.filter(x=>x.pct>0); return c.length?Math.round(c.reduce((a,b)=>a+b.pct,0)/c.length):14; }, fmt: function(v){ return v+'%'; } },
-    { label: 'Total days from children',val: function(){ return allCases.reduce((a,b)=>a+(b.daysNoChild||0),0); }, fmt: function(v){ return v.toLocaleString(); } },
-    { label: 'Judges tracked',          val: function(){ return 457; },                               fmt: function(v){ return v; } },
-    { label: 'States covered',          val: function(){ return 21; },                                fmt: function(v){ return v+'/50'; } },
-    { label: 'National IV-D collected', val: function(){ return '$32.7B'; },                          fmt: function(v){ return v; } },
-    { label: 'National arrears',        val: function(){ return '$115B'; },                           fmt: function(v){ return v; } },
-    { label: 'Open IV-D cases',         val: function(){ return '14.7M'; },                          fmt: function(v){ return v; } },
-    { label: 'Gag orders tracked/yr',   val: function(){ var c=allCases.filter(x=>x.gag>0); return c.reduce((a,b)=>a+(b.gag||0),0); }, fmt: function(v){ return v.toLocaleString(); } },
-    { label: 'Avg support order',       val: function(){ var c=allCases.filter(x=>x.support>0); return c.length?Math.round(c.reduce((a,b)=>a+b.support,0)/c.length):0; }, fmt: function(v){ return v?'$'+v+'/mo':'--'; } },
-    { label: 'Per child IV-D revenue',  val: function(){ return '$2,182'; },                         fmt: function(v){ return v+'/yr (FY2024)'; } },
+    { label: 'Cases in tracker',        val: function(){ return (allCases||[]).length; },                                                                                  fmt: function(v){ return v.toLocaleString(); } },
+    { label: 'Avg non-primary custody', val: function(){ var c=allCases.filter(function(x){return x.pct>0;}); return c.length?Math.round(c.reduce(function(a,b){return a+b.pct;},0)/c.length):14; }, fmt: function(v){ return v+'%'; } },
+    { label: 'Total days from children',val: function(){ return allCases.reduce(function(a,b){return a+(b.daysNoChild||0);},0); }, fmt: function(v){ return v.toLocaleString(); } },
+    { label: 'Judges tracked',          val: _tickerJudgesTracked, fmt: function(v){ return v.toLocaleString(); } },
+    { label: 'Jurisdictions covered',   val: function(){ return (window.JURISDICTIONS||[]).filter(function(j){return j.status==='populated'||(j.judgeCount||0)>0;}).length; }, fmt: function(v){ return v.toLocaleString(); } },
+    { label: 'States covered',          val: _tickerStatesCovered,  fmt: function(v){ return v+'/50'; } },
+    { label: 'National IV-D collected' + yrLabel, val: function(){ return acf.collected; }, fmt: _fmtBig$ },
+    { label: 'National arrears' + yrLabel,        val: function(){ return acf.arrears;   }, fmt: _fmtBig$ },
+    { label: 'Open IV-D cases' + yrLabel,         val: function(){ return acf.caseload;  }, fmt: _fmtBigCount },
+    { label: 'Per child IV-D revenue' + yrLabel,  val: function(){ return acf.perChild;  }, fmt: function(v){ return v==null?'—':'$'+v.toLocaleString()+'/yr'; } },
+    { label: 'Gag orders tracked/yr',   val: function(){ var c=allCases.filter(function(x){return x.gag>0;}); return c.reduce(function(a,b){return a+(b.gag||0);},0); }, fmt: function(v){ return v.toLocaleString(); } },
+    { label: 'Avg support order',       val: function(){ var c=allCases.filter(function(x){return x.support>0;}); return c.length?Math.round(c.reduce(function(a,b){return a+b.support;},0)/c.length):0; }, fmt: function(v){ return v?'$'+v+'/mo':'--'; } },
   ];
-  var html = items.map(function(it){
+  // Build visual ticker + a parallel plain-text list for screen readers.
+  var resolved = items.map(function(it){
     var v = it.val();
-    return '<div class="ticker-item"><span style="color:var(--text3)">' + it.label + '</span> <span class="ticker-sep">·</span> <strong>' + it.fmt(v) + '</strong></div>';
+    return { label: it.label, display: it.fmt(v) };
+  });
+  var html = resolved.map(function(it){
+    return '<div class="ticker-item"><span style="color:var(--text3)">' + _esc(it.label) + '</span> <span class="ticker-sep">·</span> <strong>' + _esc(it.display) + '</strong></div>';
   }).join('<span class="ticker-sep" style="color:var(--border2);font-size:14px">|</span>');
-  // Duplicate for seamless loop
   track.innerHTML = html + html;
+
+  var sr = document.getElementById('tickerSR');
+  if (sr) {
+    sr.innerHTML = resolved.map(function(it){
+      return '<li>' + _esc(it.label) + ': ' + _esc(it.display) + '</li>';
+    }).join('');
+  }
 }
-document.addEventListener('DOMContentLoaded', function(){ setTimeout(buildTicker, 500); });
+// Masthead populator — date in editorial format ("April 27, 2026") + judge
+// counter once judges_verified.json has loaded. Uses a polling pattern
+// because JUDGES becomes available asynchronously and we want the masthead
+// to stop saying "—" the moment the data is in scope.
+function _populateMasthead(){
+  var d = document.getElementById('mh-date');
+  if (d) {
+    var months = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+    var now = new Date();
+    d.textContent = months[now.getMonth()] + ' ' + now.getDate() + ', ' + now.getFullYear();
+  }
+  var c = document.getElementById('mh-counter');
+  if (c && typeof JUDGES !== 'undefined' && JUDGES.length) {
+    c.textContent = JUDGES.length.toLocaleString() + ' judges of record';
+  }
+}
+document.addEventListener('DOMContentLoaded', function(){ _populateMasthead(); var i=0; var t=setInterval(function(){_populateMasthead(); if(typeof JUDGES!=='undefined'&&JUDGES.length){clearInterval(t);} if(++i>30) clearInterval(t);}, 500); });
+document.addEventListener('DOMContentLoaded', function(){
+  // Build once ASAP, then rebuild after JUDGES + ACF have loaded so the
+  // numbers stop being stale.
+  setTimeout(buildTicker, 500);
+  setTimeout(function(){
+    if (typeof loadACFData === 'function') {
+      loadACFData().then(buildTicker).catch(function(){ buildTicker(); });
+    } else {
+      buildTicker();
+    }
+  }, 1500);
+});
 
 // ============================================================
 // WARRANT CANARY + LEGISLATION TICKER
@@ -8958,6 +10529,13 @@ function loadLegislationFeed(){
                '</a>';
       }).join('');
       track.innerHTML = items + items;  // duplicate for loop
+      // Scale duration to content size so each bill spends enough time on
+      // screen to be readable. User feedback repeatedly: the banner was
+      // scrolling too fast. Bumped floor from 60s → 300s and per-bill from
+      // 8s → 24s so a bill sits on screen ~20 seconds. The CSS also sets a
+      // 240s default in case this runs before the feed is known.
+      var seconds = Math.max(300, bills.length * 24);
+      track.style.animationDuration = seconds + 's';
       bar.classList.add('active');
     })
     .catch(function(){ /* no feed yet — cron hasn't populated it; leave banner hidden */ });
@@ -9143,5 +10721,6 @@ function prefillSubmitForCounty(state, county) {
 }
 </script>
 
+</main>
 </body>
 </html>
