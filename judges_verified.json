@@ -60284,16 +60284,24 @@
       "id": "jx_te_burnet",
       "state": "Texas",
       "county": "Burnet County",
-      "courtSystem": "Burnet County District Court — Family Law",
-      "status": "pending",
+      "courtSystem": "District Courts (multi-county; 33rd and 424th serve Burnet + Llano + Blanco + San Saba)",
+      "courthouse": "Burnet County District Courts, 1701 E. Polk St., Suite 74, Burnet, TX 78611",
       "jtcName": "Texas State Commission on Judicial Conduct",
       "jtcUrl": "https://www.scjc.texas.gov",
-      "barVerifyUrl": "",
-      "directoryUrl": "",
-      "source": "SCAFFOLD_AUTO",
-      "_note": "Scaffolded pending entry. State-level links inherited from populated entries.",
-      "judges": [],
-      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/"
+      "barVerifyUrl": "https://www.texasbar.com/AM/Template.cfm?Section=Find_A_Lawyer",
+      "directoryUrl": "http://www.dcourttexas.org/",
+      "source": "BURNET_OFFICIAL_2026",
+      "_sources": {
+        "BURNET_OFFICIAL_2026": "dcourttexas.org — joint official site for 33rd and 424th DC (Burnet, Llano, Blanco, San Saba)"
+      },
+      "judges": [
+        { "id": "j_tx_burnet_33",  "name": "Hon. J. Allan Garrett", "initials": "JAG", "court": "33rd District Court (Burnet + Llano + Blanco + San Saba)",  "dept": "33rd Judicial District",  "address": "1701 E. Polk St., Suite 74, Burnet, TX 78611", "phone": null, "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["BURNET_OFFICIAL_2026"] },
+        { "id": "j_tx_burnet_424", "name": "Hon. Evan Stubbs",      "initials": "ES",  "court": "424th District Court (Burnet + Llano + Blanco + San Saba)", "dept": "424th Judicial District", "address": "1701 E. Polk St., Suite 74, Burnet, TX 78611", "phone": null, "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["BURNET_OFFICIAL_2026"] }
+      ],
+      "address": "1701 E. Polk St., Suite 74, Burnet, TX 78611",
+      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/",
+      "status": "populated",
+      "notes": "2 District Courts, both multi-county. Same two judges sit in Llano, Blanco, and San Saba. Both hear concurrent family-law matters."
     },
     {
       "id": "jx_te_caldwell",
@@ -60664,31 +60672,47 @@
       "id": "jx_te_cooke",
       "state": "Texas",
       "county": "Cooke County",
-      "courtSystem": "Cooke County District Court — Family Law",
-      "status": "pending",
+      "courtSystem": "District Court (general jurisdiction; family law)",
+      "courthouse": "Cooke County Courthouse, 101 S. Dixon St., Gainesville, TX 76240",
       "jtcName": "Texas State Commission on Judicial Conduct",
       "jtcUrl": "https://www.scjc.texas.gov",
-      "barVerifyUrl": "",
-      "directoryUrl": "",
-      "source": "SCAFFOLD_AUTO",
-      "_note": "Scaffolded pending entry. State-level links inherited from populated entries.",
-      "judges": [],
-      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/"
+      "barVerifyUrl": "https://www.texasbar.com/AM/Template.cfm?Section=Find_A_Lawyer",
+      "directoryUrl": "https://www.co.cooke.tx.us/page/cooke.DC",
+      "source": "COOKE_OFFICIAL_2026",
+      "_sources": {
+        "COOKE_235_OFFICIAL": "co.cooke.tx.us/page/cooke.DC — 235th DC (Haverkamp)"
+      },
+      "judges": [
+        { "id": "j_tx_cooke_235", "name": "Hon. Janelle Haverkamp", "initials": "JH", "court": "235th District Court", "dept": "235th Judicial District", "address": "101 S. Dixon St., Gainesville, TX 76240", "phone": "940-668-5450", "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["COOKE_235_OFFICIAL"] }
+      ],
+      "address": "101 S. Dixon St., Gainesville, TX 76240",
+      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/",
+      "status": "populated",
+      "notes": "1 District Court (235th) with concurrent family-law jurisdiction. Note: Haverkamp was recused from ~397 cases in April 2025 (conflict with DA John Warren); pending matters reassigned per Presiding Judge David Evans order."
     },
     {
       "id": "jx_te_coryell",
       "state": "Texas",
       "county": "Coryell County",
-      "courtSystem": "Coryell County District Court — Family Law",
-      "status": "pending",
+      "courtSystem": "District Courts (general jurisdiction; family law)",
+      "courthouse": "Coryell County Courthouse, 620 E. Main St., Gatesville, TX 76528",
       "jtcName": "Texas State Commission on Judicial Conduct",
       "jtcUrl": "https://www.scjc.texas.gov",
-      "barVerifyUrl": "",
-      "directoryUrl": "",
-      "source": "SCAFFOLD_AUTO",
-      "_note": "Scaffolded pending entry. State-level links inherited from populated entries.",
-      "judges": [],
-      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/"
+      "barVerifyUrl": "https://www.texasbar.com/AM/Template.cfm?Section=Find_A_Lawyer",
+      "directoryUrl": "https://www.coryellcounty.org/page/coryell.District%2052nd",
+      "source": "CORYELL_OFFICIAL_2026",
+      "_sources": {
+        "CORYELL_52_OFFICIAL": "coryellcounty.org/page/coryell.District%2052nd — 52nd DC (Farrell)",
+        "CORYELL_440_OFFICIAL": "coryellcounty.org/page/coryell.District%20440th — 440th DC (Kinsey)"
+      },
+      "judges": [
+        { "id": "j_tx_coryell_52",  "name": "Hon. Trent D. Farrell", "initials": "TDF", "court": "52nd District Court",  "dept": "52nd Judicial District",  "address": "620 E. Main St., 2nd Floor, Gatesville, TX 76528", "phone": "254-865-5911", "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["CORYELL_52_OFFICIAL"] },
+        { "id": "j_tx_coryell_440", "name": "Hon. Grant Kinsey",     "initials": "GK",  "court": "440th District Court", "dept": "440th Judicial District", "address": "702 E. Leon St., Gatesville, TX 76528",            "phone": "254-865-5911", "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["CORYELL_440_OFFICIAL"] }
+      ],
+      "address": "620 E. Main St., Gatesville, TX 76528",
+      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/",
+      "status": "populated",
+      "notes": "2 District Courts. 52nd at main courthouse; 440th at the County Annex (702 E. Leon). Both hear concurrent family-law matters."
     },
     {
       "id": "jx_te_cottle",
@@ -63895,16 +63919,26 @@
       "id": "jx_te_san_patricio",
       "state": "Texas",
       "county": "San Patricio County",
-      "courtSystem": "San Patricio County District Court — Family Law",
-      "status": "pending",
+      "courtSystem": "District Courts (multi-county; serve Aransas + Bee + Live Oak + McMullen + San Patricio)",
+      "courthouse": "San Patricio County Courthouse, 400 W. Sinton St., Sinton, TX 78387",
       "jtcName": "Texas State Commission on Judicial Conduct",
       "jtcUrl": "https://www.scjc.texas.gov",
-      "barVerifyUrl": "",
-      "directoryUrl": "",
-      "source": "SCAFFOLD_AUTO",
-      "_note": "Scaffolded pending entry. State-level links inherited from populated entries.",
-      "judges": [],
-      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/"
+      "barVerifyUrl": "https://www.texasbar.com/AM/Template.cfm?Section=Find_A_Lawyer",
+      "directoryUrl": "https://www.sanpatriciocountytx.gov/page/district.court",
+      "source": "SANPATRICIO_OFFICIAL_2026",
+      "_sources": {
+        "SANPATRICIO_OFFICIAL_2026": "sanpatriciocountytx.gov/page/district.court — official San Patricio DC info",
+        "SANPATRICIO_36156343_OFFICIAL": "36-156-343districtcourts.org — joint site for the three multi-county district courts"
+      },
+      "judges": [
+        { "id": "j_tx_sanpatricio_36",  "name": "Hon. Starr Bauer",        "initials": "SB",  "court": "36th District Court (Aransas + Bee + Live Oak + McMullen + San Patricio)",  "dept": "36th Judicial District",  "address": "PO Box 700, Sinton, TX 78387", "phone": "361-364-9310", "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["SANPATRICIO_OFFICIAL_2026", "SANPATRICIO_36156343_OFFICIAL"] },
+        { "id": "j_tx_sanpatricio_156", "name": "Hon. Patrick L. Flanigan", "initials": "PLF", "court": "156th District Court (Aransas + Bee + Live Oak + McMullen + San Patricio)", "dept": "156th Judicial District", "address": "PO Box 700, Sinton, TX 78387", "phone": "361-364-9310", "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["SANPATRICIO_OFFICIAL_2026", "SANPATRICIO_36156343_OFFICIAL"] },
+        { "id": "j_tx_sanpatricio_343", "name": "Hon. Jana Whatley",       "initials": "JW",  "court": "343rd District Court (Aransas + Bee + Live Oak + McMullen + San Patricio)", "dept": "343rd Judicial District", "address": "PO Box 700, Sinton, TX 78387", "phone": "361-364-9310", "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["SANPATRICIO_OFFICIAL_2026", "SANPATRICIO_36156343_OFFICIAL"] }
+      ],
+      "address": "400 W. Sinton St., Sinton, TX 78387",
+      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/",
+      "status": "populated",
+      "notes": "3 District Courts (36th/156th/343rd) serve a 5-county district. All hear concurrent civil/criminal/family. The same three judges also sit in Aransas, Bee, Live Oak, and McMullen."
     },
     {
       "id": "jx_te_san_saba",
@@ -64376,16 +64410,26 @@
       "id": "jx_te_walker",
       "state": "Texas",
       "county": "Walker County",
-      "courtSystem": "Walker County District Court — Family Law",
-      "status": "pending",
+      "courtSystem": "District Courts (multi-county; 12th covers Grimes + Walker; 278th covers Leon + Madison + Walker)",
+      "courthouse": "Walker County Courthouse, 1100 University Ave., Huntsville, TX 77340",
       "jtcName": "Texas State Commission on Judicial Conduct",
       "jtcUrl": "https://www.scjc.texas.gov",
-      "barVerifyUrl": "",
-      "directoryUrl": "",
-      "source": "SCAFFOLD_AUTO",
-      "_note": "Scaffolded pending entry. State-level links inherited from populated entries.",
-      "judges": [],
-      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/"
+      "barVerifyUrl": "https://www.texasbar.com/AM/Template.cfm?Section=Find_A_Lawyer",
+      "directoryUrl": "https://www.co.walker.tx.us/department/index.php?structureid=2",
+      "source": "WALKER_TX_OFFICIAL_2026",
+      "_sources": {
+        "WALKER_TX_12_OFFICIAL": "co.walker.tx.us/department/index.php?structureid=2 — 12th DC (Moorman)",
+        "WALKER_TX_278_OFFICIAL": "co.walker.tx.us/department/index.php?structureid=3 — 278th DC (Sorensen)",
+        "WALKER_TX_278_ABBOTT": "gov.texas.gov — Gov. Abbott appointed Tracy Sorensen to 278th DC effective Jan 1 2025 (term ends Dec 31 2026)"
+      },
+      "judges": [
+        { "id": "j_tx_walker_12",  "name": "Hon. David Moorman",   "initials": "DM", "court": "12th District Court (Grimes + Walker)",            "dept": "12th Judicial District",  "address": "1100 University Ave., Huntsville, TX 77340", "phone": "936-436-4915", "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["WALKER_TX_12_OFFICIAL"] },
+        { "id": "j_tx_walker_278", "name": "Hon. Tracy Sorensen",  "initials": "TS", "court": "278th District Court (Leon + Madison + Walker)",   "dept": "278th Judicial District", "address": "1100 University Ave., Huntsville, TX 77340", "phone": "936-436-4916", "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["WALKER_TX_278_OFFICIAL", "WALKER_TX_278_ABBOTT"] }
+      ],
+      "address": "1100 University Ave., Huntsville, TX 77340",
+      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/",
+      "status": "populated",
+      "notes": "2 District Courts, both multi-county. Both have concurrent family-law jurisdiction. 278th term expires Dec 31 2026 (Sorensen appointed by Gov. Abbott Jan 2025)."
     },
     {
       "id": "jx_te_waller",
@@ -64684,16 +64728,24 @@
       "id": "jx_te_wise",
       "state": "Texas",
       "county": "Wise County",
-      "courtSystem": "Wise County District Court — Family Law",
-      "status": "pending",
+      "courtSystem": "District Court (general jurisdiction; family law)",
+      "courthouse": "Wise County Courthouse, 200 N. Trinity St., Decatur, TX 76234",
       "jtcName": "Texas State Commission on Judicial Conduct",
       "jtcUrl": "https://www.scjc.texas.gov",
-      "barVerifyUrl": "",
-      "directoryUrl": "",
-      "source": "SCAFFOLD_AUTO",
-      "_note": "Scaffolded pending entry. State-level links inherited from populated entries.",
-      "judges": [],
-      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/"
+      "barVerifyUrl": "https://www.texasbar.com/AM/Template.cfm?Section=Find_A_Lawyer",
+      "directoryUrl": "https://www.co.wise.tx.us/156/Court-Department",
+      "source": "WISE_OFFICIAL_2026",
+      "_sources": {
+        "WISE_271_OFFICIAL": "co.wise.tx.us/466/Court-Contact-Information — 271st DC contact",
+        "WISE_271_ABBOTT": "gov.texas.gov — Gov. Abbott appointed Brock Smith Judge of 271st DC"
+      },
+      "judges": [
+        { "id": "j_tx_wise_271", "name": "Hon. Brock Smith", "initials": "BS", "court": "271st District Court", "dept": "271st Judicial District", "address": "200 N. Trinity St., Decatur, TX 76234", "phone": "940-627-3200", "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["WISE_271_OFFICIAL", "WISE_271_ABBOTT"] }
+      ],
+      "address": "200 N. Trinity St., Decatur, TX 76234",
+      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/",
+      "status": "populated",
+      "notes": "1 District Court. Smith reportedly aging out (mandatory retirement); Paul Belew announced run for 2026 primary. 271st has concurrent family-law jurisdiction."
     },
     {
       "id": "jx_te_wood",
