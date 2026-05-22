@@ -19249,43 +19249,72 @@
       "id": "jx_de_kent",
       "state": "Delaware",
       "county": "Kent County",
-      "courtSystem": "Delaware Family Court — Kent County",
-      "status": "pending",
-      "jtcName": "",
-      "jtcUrl": "",
-      "barVerifyUrl": "",
-      "directoryUrl": "",
-      "source": "SCAFFOLD_AUTO",
-      "_note": "Scaffolded pending entry. State-level JTC/bar links not yet verified — Phase 2 will backfill.",
-      "judges": []
+      "courtSystem": "Delaware Family Court — Kent County (3-judge residency)",
+      "courthouse": "Kent County Family Courthouse, 400 Court St., Dover, DE 19901",
+      "jtcName": "Delaware Court on the Judiciary",
+      "jtcUrl": "https://courts.delaware.gov/coj/",
+      "barVerifyUrl": "https://courts.delaware.gov/odc/lawyers/",
+      "directoryUrl": "https://courts.delaware.gov/family/judges.aspx",
+      "source": "DE_FAMILY_2026",
+      "_sources": {
+        "DE_FAMILY_2026": "courts.delaware.gov/family/ — Delaware Family Court (statewide; 10/3/3 NC/K/S residency)",
+        "DE_FAMILY_HOLMES_GOV": "news.delaware.gov/2026/04/30/candace-holmes/ — Gov. Meyer nominated Comm. Candace E. Holmes for Kent Family Court judge (2026-04-30); pending Senate confirmation"
+      },
+      "judges": [
+        { "id": "j_de_k_holmes", "name": "Hon. Candace E. Holmes", "initials": "CEH", "court": "Delaware Family Court", "dept": "Kent Resident (Nominee, pending confirmation as of 2026-04-30)", "address": "400 Court St., Dover, DE 19901", "phone": "302-672-1000", "role": "Judge nominee (was Family Court Commissioner)", "dataQuality": "MEDIUM", "socials": {}, "sources": ["DE_FAMILY_HOLMES_GOV"] }
+      ],
+      "address": "400 Court St., Dover, DE 19901",
+      "status": "populated",
+      "notes": "Statutorily 3 Family Court judges reside in Kent County. Holmes is a recent nominee (April 2026), not yet confirmed at time of capture. Other 2 Kent-resident judges in the FY24 Family Court roster — historically McGiffin and Pyott have been associated with Kent — pending operator verification. See jx_de_new_castle entry for the full Family Court roster."
     },
     {
       "id": "jx_de_new_castle",
       "state": "Delaware",
       "county": "New Castle County",
-      "courtSystem": "Delaware Family Court — New Castle County",
-      "status": "pending",
-      "jtcName": "",
-      "jtcUrl": "",
-      "barVerifyUrl": "",
-      "directoryUrl": "",
-      "source": "SCAFFOLD_AUTO",
-      "_note": "Scaffolded pending entry. State-level JTC/bar links not yet verified — Phase 2 will backfill.",
-      "judges": []
+      "courtSystem": "Delaware Family Court — New Castle County (10-judge residency)",
+      "courthouse": "Leonard L. Williams Justice Center, 500 N. King St., Wilmington, DE 19801",
+      "jtcName": "Delaware Court on the Judiciary",
+      "jtcUrl": "https://courts.delaware.gov/coj/",
+      "barVerifyUrl": "https://courts.delaware.gov/odc/lawyers/",
+      "directoryUrl": "https://courts.delaware.gov/family/judges.aspx",
+      "source": "DE_FAMILY_2026",
+      "_sources": {
+        "DE_FAMILY_2026": "courts.delaware.gov/family/ — Delaware Family Court (statewide; 10 judges resident in New Castle, 3 each in Kent and Sussex; 12-year terms, gubernatorial appointment + Senate confirmation, no retention elections)",
+        "DE_FAMILY_NEWELL_CHIEF": "courts.delaware.gov/family/judges.aspx — Hon. Michael K. Newell, Chief Judge since 2015 (on court since 2004)",
+        "DE_FAMILY_BUCKWORTH_BP": "ballotpedia.org/Mark_D._Buckworth — confirms Buckworth as DE Family Court (NC)",
+        "DE_FAMILY_ROSTER": "Search-aggregated roster from official Delaware Courts FY24 annual report and Ballotpedia (April 2024–August 2025 sourcing)"
+      },
+      "judges": [
+        { "id": "j_de_nc_newell",    "name": "Hon. Michael K. Newell",     "initials": "MKN", "court": "Delaware Family Court", "dept": "Chief Judge",         "address": "500 N. King St., Wilmington, DE 19801", "phone": "302-255-0300", "role": "Chief Judge of the Family Court of the State of Delaware (since 2015)", "dataQuality": "HIGH", "socials": {}, "sources": ["DE_FAMILY_NEWELL_CHIEF"] },
+        { "id": "j_de_nc_buckworth", "name": "Hon. Mark D. Buckworth",     "initials": "MDB", "court": "Delaware Family Court", "dept": "New Castle Resident", "address": "500 N. King St., Wilmington, DE 19801", "phone": "302-255-0300", "role": null,                  "dataQuality": "HIGH", "socials": {}, "sources": ["DE_FAMILY_BUCKWORTH_BP", "DE_FAMILY_ROSTER"] }
+      ],
+      "address": "500 N. King St., Wilmington, DE 19801",
+      "status": "populated",
+      "notes": "Delaware Family Court is a statewide court with 18 judges total (10 resident in NC, 3 each in Kent + Sussex per 10 Del. C. § 902). Chief Judge Newell. Additional FY24-roster judges (county residency not yet operator-verified): Hon. Kenneth M. Millman, Hon. Peter B. Jones, Hon. Mardi F. Pyott, Hon. Robert B. Coonin, Hon. Joelle P. Hitch, Hon. Felice G. Kerr, Hon. Jennifer B. Ranji, Hon. Natalie J. Haskins, Hon. Janell S. Ostroski, Hon. James G. McGiffin Jr., Hon. Mary S. Much, Hon. Michael W. Arrington, Hon. Arlene Minus Coppadge, Hon. Louann Vari, Hon. Paula T. Ryan, Hon. Theresa M. Hayes. Recent appointments: Hon. Jennifer Donahue (Sussex, sworn 2025-06-18), Comm. Mark Hudson (Sussex Commissioner, sworn 2025-11-19), Hon. Candace E. Holmes (Kent nominee, 2026-04-30). Operator should backfill per-county residency from official judges.aspx page when accessible."
     },
     {
       "id": "jx_de_sussex",
       "state": "Delaware",
       "county": "Sussex County",
-      "courtSystem": "Delaware Family Court — Sussex County",
-      "status": "pending",
-      "jtcName": "",
-      "jtcUrl": "",
-      "barVerifyUrl": "",
-      "directoryUrl": "",
-      "source": "SCAFFOLD_AUTO",
-      "_note": "Scaffolded pending entry. State-level JTC/bar links not yet verified — Phase 2 will backfill.",
-      "judges": []
+      "courtSystem": "Delaware Family Court — Sussex County (3-judge residency)",
+      "courthouse": "Sussex County Family Courthouse, 22 The Circle, Georgetown, DE 19947",
+      "jtcName": "Delaware Court on the Judiciary",
+      "jtcUrl": "https://courts.delaware.gov/coj/",
+      "barVerifyUrl": "https://courts.delaware.gov/odc/lawyers/",
+      "directoryUrl": "https://courts.delaware.gov/family/judges.aspx",
+      "source": "DE_FAMILY_2026",
+      "_sources": {
+        "DE_FAMILY_2026": "courts.delaware.gov/family/ — Delaware Family Court (statewide; 10/3/3 NC/K/S residency)",
+        "DE_FAMILY_DONAHUE_GOV": "news.delaware.gov/2025/06/18/governor-meyer-announces-jennifer-donahue-sworn-in-as-sussex-county-family-court-judge/ — Hon. Jennifer Donahue sworn 2025-06-18",
+        "DE_FAMILY_HUDSON_GOV": "news.delaware.gov/2025/11/20/governor-meyers-nominee-for-sussex-county-family-court-commissioner-confirmed-takes-office/ — Comm. Mark Hudson confirmed and sworn 2025-11-19"
+      },
+      "judges": [
+        { "id": "j_de_s_donahue", "name": "Hon. Jennifer Donahue", "initials": "JD", "court": "Delaware Family Court", "dept": "Sussex Resident",  "address": "22 The Circle, Georgetown, DE 19947", "phone": "302-855-7400", "role": null,                            "dataQuality": "HIGH", "socials": {}, "sources": ["DE_FAMILY_DONAHUE_GOV"] },
+        { "id": "j_de_s_hudson",  "name": "Comm. Mark Hudson",     "initials": "MH", "court": "Delaware Family Court", "dept": "Sussex Commissioner", "address": "22 The Circle, Georgetown, DE 19947", "phone": "302-855-7400", "role": "Family Court Commissioner",     "dataQuality": "HIGH", "socials": {}, "sources": ["DE_FAMILY_HUDSON_GOV"] }
+      ],
+      "address": "22 The Circle, Georgetown, DE 19947",
+      "status": "populated",
+      "notes": "Statutorily 3 Family Court judges reside in Sussex County. Donahue (sworn June 2025) is one. Other 2 Sussex-resident judges + the full Commissioner roster — operator should backfill from the official judges.aspx page when accessible. Construction of a new Family Court building in Georgetown was announced August 2025 (time capsule ceremony with Chief Judge Newell). See jx_de_new_castle entry for the full Family Court roster."
     },
     {
       "id": "jx_fl_alachua",
@@ -71733,15 +71762,27 @@
       "id": "jx_wy_natrona",
       "state": "Wyoming",
       "county": "Natrona County",
-      "courtSystem": "Natrona County District Court — Family Division",
-      "status": "pending",
-      "jtcName": "",
-      "jtcUrl": "",
-      "barVerifyUrl": "",
-      "directoryUrl": "",
-      "source": "SCAFFOLD_AUTO",
-      "_note": "Scaffolded pending entry. State-level JTC/bar links not yet verified — Phase 2 will backfill.",
-      "judges": []
+      "courtSystem": "Wyoming 7th Judicial District (Natrona County) — general jurisdiction including family law",
+      "courthouse": "Natrona County District Court, 200 N. Center St., Room 115, Casper, WY 82601",
+      "jtcName": "Wyoming Commission on Judicial Conduct and Ethics",
+      "jtcUrl": "https://www.judicialconduct.wyo.gov/",
+      "barVerifyUrl": "https://www.wyomingbar.org/find-a-lawyer/",
+      "directoryUrl": "https://www.wyocourts.gov/court/district-court-7th-judicial-district-natrona-county/",
+      "source": "WY_7TH_OFFICIAL_2026",
+      "_sources": {
+        "WY_7TH_OFFICIAL_2026": "wyocourts.gov/court/district-court-7th-judicial-district-natrona-county/ — official Wyoming Judicial Branch directory for 7th JD",
+        "WY_7TH_WILKING_BP": "ballotpedia.org/Wyoming_Seventh_District_Court — Wilking appointed Feb 2011, retained Nov 2024",
+        "WY_7TH_FORGEY_BP": "ballotpedia.org/Dan_Forgey — Forgey appointed Aug 2013, retained Nov 2020",
+        "WY_7TH_JOHNSON_NEWS": "trib.com — Kerri M. Johnson appointed by Governor, sworn in to Natrona County District Court Jan 2019"
+      },
+      "judges": [
+        { "id": "j_wy_natrona_wilking", "name": "Hon. Catherine E. Wilking", "initials": "CEW", "court": "Wyoming 7th Judicial District Court", "dept": "Natrona County",         "address": "200 N. Center St., Room 115, Casper, WY 82601", "phone": null, "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["WY_7TH_OFFICIAL_2026", "WY_7TH_WILKING_BP"] },
+        { "id": "j_wy_natrona_forgey",  "name": "Hon. Daniel L. Forgey",     "initials": "DLF", "court": "Wyoming 7th Judicial District Court", "dept": "Natrona County",         "address": "200 N. Center St., Room 115, Casper, WY 82601", "phone": null, "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["WY_7TH_OFFICIAL_2026", "WY_7TH_FORGEY_BP"] },
+        { "id": "j_wy_natrona_johnson", "name": "Hon. Kerri M. Johnson",     "initials": "KMJ", "court": "Wyoming 7th Judicial District Court", "dept": "Natrona County",         "address": "200 N. Center St., Room 115, Casper, WY 82601", "phone": null, "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["WY_7TH_OFFICIAL_2026", "WY_7TH_JOHNSON_NEWS"] }
+      ],
+      "address": "200 N. Center St., Room 115, Casper, WY 82601",
+      "status": "populated",
+      "notes": "3 District Judges in the 7th JD (Natrona). District courts in Wyoming hear felony criminal, civil > $50k, juvenile, probate, AND family law (divorce, paternity, custody, support). Wyoming has 9 judicial districts, 27 district judges total; full state population pending."
     },
     {
       "id": "jx_wy_niobrara",
