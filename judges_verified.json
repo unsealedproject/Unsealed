@@ -61758,31 +61758,53 @@
       "id": "jx_te_grayson",
       "state": "Texas",
       "county": "Grayson County",
-      "courtSystem": "Grayson County District Court — Family Law",
-      "status": "pending",
+      "courtSystem": "District Courts (general jurisdiction; family law)",
+      "courthouse": "Grayson County Justice Center, 200 S. Crockett St., Sherman, TX 75090",
       "jtcName": "Texas State Commission on Judicial Conduct",
       "jtcUrl": "https://www.scjc.texas.gov",
-      "barVerifyUrl": "",
-      "directoryUrl": "",
-      "source": "SCAFFOLD_AUTO",
-      "_note": "Scaffolded pending entry. State-level links inherited from populated entries.",
-      "judges": [],
-      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/"
+      "barVerifyUrl": "https://www.texasbar.com/AM/Template.cfm?Section=Find_A_Lawyer",
+      "directoryUrl": "https://www.co.grayson.tx.us/page/courts.home",
+      "source": "GRAYSON_OFFICIAL_2026",
+      "_sources": {
+        "GRAYSON_OFFICIAL_2026": "co.grayson.tx.us/page/courts.home — official Grayson County DC directory (retrieved 2026-05-22)",
+        "GRAYSON_59_ABBOTT": "gov.texas.gov — Gov. Abbott appointed Larry Phillips to 59th DC (May 1 2018)",
+        "GRAYSON_397_OFFICIAL": "co.grayson.tx.us/page/court397.home — 397th DC (current Hon. Brian K. Gary; Art Clayton won Mar 2026 primary to succeed)"
+      },
+      "judges": [
+        { "id": "j_tx_grayson_15",  "name": "Hon. James P. Fallon",      "initials": "JPF", "court": "15th District Court",  "dept": "15th Judicial District",  "address": "200 S. Crockett St., Suite 217A, Sherman, TX 75090", "phone": "903-813-4200", "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["GRAYSON_OFFICIAL_2026"] },
+        { "id": "j_tx_grayson_59",  "name": "Hon. Larry Phillips",       "initials": "LP",  "court": "59th District Court",  "dept": "59th Judicial District",  "address": "200 S. Crockett St., Sherman, TX 75090",             "phone": "903-813-4200", "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["GRAYSON_OFFICIAL_2026", "GRAYSON_59_ABBOTT"] },
+        { "id": "j_tx_grayson_397", "name": "Hon. Brian K. Gary",        "initials": "BKG", "court": "397th District Court", "dept": "397th Judicial District", "address": "100 W. Houston St., Sherman, TX 75090",              "phone": "903-813-4200", "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["GRAYSON_397_OFFICIAL"] }
+      ],
+      "address": "200 S. Crockett St., Sherman, TX 75090",
+      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/",
+      "status": "populated",
+      "notes": "3 District Courts (15th, 59th, 397th). Per the official Grayson DC directory, no 336th DC in this county. 397th seat in transition: Brian K. Gary currently presiding through end of term; Art Clayton won Mar 2026 Republican primary unopposed in general to succeed."
     },
     {
       "id": "jx_te_gregg",
       "state": "Texas",
       "county": "Gregg County",
-      "courtSystem": "Gregg County District Court — Family Law",
-      "status": "pending",
+      "courtSystem": "District Courts (307th designated family law; 124th and 188th civil/criminal w/ concurrent family jurisdiction)",
+      "courthouse": "Gregg County Courthouse, 101 E. Methvin St., Longview, TX 75601",
       "jtcName": "Texas State Commission on Judicial Conduct",
       "jtcUrl": "https://www.scjc.texas.gov",
-      "barVerifyUrl": "",
-      "directoryUrl": "",
-      "source": "SCAFFOLD_AUTO",
-      "_note": "Scaffolded pending entry. State-level links inherited from populated entries.",
-      "judges": [],
-      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/"
+      "barVerifyUrl": "https://www.texasbar.com/AM/Template.cfm?Section=Find_A_Lawyer",
+      "directoryUrl": "https://greggcounty.texas.gov/government/district-courts",
+      "source": "GREGG_OFFICIAL_2026",
+      "_sources": {
+        "GREGG_124_OFFICIAL": "greggcounty.texas.gov/government/district-courts/124th-district-court — 124th DC (Charles)",
+        "GREGG_188_OFFICIAL": "greggcounty.texas.gov/government/district-courts/188th-district-court — 188th DC (Novy)",
+        "GREGG_307_OFFICIAL": "greggcounty.texas.gov/government/district-courts/307th-district-court — 307th DC family-designated (Womack)"
+      },
+      "judges": [
+        { "id": "j_tx_gregg_124", "name": "Hon. Alfonso Charles", "initials": "AC", "court": "124th District Court",                  "dept": "124th Judicial District", "address": "101 E. Methvin St., Suite 447, Longview, TX 75601", "phone": "903-236-1765", "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["GREGG_124_OFFICIAL"] },
+        { "id": "j_tx_gregg_188", "name": "Hon. Scott Novy",      "initials": "SN", "court": "188th District Court",                  "dept": "188th Judicial District", "address": "101 E. Methvin St., Suite 408, Longview, TX 75601", "phone": "903-237-2588", "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["GREGG_188_OFFICIAL"] },
+        { "id": "j_tx_gregg_307", "name": "Hon. Tim Womack",      "initials": "TW", "court": "307th District Court (Family — designated)","dept": "307th Judicial District", "address": "101 E. Methvin St., Suite 463, Longview, TX 75605", "phone": "903-237-2534", "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["GREGG_307_OFFICIAL"] }
+      ],
+      "address": "101 E. Methvin St., Longview, TX 75601",
+      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/",
+      "status": "populated",
+      "notes": "3 District Courts. 307th is the designated family-law court (Womack). 124th and 188th hear concurrent family-law matters."
     },
     {
       "id": "jx_te_grimes",
@@ -62534,16 +62556,27 @@
       "id": "jx_te_kaufman",
       "state": "Texas",
       "county": "Kaufman County",
-      "courtSystem": "Kaufman County District Court — Family Law",
-      "status": "pending",
+      "courtSystem": "District Courts (general jurisdiction; all hear family law)",
+      "courthouse": "Kaufman County Justice Center, 1902 E. US Highway 175, Kaufman, TX 75142",
       "jtcName": "Texas State Commission on Judicial Conduct",
       "jtcUrl": "https://www.scjc.texas.gov",
-      "barVerifyUrl": "",
-      "directoryUrl": "",
-      "source": "SCAFFOLD_AUTO",
-      "_note": "Scaffolded pending entry. State-level links inherited from populated entries.",
-      "judges": [],
-      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/"
+      "barVerifyUrl": "https://www.texasbar.com/AM/Template.cfm?Section=Find_A_Lawyer",
+      "directoryUrl": "https://www.kaufmancounty.net/Directory.aspx?did=15",
+      "source": "KAUFMAN_OFFICIAL_2026",
+      "_sources": {
+        "KAUFMAN_86_OFFICIAL": "kaufmancounty.net/214/86th-District-Judge — 86th DC (Blair)",
+        "KAUFMAN_422_OFFICIAL": "kaufmancounty.net/213/422nd-District-Court — 422nd DC (Gibbs IV)",
+        "KAUFMAN_489_OFFICIAL": "kaufmancounty.net/598/489th-District-Court — 489th DC (Gray, est. Sept 1 2023 per HB 3474)"
+      },
+      "judges": [
+        { "id": "j_tx_kaufman_86",  "name": "Hon. Casey Blair",            "initials": "CB",  "court": "86th District Court (Local Administrative Judge)", "dept": "86th Judicial District",  "address": "1902 E. US Highway 175, Kaufman, TX 75142", "phone": "469-376-4670", "role": "Local Administrative Judge", "dataQuality": "HIGH", "socials": {}, "sources": ["KAUFMAN_86_OFFICIAL"] },
+        { "id": "j_tx_kaufman_422", "name": "Hon. Shelton T.W. Gibbs IV",  "initials": "STG", "court": "422nd District Court",                              "dept": "422nd Judicial District", "address": "1902 E. US Highway 175, Kaufman, TX 75142", "phone": "469-376-4100", "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["KAUFMAN_422_OFFICIAL"] },
+        { "id": "j_tx_kaufman_489", "name": "Hon. Tracy Gray",             "initials": "TG",  "court": "489th District Court",                              "dept": "489th Judicial District", "address": "1902 E. US Highway 175, Kaufman, TX 75142", "phone": "469-376-4505", "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["KAUFMAN_489_OFFICIAL"] }
+      ],
+      "address": "1902 E. US Highway 175, Kaufman, TX 75142",
+      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/",
+      "status": "populated",
+      "notes": "3 District Courts. 489th est. Sept 1 2023 (HB 3474) due to county growth. Gibbs IV (422nd) is Kaufman's first African American district judge (elected 2020)."
     },
     {
       "id": "jx_te_kendall",
@@ -63461,16 +63494,24 @@
       "id": "jx_te_parker",
       "state": "Texas",
       "county": "Parker County",
-      "courtSystem": "Parker County District Court — Family Law",
-      "status": "pending",
+      "courtSystem": "District Courts (general jurisdiction; civil/criminal/family)",
+      "courthouse": "Parker County Courthouse, 117 Fort Worth Hwy, Weatherford, TX 76086",
       "jtcName": "Texas State Commission on Judicial Conduct",
       "jtcUrl": "https://www.scjc.texas.gov",
-      "barVerifyUrl": "",
-      "directoryUrl": "",
-      "source": "SCAFFOLD_AUTO",
-      "_note": "Scaffolded pending entry. State-level links inherited from populated entries.",
-      "judges": [],
-      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/"
+      "barVerifyUrl": "https://www.texasbar.com/AM/Template.cfm?Section=Find_A_Lawyer",
+      "directoryUrl": "https://www.parkercountytx.gov/178/District-Courts",
+      "source": "PARKER_OFFICIAL_2026",
+      "_sources": {
+        "PARKER_OFFICIAL_2026": "parkercountytx.gov/178/District-Courts — official Parker County DC directory (retrieved 2026-05-22)"
+      },
+      "judges": [
+        { "id": "j_tx_parker_43",  "name": "Hon. Craig Towson",      "initials": "CT",  "court": "43rd District Court",  "dept": "43rd Judicial District",  "address": "117 Fort Worth Hwy, Weatherford, TX 76086", "phone": null, "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["PARKER_OFFICIAL_2026"] },
+        { "id": "j_tx_parker_415", "name": "Hon. Graham Quisenberry","initials": "GQ",  "court": "415th District Court", "dept": "415th Judicial District", "address": "117 Fort Worth Hwy, Weatherford, TX 76086", "phone": null, "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["PARKER_OFFICIAL_2026"] }
+      ],
+      "address": "117 Fort Worth Hwy, Weatherford, TX 76086",
+      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/",
+      "status": "populated",
+      "notes": "2 District Courts. Both have concurrent jurisdiction over civil, criminal, family, probate. Family-law cases distributed across both per local Council of Judges rules."
     },
     {
       "id": "jx_te_parmer",
@@ -63521,16 +63562,28 @@
       "id": "jx_te_potter",
       "state": "Texas",
       "county": "Potter County",
-      "courtSystem": "Potter County District Court — Family Law",
-      "status": "pending",
+      "courtSystem": "District Courts (general jurisdiction; family law) — multi-county districts shared with Randall + Armstrong",
+      "courthouse": "Potter County Courts Building, 501 S. Fillmore St., Amarillo, TX 79101",
       "jtcName": "Texas State Commission on Judicial Conduct",
       "jtcUrl": "https://www.scjc.texas.gov",
-      "barVerifyUrl": "",
-      "directoryUrl": "",
-      "source": "SCAFFOLD_AUTO",
-      "_note": "Scaffolded pending entry. State-level links inherited from populated entries.",
-      "judges": [],
-      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/"
+      "barVerifyUrl": "https://www.texasbar.com/AM/Template.cfm?Section=Find_A_Lawyer",
+      "directoryUrl": "https://www.co.potter.tx.us/",
+      "source": "POTTER_OFFICIAL_2026",
+      "_sources": {
+        "POTTER_47_OFFICIAL": "co.potter.tx.us/page/District.Court.47 — 47th DC (Johnson)",
+        "POTTER_108_OFFICIAL": "co.potter.tx.us/page/District.Court.108 — 108th DC (Pirtle, won 2024 runoff)",
+        "POTTER_320_OFFICIAL": "co.potter.tx.us/page/District.Court.320 — 320th DC (Denny)"
+      },
+      "judges": [
+        { "id": "j_tx_potter_47",  "name": "Hon. Dee Johnson",        "initials": "DJ",  "court": "47th District Court (Potter + Randall + Armstrong)", "dept": "47th Judicial District",  "address": "350 SE 6th Ave., Suite 3A, Amarillo, TX 79101", "phone": "806-379-2350", "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["POTTER_47_OFFICIAL"] },
+        { "id": "j_tx_potter_108", "name": "Hon. Tim Pirtle",         "initials": "TP",  "court": "108th District Court",                                "dept": "108th Judicial District", "address": "501 S. Fillmore St., Amarillo, TX 79101",        "phone": null,           "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["POTTER_108_OFFICIAL"] },
+        { "id": "j_tx_potter_181", "name": "Hon. Titiana D. Frausto", "initials": "TDF", "court": "181st District Court (Potter + Randall)",             "dept": "181st Judicial District", "address": "501 S. Fillmore St., Amarillo, TX 79101",        "phone": null,           "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["RANDALL_OFFICIAL_2026"] },
+        { "id": "j_tx_potter_320", "name": "Hon. Steven Denny",       "initials": "SD",  "court": "320th District Court",                                "dept": "320th Judicial District", "address": "350 SE 6th Ave., Suite 4A, Amarillo, TX 79101", "phone": "806-379-2370", "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["POTTER_320_OFFICIAL"] }
+      ],
+      "address": "501 S. Fillmore St., Amarillo, TX 79101",
+      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/",
+      "status": "populated",
+      "notes": "4 District Courts. 47th and 181st are multi-county (also in Randall). All hear concurrent family-law matters. Some chambers (47th, 320th) are at the Potter County Bond Building, 350 SE 6th Ave."
     },
     {
       "id": "jx_te_presidio",
@@ -63566,16 +63619,27 @@
       "id": "jx_te_randall",
       "state": "Texas",
       "county": "Randall County",
-      "courtSystem": "Randall County District Court — Family Law",
-      "status": "pending",
+      "courtSystem": "District Courts (multi-county; shared with Potter and Armstrong)",
+      "courthouse": "Randall County Justice Center, 2309 Russell Long Blvd., Canyon, TX 79015",
       "jtcName": "Texas State Commission on Judicial Conduct",
       "jtcUrl": "https://www.scjc.texas.gov",
-      "barVerifyUrl": "",
-      "directoryUrl": "",
-      "source": "SCAFFOLD_AUTO",
-      "_note": "Scaffolded pending entry. State-level links inherited from populated entries.",
-      "judges": [],
-      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/"
+      "barVerifyUrl": "https://www.texasbar.com/AM/Template.cfm?Section=Find_A_Lawyer",
+      "directoryUrl": "https://www.randallcounty.gov/259/District-Courts",
+      "source": "RANDALL_OFFICIAL_2026",
+      "_sources": {
+        "RANDALL_OFFICIAL_2026": "randallcounty.gov/259/District-Courts — official Randall County DC directory (retrieved 2026-05-22)",
+        "RANDALL_47_ABBOTT": "gov.texas.gov — Gov. Abbott appointed Dee Johnson to 47th DC (Aug 1 2022; elected Jan 1 2023; first woman judge)",
+        "RANDALL_181_BP": "ballotpedia — Frausto won 2022 contested election for 181st DC"
+      },
+      "judges": [
+        { "id": "j_tx_randall_47",  "name": "Hon. Dee Johnson",        "initials": "DJ",  "court": "47th District Court (Potter + Randall + Armstrong)",  "dept": "47th Judicial District",  "address": "2309 Russell Long Blvd., Canyon, TX 79015", "phone": "806-468-5677", "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["RANDALL_OFFICIAL_2026", "RANDALL_47_ABBOTT"] },
+        { "id": "j_tx_randall_181", "name": "Hon. Titiana D. Frausto", "initials": "TDF", "court": "181st District Court (Potter + Randall)",              "dept": "181st Judicial District", "address": "2309 Russell Long Blvd., Canyon, TX 79015", "phone": "806-468-5559", "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["RANDALL_OFFICIAL_2026", "RANDALL_181_BP"] },
+        { "id": "j_tx_randall_251", "name": "Hon. Ana E. Estevez",     "initials": "AEE", "court": "251st District Court",                                "dept": "251st Judicial District", "address": "2309 Russell Long Blvd., Canyon, TX 79015", "phone": "806-468-5563", "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["RANDALL_OFFICIAL_2026"] }
+      ],
+      "address": "2309 Russell Long Blvd., Canyon, TX 79015",
+      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/",
+      "status": "populated",
+      "notes": "3 District Courts. 47th and 181st are multi-county and the same judges also sit in Potter (47th also Armstrong). All hear concurrent family-law dockets."
     },
     {
       "id": "jx_te_reagan",
@@ -64014,16 +64078,29 @@
       "id": "jx_te_taylor",
       "state": "Texas",
       "county": "Taylor County",
-      "courtSystem": "Taylor County District Court — Family Law",
-      "status": "pending",
+      "courtSystem": "District Courts (general jurisdiction; family law)",
+      "courthouse": "Taylor County Courthouse, 300 Oak St., Abilene, TX 79602",
       "jtcName": "Texas State Commission on Judicial Conduct",
       "jtcUrl": "https://www.scjc.texas.gov",
-      "barVerifyUrl": "",
-      "directoryUrl": "",
-      "source": "SCAFFOLD_AUTO",
-      "_note": "Scaffolded pending entry. State-level links inherited from populated entries.",
-      "judges": [],
-      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/"
+      "barVerifyUrl": "https://www.texasbar.com/AM/Template.cfm?Section=Find_A_Lawyer",
+      "directoryUrl": "https://www.taylorcounty.texas.gov/207/District-Courts",
+      "source": "TAYLOR_OFFICIAL_2026",
+      "_sources": {
+        "TAYLOR_42_OFFICIAL": "taylorcounty.texas.gov/208/42nd-District-Court — 42nd DC (Beasley)",
+        "TAYLOR_104_OFFICIAL": "taylorcounty.texas.gov/209/104th-District-Court — 104th DC (Propst, succeeded retired Lee Hamilton)",
+        "TAYLOR_326_OFFICIAL": "taylorcounty.texas.gov/592/326th-District-Court — 326th DC (Rotenberry)",
+        "TAYLOR_350_OFFICIAL": "taylorcounty.texas.gov/211/350th-District-Court — 350th DC (Wheeler)"
+      },
+      "judges": [
+        { "id": "j_tx_taylor_42",  "name": "Hon. Arimy Beasley",     "initials": "AB",  "court": "42nd District Court",  "dept": "42nd Judicial District",  "address": "300 Oak St., Suite 401, Abilene, TX 79602", "phone": "325-674-1314", "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["TAYLOR_42_OFFICIAL"] },
+        { "id": "j_tx_taylor_104", "name": "Hon. Jeff Propst",       "initials": "JP",  "court": "104th District Court", "dept": "104th Judicial District", "address": "300 Oak St., Suite 402, Abilene, TX 79602", "phone": "325-674-1313", "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["TAYLOR_104_OFFICIAL"] },
+        { "id": "j_tx_taylor_326", "name": "Hon. Paul R. Rotenberry","initials": "PRR", "court": "326th District Court", "dept": "326th Judicial District", "address": "300 Oak St., Suite 403, Abilene, TX 79602", "phone": "325-674-1325", "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["TAYLOR_326_OFFICIAL"] },
+        { "id": "j_tx_taylor_350", "name": "Hon. Thomas M. Wheeler", "initials": "TMW", "court": "350th District Court", "dept": "350th Judicial District", "address": "300 Oak St., Suite 404, Abilene, TX 79602", "phone": "325-674-1242", "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["TAYLOR_350_OFFICIAL"] }
+      ],
+      "address": "300 Oak St., Abilene, TX 79602",
+      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/",
+      "status": "populated",
+      "notes": "4 District Courts, all general jurisdiction, all hear family law per Taylor County local rules."
     },
     {
       "id": "jx_te_terrell",
@@ -64089,16 +64166,26 @@
       "id": "jx_te_tom_green",
       "state": "Texas",
       "county": "Tom Green County",
-      "courtSystem": "Tom Green County District Court — Family Law",
-      "status": "pending",
+      "courtSystem": "District Courts (general jurisdiction; family law)",
+      "courthouse": "Tom Green County Courthouse, 112 W. Beauregard Ave., San Angelo, TX 76903",
       "jtcName": "Texas State Commission on Judicial Conduct",
       "jtcUrl": "https://www.scjc.texas.gov",
-      "barVerifyUrl": "",
-      "directoryUrl": "",
-      "source": "SCAFFOLD_AUTO",
-      "_note": "Scaffolded pending entry. State-level links inherited from populated entries.",
-      "judges": [],
-      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/"
+      "barVerifyUrl": "https://www.texasbar.com/AM/Template.cfm?Section=Find_A_Lawyer",
+      "directoryUrl": "https://www.tomgreencountytx.gov/page/dc.DistrictCourtHome",
+      "source": "TOMGREEN_OFFICIAL_2026",
+      "_sources": {
+        "TOMGREEN_OFFICIAL_2026": "tomgreencountytx.gov/page/dc.DistrictCourtHome — official Tom Green County DC directory (retrieved 2026-05-22)"
+      },
+      "judges": [
+        { "id": "j_tx_tomgreen_51",  "name": "Hon. Carmen Symes Dusek", "initials": "CSD", "court": "51st District Court (Coke + Irion + Schleicher + Sterling + Tom Green)", "dept": "51st Judicial District",  "address": "112 W. Beauregard Ave., San Angelo, TX 76903", "phone": null, "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["TOMGREEN_OFFICIAL_2026"] },
+        { "id": "j_tx_tomgreen_119", "name": "Hon. Gonzalo Rios",       "initials": "GR",  "court": "119th District Court (Concho + Runnels + Tom Green)",                  "dept": "119th Judicial District", "address": "112 W. Beauregard Ave., San Angelo, TX 76903", "phone": null, "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["TOMGREEN_OFFICIAL_2026"] },
+        { "id": "j_tx_tomgreen_340", "name": "Hon. Jay K. Weatherby",   "initials": "JKW", "court": "340th District Court",                                                  "dept": "340th Judicial District", "address": "112 W. Beauregard Ave., San Angelo, TX 76903", "phone": null, "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["TOMGREEN_OFFICIAL_2026"] },
+        { "id": "j_tx_tomgreen_391", "name": "Hon. Brad Goodwin",       "initials": "BG",  "court": "391st District Court",                                                  "dept": "391st Judicial District", "address": "112 W. Beauregard Ave., San Angelo, TX 76903", "phone": null, "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["TOMGREEN_OFFICIAL_2026"] }
+      ],
+      "address": "112 W. Beauregard Ave., San Angelo, TX 76903",
+      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/",
+      "status": "populated",
+      "notes": "4 District Courts. 51st covers 5 counties (Coke, Irion, Schleicher, Sterling, Tom Green); 119th covers 3 (Concho, Runnels, Tom Green); 340th and 391st are Tom Green-only. All have concurrent family-law jurisdiction."
     },
     {
       "id": "jx_te_trinity",
@@ -64346,16 +64433,26 @@
       "id": "jx_te_wichita",
       "state": "Texas",
       "county": "Wichita County",
-      "courtSystem": "Wichita County District Court — Family Law",
-      "status": "pending",
+      "courtSystem": "District Courts (general jurisdiction; family law)",
+      "courthouse": "Wichita County Courthouse, 900 7th St., Wichita Falls, TX 76301",
       "jtcName": "Texas State Commission on Judicial Conduct",
       "jtcUrl": "https://www.scjc.texas.gov",
-      "barVerifyUrl": "",
-      "directoryUrl": "",
-      "source": "SCAFFOLD_AUTO",
-      "_note": "Scaffolded pending entry. State-level links inherited from populated entries.",
-      "judges": [],
-      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/"
+      "barVerifyUrl": "https://www.texasbar.com/AM/Template.cfm?Section=Find_A_Lawyer",
+      "directoryUrl": "https://wichitacountytx.com/locations/",
+      "source": "WICHITA_OFFICIAL_2026",
+      "_sources": {
+        "WICHITA_OFFICIAL_2026": "wichitacountytx.com/locations/30th-district-court/ — official Wichita County DC info (retrieved 2026-05-22)",
+        "WICHITA_89_ABBOTT": "gov.texas.gov — Gov. Abbott appointed Charles M. Barnard to 89th DC"
+      },
+      "judges": [
+        { "id": "j_tx_wichita_30", "name": "Hon. Jeff E. McKnight",    "initials": "JEM", "court": "30th District Court", "dept": "30th Judicial District", "address": "900 7th St., Room 360, Wichita Falls, TX 76301", "phone": null, "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["WICHITA_OFFICIAL_2026"] },
+        { "id": "j_tx_wichita_78", "name": "Hon. Barney Fudge",        "initials": "BF",  "court": "78th District Court", "dept": "78th Judicial District", "address": "900 7th St., Room 314, Wichita Falls, TX 76301", "phone": null, "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["WICHITA_OFFICIAL_2026"] },
+        { "id": "j_tx_wichita_89", "name": "Hon. Charles M. Barnard",  "initials": "CMB", "court": "89th District Court", "dept": "89th Judicial District", "address": "900 7th St., Room 300, Wichita Falls, TX 76301", "phone": null, "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["WICHITA_OFFICIAL_2026", "WICHITA_89_ABBOTT"] }
+      ],
+      "address": "900 7th St., Wichita Falls, TX 76301",
+      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/",
+      "status": "populated",
+      "notes": "3 District Courts (30th, 78th, 89th) at Wichita County Courthouse. All hear concurrent family-law matters per Wichita County local rules."
     },
     {
       "id": "jx_te_wilbarger",
