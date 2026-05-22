@@ -312,15 +312,118 @@ function countyTip(e,d){
   );
 }
 
+// Build the inline-expand preview for a judge row in the pin card. Pulls
+// the full judge record from window.JUDGES (includes simulated stats +
+// submission aggregates) and renders:
+//   - corruption grade + score (if data is sufficient)
+//   - the 3 highest-weighted damning components
+//   - optional campaign-finance dollar total
+//   - a "View full profile" button that deep-links to the Judges tab
+// When submission volume is below threshold (insufficient data), shows
+// the data-pending state rather than an invented score.
+function _buildJudgePreview(stub) {
+  if (!stub || !stub.id) return '';
+  var full = null;
+  try {
+    full = (window.JUDGES || []).find(function(j){ return j.id === stub.id; });
+  } catch(e) {}
+  if (!full) {
+    // Couldn't locate full record — link to deep-link anyway.
+    return '<div style="font-size:10.5px;color:#9e9c97;line-height:1.6">Details loading… you can still open the full profile.</div>' +
+           _previewCTA(stub.id);
+  }
+
+  var ds = (typeof window.dataStatus === 'function') ? window.dataStatus(full) : null;
+  var rows = [];
+  // Always-show basic facts (from roster, no aggregate data required).
+  if (full.role)  rows.push(['Role',  _escText(full.role)]);
+  if (full.court && full.court !== stub.court) rows.push(['Court', _escText(full.court)]);
+  if (full.dept)  rows.push(['Dept',  _escText(full.dept)]);
+  if (full.phone) rows.push(['Phone', _escText(full.phone)]);
+  if (full.appointed && full.appointed !== '—') rows.push(['Took office', _escText(full.appointed)]);
+
+  var factsHtml = rows.length
+    ? '<div style="display:grid;grid-template-columns:64px 1fr;gap:3px 8px;font-size:10.5px;margin-bottom:8px">' +
+        rows.map(function(r){ return '<div style="color:#6e6c66;text-transform:uppercase;letter-spacing:.04em;font-size:9px;padding-top:2px">'+r[0]+'</div><div style="color:#d8d5cd">'+r[1]+'</div>'; }).join('') +
+      '</div>'
+    : '';
+
+  // Grade + damning components — only when we have enough submissions.
+  var gradeHtml = '';
+  if (ds && ds.level !== 'insufficient' && typeof window.corruptionIndex === 'function') {
+    try {
+      var ci = window.corruptionIndex(full);
+      var comps = [
+        { label: 'Outcome deviation',    v: ci.components.outcome },
+        { label: 'Income inflation',     v: ci.components.income },
+        { label: 'Appointment rate',     v: ci.components.appointments },
+        { label: 'Enforcement intensity',v: ci.components.enforcement },
+        { label: 'Gag order rate',       v: ci.components.suppression },
+        { label: 'Campaign conflicts',   v: ci.components.campaign },
+        { label: 'Child removal rate',   v: ci.components.removal },
+        { label: 'Pro-se discrimination',v: ci.components.prose },
+      ].sort(function(a,b){ return (b.v||0) - (a.v||0); }).slice(0,3);
+      gradeHtml =
+        '<div style="display:flex;gap:10px;align-items:center;margin-bottom:8px">' +
+          '<div style="text-align:center;min-width:56px">' +
+            '<div style="font-size:22px;font-weight:700;font-family:monospace;color:'+ci.color+';line-height:1">'+ci.grade+'</div>' +
+            '<div style="font-size:9px;color:'+ci.color+';font-family:monospace;margin-top:2px">'+ci.score+'/100</div>' +
+          '</div>' +
+          '<div style="flex:1;min-width:0">' +
+            '<div style="font-size:9px;color:#6e6c66;text-transform:uppercase;letter-spacing:.04em;margin-bottom:3px">Top damaging signals</div>' +
+            comps.map(function(c){ return '<div style="font-size:10px;color:#d8d5cd;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">' + _escText(c.label) + ' <span style="color:'+ci.color+';font-family:monospace;font-weight:600">' + Math.round(c.v||0) + '</span></div>'; }).join('') +
+          '</div>' +
+        '</div>';
+    } catch(e) {}
+  } else if (ds && ds.level === 'insufficient') {
+    gradeHtml = '<div style="font-size:10px;color:#6e6c66;padding:6px 8px;background:rgba(255,255,255,.02);border-radius:3px;margin-bottom:8px;line-height:1.5"><strong style="color:#9e9c97">Data pending</strong> — ' + (ds.note||'') + '. Corruption index requires a minimum verified-case threshold before grading to prevent misleading scores.</div>';
+  }
+
+  // Optional campaign finance
+  var cfHtml = '';
+  if (full.campaignFinance && full.campaignFinance.length) {
+    var cfT = full.campaignFinance.reduce(function(s,d){ return s + (d.amount||0); }, 0);
+    if (cfT > 0) {
+      cfHtml = '<div style="font-size:10px;color:#9e9c97;margin-bottom:8px"><strong style="color:#f0b840">$' + cfT.toLocaleString() + '</strong> in campaign contributions from family-law attorneys ('+full.campaignFinance.length+' donors)</div>';
+    }
+  }
+
+  return gradeHtml + factsHtml + cfHtml + _previewCTA(stub.id);
+}
+
+function _previewCTA(id) {
+  var safeId = encodeURIComponent(id);
+  return '<a href="#judges?judge=' + safeId + '" onclick="(typeof window._applyDeepLink===\'function\')&&setTimeout(window._applyDeepLink,30)" style="display:block;margin-top:4px;padding:6px 10px;background:rgba(62,184,144,.12);border:1px solid rgba(62,184,144,.3);border-radius:4px;text-align:center;font-size:10.5px;color:#3eb890;font-weight:600;text-decoration:none;cursor:pointer">View full profile →</a>';
+}
+
+function _escText(s) {
+  return String(s==null?'':s)
+    .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
+    .replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+}
+
 function showCard(pin,sx,sy){
   hideCard();
   var el=document.createElement('div');
   el.id='cm-pin-card';
-  el.style.cssText='position:absolute;z-index:50;background:#0c0e13;border:1px solid rgba(255,255,255,.11);border-top:2px solid #3eb890;border-radius:10px;padding:13px 15px;width:265px;box-shadow:0 8px 32px rgba(0,0,0,.7);font-size:11px;pointer-events:auto;color:#d8d5cd;font-family:inherit';
+  // z-index 300 puts the pin card above the state/county info panel (.cm-card, 260)
+  // and above any heatmap banners that used to cover it.
+  el.style.cssText='position:absolute;z-index:300;background:#0c0e13;border:1px solid rgba(255,255,255,.11);border-top:2px solid #3eb890;border-radius:10px;padding:13px 15px 13px 15px;width:265px;box-shadow:0 8px 32px rgba(0,0,0,.7);font-size:11px;pointer-events:auto;color:#d8d5cd;font-family:inherit';
+
+  // Close button (top-right) — obvious dismiss for click-sticky cards.
+  var closeBtn=document.createElement('button');
+  closeBtn.type='button';
+  closeBtn.textContent='\u00d7';
+  closeBtn.title='Close';
+  closeBtn.style.cssText='position:absolute;top:6px;right:8px;background:transparent;border:none;color:#6e6c66;cursor:pointer;font-size:18px;line-height:1;padding:2px 6px;border-radius:3px;font-family:inherit';
+  closeBtn.addEventListener('mouseenter',function(){closeBtn.style.color='#d8d5cd';closeBtn.style.background='rgba(255,255,255,.06)';});
+  closeBtn.addEventListener('mouseleave',function(){closeBtn.style.color='#6e6c66';closeBtn.style.background='transparent';});
+  closeBtn.addEventListener('click',function(ev){ev.stopPropagation();hideCard();});
+  el.appendChild(closeBtn);
 
   // Header
   var hdr=document.createElement('div');
-  hdr.style.cssText='font-weight:600;font-size:13px;color:#3eb890;margin-bottom:3px';
+  hdr.style.cssText='font-weight:600;font-size:13px;color:#3eb890;margin-bottom:3px;padding-right:18px';
   hdr.textContent='\u2696 '+pin.county;
   el.appendChild(hdr);
 
@@ -352,16 +455,32 @@ function showCard(pin,sx,sy){
   var jlist=document.createElement('div');
   jlist.style.cssText='max-height:200px;overflow-y:auto;padding-right:2px';
   (pin.judges||[]).forEach(function(j){
+    // Wrapper holds the clickable row + a stacked preview below it.
+    // Previously the preview was a flex child of the row itself, which
+    // meant opening it squeezed into the same horizontal line — users
+    // reported "clicking the judge name doesn't do anything / no profile
+    // option shows up."
+    var wrap=document.createElement('div');
+    wrap.style.cssText='display:flex;flex-direction:column;border-bottom:1px solid rgba(255,255,255,.04)';
+
     var row=document.createElement('div');
-    row.style.cssText='display:flex;align-items:center;gap:8px;padding:5px 4px;border-bottom:1px solid rgba(255,255,255,.04);cursor:pointer;border-radius:4px;transition:background .12s';
+    row.style.cssText='display:flex;align-items:center;gap:8px;padding:5px 4px;cursor:pointer;border-radius:4px;transition:background .12s';
     row.addEventListener('mouseenter',function(){row.style.background='rgba(62,184,144,.07)';});
     row.addEventListener('mouseleave',function(){row.style.background='transparent';});
-    row.addEventListener('click',function(ev){
+
+    // Preview stacks BELOW the row, not inside it.
+    var preview = document.createElement('div');
+    preview.style.cssText = 'display:none;padding:8px 10px;margin:4px 0 6px;background:rgba(62,184,144,.06);border:1px solid rgba(62,184,144,.18);border-radius:4px';
+
+    row.addEventListener('click', function(ev){
       ev.stopPropagation();
-      showCountyPanel(pin.sf,pin.f5);
-      // Keep card open briefly so user can see panel update
-      if(hoverCard)hoverCard._pinned=true;
-      setTimeout(function(){if(hoverCard)hoverCard._pinned=false;hideCard();},1800);
+      if (preview.style.display === 'block') {
+        preview.style.display = 'none';
+      } else {
+        preview.style.display = 'block';
+        preview.innerHTML = _buildJudgePreview(j) || ('<div style="font-size:10px;color:#9e9c97;line-height:1.55;margin-bottom:6px">No corruption data yet for this judge — submissions build the grade.</div>' + _previewCTA(j.id));
+      }
+      arr.style.transform = (preview.style.display === 'block') ? 'rotate(90deg)' : '';
     });
 
     // Avatar
@@ -382,13 +501,15 @@ function showCard(pin,sx,sy){
     info.appendChild(nm);info.appendChild(ct);
     row.appendChild(info);
 
-    // Arrow
+    // Arrow — rotates 90deg when preview open as an obvious affordance.
     var arr=document.createElement('div');
-    arr.style.cssText='font-size:11px;color:#3eb890;flex-shrink:0';
+    arr.style.cssText='font-size:13px;color:#3eb890;flex-shrink:0;transition:transform .15s';
     arr.textContent='\u203A';
     row.appendChild(arr);
 
-    jlist.appendChild(row);
+    wrap.appendChild(row);
+    wrap.appendChild(preview);
+    jlist.appendChild(wrap);
   });
   el.appendChild(jlist);
 
@@ -402,9 +523,27 @@ function showCard(pin,sx,sy){
     el.appendChild(lnk);
   }
 
-  // Position
-  el.style.left=(sx+16>W-290?sx-280:sx+16)+'px';
-  el.style.top =(sy+300>H   ?sy-310 :sy-20)+'px';
+  // Keyboard hint — tells keyboard and screen-reader users how to dismiss.
+  var kbdHint=document.createElement('div');
+  kbdHint.style.cssText='margin-top:8px;padding-top:6px;border-top:1px dashed rgba(255,255,255,.07);font-size:9px;color:#6e6c66;text-align:center;letter-spacing:.04em;font-family:"DM Mono",monospace';
+  kbdHint.textContent='Esc or \u00d7 to close';
+  el.appendChild(kbdHint);
+
+  // Position — place the card on the OPPOSITE side of the state/county
+  // info panel when it's visible. The info panel lives at .cm-card
+  // (right:12px, width:340px). If it's visible, open the pin card to the
+  // LEFT of the pin; otherwise prefer the right side.
+  var stateBoxOpen = (function(){
+    var s = document.getElementById('cm-card');
+    if (!s) return false;
+    var cs = window.getComputedStyle(s);
+    return cs && cs.display !== 'none' && cs.visibility !== 'hidden';
+  })();
+  var cardW = 265, cardGap = 16;
+  var preferLeft = stateBoxOpen || (sx + cardW + cardGap > W);
+  var leftPx = preferLeft ? Math.max(8, sx - cardW - cardGap) : (sx + cardGap);
+  el.style.left = leftPx + 'px';
+  el.style.top  = (sy + 300 > H ? Math.max(8, sy - 310) : Math.max(8, sy - 20)) + 'px';
 
   // Keep card alive when mouse is inside it
   el.addEventListener('mouseenter',function(){if(hoverCard)hoverCard._pinned=true;});
@@ -420,8 +559,19 @@ function showCard(pin,sx,sy){
 
 function moveCard(sx,sy){
   if(!hoverCard)return;
-  hoverCard.style.left=(sx+16>W-290?sx-280:sx+16)+'px';
-  hoverCard.style.top=(sy+300>H?sy-310:sy-20)+'px';
+  // Match the side-preference rules in showCard — keep the card on the
+  // opposite side of the state/county info panel when it's open.
+  var stateBoxOpen = (function(){
+    var s = document.getElementById('cm-card');
+    if (!s) return false;
+    var cs = window.getComputedStyle(s);
+    return cs && cs.display !== 'none' && cs.visibility !== 'hidden';
+  })();
+  var cardW = 265, cardGap = 16;
+  var preferLeft = stateBoxOpen || (sx + cardW + cardGap > W);
+  var leftPx = preferLeft ? Math.max(8, sx - cardW - cardGap) : (sx + cardGap);
+  hoverCard.style.left = leftPx + 'px';
+  hoverCard.style.top  = (sy + 300 > H ? Math.max(8, sy - 310) : Math.max(8, sy - 20)) + 'px';
 }
 function hideCard(){if(hoverCard){hoverCard.remove();hoverCard=null;}var o=document.getElementById('cm-pin-card');if(o)o.remove();}
 
@@ -630,7 +780,36 @@ function drawPins(){
       .attr('pointer-events','none')
       .text(function(d){return d.kind==='appeals' ? 'A' : d.judgeCount;});
 
+    // Accessibility: make each pin a focusable button the keyboard can reach.
+    // Default tabindex is -1 (out of tab order) — clickState/resetNational
+    // flip it to 0 for pins whose state is currently active, so Tab only
+    // cycles through relevant pins and doesn't stall on hidden ones.
+    grp.attr('tabindex','-1')
+       .attr('role','button')
+       .attr('aria-label', function(d){
+         var base = (d.kind==='appeals' ? 'Appeals court: ' : 'Trial court: ') + d.county;
+         if (d.kind !== 'appeals' && typeof d.judgeCount === 'number') {
+           base += ' — ' + d.judgeCount + ' judge' + (d.judgeCount===1?'':'s');
+         }
+         return base + '. Press Enter to open court details.';
+       })
+       .on('keydown', function(e,d){
+         if (e.key === 'Enter' || e.key === ' ' || e.key === 'Spacebar') {
+           e.preventDefault();
+           e.stopPropagation();
+           var r=mwEl.getBoundingClientRect();
+           var bb = this.getBoundingClientRect();
+           var cx = bb.left - r.left + bb.width/2;
+           var cy = bb.top  - r.top  + bb.height/2;
+           showCard(d, cx, cy);
+           if (hoverCard) { hoverCard._pinned = true; hoverCard._sticky = true; }
+         } else if (e.key === 'Escape') {
+           hideCard();
+         }
+       });
     grp.on('mouseover',function(e,d){
+        // Don't override a user-pinned (click-sticky) card with hover state.
+        if (hoverCard && hoverCard._sticky) return;
         hideTip();
         d3.select(this).select('.pr')
           .attr('fill', ringFill(d)).attr('stroke', ringClr(d));
@@ -639,19 +818,31 @@ function drawPins(){
         showCard(d,e.clientX-r.left,e.clientY-r.top);
       })
       .on('mousemove',function(e){
+        // Freeze the card in place once the user has clicked it sticky —
+        // otherwise mousemove keeps repositioning it out from under them.
+        if (hoverCard && hoverCard._sticky) return;
         var r=mwEl.getBoundingClientRect();
         moveCard(e.clientX-r.left,e.clientY-r.top);
       })
       .on('mouseout',function(e,d){
+        if (hoverCard && hoverCard._sticky) return;  // keep sticky card visible
         d3.select(this).select('.pr')
           .attr('fill','rgba(0,0,0,.0)').attr('stroke','rgba(0,0,0,.0)');
         d3.select(this).select('.pin-body').attr('fill', clr(d));
-        setTimeout(function(){if(hoverCard&&!hoverCard._pinned)hideCard();},200);
+        setTimeout(function(){if(hoverCard&&!hoverCard._pinned&&!hoverCard._sticky)hideCard();},200);
       })
       .on('click',function(e,d){
         e.stopPropagation();
-        showCountyPanel(d.sf,d.f5);
-        if(hoverCard){hoverCard._pinned=true;}
+        // Pin the card open until the user explicitly dismisses it. Unlike
+        // the old flow, we do NOT jump to the county panel — the user
+        // clicked a pin to see judges, not to navigate away. They can
+        // click a specific judge row to go to that judge's detail.
+        var r=mwEl.getBoundingClientRect();
+        showCard(d, e.clientX-r.left, e.clientY-r.top);
+        if (hoverCard) {
+          hoverCard._pinned = true;
+          hoverCard._sticky = true;
+        }
       });
     return grp;
   });
@@ -696,6 +887,7 @@ function clickState(sf,feat){
     });
   pinG.selectAll('.pin')
     .style('pointer-events', function(d){ return d.sf===sf ? 'auto' : 'none'; })
+    .attr('tabindex', function(d){ return d.sf===sf ? '0' : '-1'; })
     .transition().duration(400).style('opacity',function(d){return d.sf===sf?1:0;});
   var mb=document.getElementById('cm-mb');if(mb)mb.classList.add('vis');
   updateBC(sf);showStatePanel(sf);
@@ -712,6 +904,7 @@ function resetNational(){
     .transition().duration(300).style('opacity',0);
   pinG.selectAll('.pin')
     .style('pointer-events','none')
+    .attr('tabindex','-1')
     .transition().duration(300).style('opacity',0);
   var mb=document.getElementById('cm-mb');if(mb)mb.classList.remove('vis');
   updateBC(null);showNationalPanel();
@@ -963,6 +1156,102 @@ function buildACFHistoryTable(stateName){
     '<div style="font-size:9px;color:var(--text3);font-style:italic">Source: OCSE preliminary data '+firstY+'–'+lastY+' (ingested from ACF workbooks). Δ column shows change between first and last year.</div>';
 }
 
+// Aggregate Mother/Father/Joint custody from the public submission feed for
+// a given state name. Mirrors the same suppression rules as state.html
+// (n<5 = suppressed, n<30 = "low confidence" badge), keeping the two
+// surfaces consistent.
+function _cmCustodyAggregate(stateName){
+  var cd = window._cmCustody;
+  if (!cd || !cd.cases || !Array.isArray(cd.cases.cases)) return null;
+  var rows = cd.cases.cases.filter(function(c){return c && c.state === stateName && c.custody;});
+  if (rows.length < 5) return {n: rows.length, suppressed: true};
+  var mom=0, dad=0, jE=0, jU=0, fos=0;
+  rows.forEach(function(c){
+    var cu = String(c.custody||'').toLowerCase();
+    if      (cu.indexOf('mother') >= 0)         mom++;
+    else if (cu.indexOf('father') >= 0)         dad++;
+    else if (cu.indexOf('joint (equal)') >= 0)  jE++;
+    else if (cu.indexOf('joint') >= 0)          jU++;
+    else if (cu.indexOf('foster') >= 0 || cu.indexOf('state') >= 0) fos++;
+  });
+  var n = rows.length;
+  return {
+    n:n, suppressed:false,
+    motherPct:+(mom/n*100).toFixed(1),
+    fatherPct:+(dad/n*100).toFixed(1),
+    jointPct:+(((jE+jU)/n)*100).toFixed(1),
+  };
+}
+// Compact custody-breakdown block for the map's state info card. Renders
+// a single visual stacked bar + numeric line + provenance badge. Pulls
+// the Census P60 row when published for the state, otherwise falls back
+// to national. Always shows the submission-derived figure (or its
+// suppressed/loading state) so the user sees both data perspectives at a
+// glance without clicking through to the full state page.
+function _cmCustodyHTML(stateName){
+  var cd = window._cmCustody;
+  if (!cd) return '';
+  if (cd.loading) {
+    return '<div class="sec">Custodial parent breakdown</div>' +
+           '<div style="font-size:10px;color:#6e6c66;font-style:italic">Loading Census + submission aggregates…</div>';
+  }
+  var census  = cd.census || null;
+  var cs = census && census.states && census.states[stateName];
+  var cn = census && census.national;
+  var sub = _cmCustodyAggregate(stateName);
+
+  var bar = function(m, f, j){
+    var sum = (m||0)+(f||0)+(j||0); if (!sum) return '';
+    var nm = function(k){return +(k/sum*100).toFixed(1);};
+    var mw=nm(m||0), fw=nm(f||0), jw=nm(j||0);
+    return '<div style="display:flex;height:14px;border-radius:2px;overflow:hidden;border:1px solid rgba(255,255,255,.07);margin-top:3px">' +
+      (mw>0?'<div title="Mother '+mw+'%" style="flex:'+mw+';background:#c14040"></div>':'') +
+      (fw>0?'<div title="Father '+fw+'%" style="flex:'+fw+';background:#5288c8"></div>':'') +
+      (jw>0?'<div title="Joint '+jw+'%" style="flex:'+jw+';background:#80a850"></div>':'') +
+    '</div>';
+  };
+
+  var html = '<div class="sec">Custodial parent breakdown</div>';
+  // Census row — state-level if published, otherwise national.
+  if (cs) {
+    html += '<div style="font-size:10px;color:#9e9c97;margin-bottom:2px">' + stateName + ' · Census P60' + (cs.year?' '+cs.year:'') + ' · <span style="color:#80a850">verified</span></div>' +
+            bar(cs.custodialMotherPct, cs.custodialFatherPct, 0) +
+            '<div style="font-size:10px;font-family:\'DM Mono\',monospace;color:#d8d5cd;margin-top:3px;display:flex;justify-content:space-between">' +
+              '<span style="color:#c14040">M ' + cs.custodialMotherPct + '%</span>' +
+              '<span style="color:#5288c8">F ' + cs.custodialFatherPct + '%</span>' +
+              (cs.n?'<span style="color:#6e6c66">n='+cs.n.toLocaleString()+'</span>':'') +
+            '</div>';
+  } else if (cn) {
+    html += '<div style="font-size:10px;color:#9e9c97;margin-bottom:2px">National benchmark · Census P60 ' + (cn.year||'') + ' <span style="color:#6e6c66">(no state-level row published)</span></div>' +
+            bar(cn.custodialMotherPct, cn.custodialFatherPct, 0) +
+            '<div style="font-size:10px;font-family:\'DM Mono\',monospace;color:#d8d5cd;margin-top:3px;display:flex;justify-content:space-between">' +
+              '<span style="color:#c14040">M ' + cn.custodialMotherPct + '%</span>' +
+              '<span style="color:#5288c8">F ' + cn.custodialFatherPct + '%</span>' +
+              '<span style="color:#6e6c66">n=' + (cn.totalCustodialParents/1e6).toFixed(1) + 'M (US)</span>' +
+            '</div>';
+  }
+
+  // Submission-derived row.
+  html += '<div style="margin-top:8px">';
+  if (!sub) {
+    html += '<div style="font-size:10px;color:#6e6c66;font-style:italic">Submission feed unavailable.</div>';
+  } else if (sub.suppressed) {
+    html += '<div style="font-size:10px;color:#9e9c97">' + stateName + ' · Submitted <span style="color:#6e6c66">(n=' + sub.n + ', below threshold of 5)</span></div>' +
+            '<div style="font-size:10px;color:#6e6c66;font-style:italic;margin-top:2px">Builds in as cases are submitted to the public dataset.</div>';
+  } else {
+    var badge = sub.n >= 30 ? '<span style="color:#80a850">submitted</span>' : '<span style="color:#e0a040">submitted · low n</span>';
+    html += '<div style="font-size:10px;color:#9e9c97;margin-bottom:2px">' + stateName + ' · Submitted (n=' + sub.n + ') · ' + badge + '</div>' +
+            bar(sub.motherPct, sub.fatherPct, sub.jointPct) +
+            '<div style="font-size:10px;font-family:\'DM Mono\',monospace;color:#d8d5cd;margin-top:3px;display:flex;justify-content:space-between">' +
+              '<span style="color:#c14040">M ' + sub.motherPct + '%</span>' +
+              '<span style="color:#5288c8">F ' + sub.fatherPct + '%</span>' +
+              '<span style="color:#80a850">J ' + sub.jointPct + '%</span>' +
+            '</div>';
+  }
+  html += '</div>';
+  return html;
+}
+
 function showStatePanel(sf){
   var cvg=COVERAGE[sf],fin=FIN50[sf],name=(fin&&fin.name)||(cvg&&cvg.name)||sf;
   var m=getM(), sv=m.get(sf)||0;
@@ -989,6 +1278,9 @@ function showStatePanel(sf){
       '<div class="stat-cell"><div class="stat-lbl">IV-D staff (FTE)</div><div class="stat-val">'+fmtN(fin.workers)+'</div></div>'+
       '</div>';
   }
+  // Custody breakdown — Census P60 + submission-derived, side-by-side.
+  html += _cmCustodyHTML(name);
+
   if(cvg){
     var counties=Object.entries(cvg.counties).sort(function(a,b){return b[1].judgeCount-a[1].judgeCount;});
     var mx=counties[0][1].judgeCount||1;
@@ -1175,6 +1467,36 @@ function initMap(){
   }
   drawStates();drawCounties();buildPins();drawPins();
   buildStateDropdown();updateLegend();showNationalPanel();
+  // Lazy-load Census custody data + the public submission feed so the
+  // state-info card can show a Mother / Father / Joint breakdown when the
+  // user clicks a state. Cached on window so we only hit the network once.
+  if (!window._cmCustody) {
+    window._cmCustody = {loading: true};
+    Promise.all([
+      fetch('/census_custody.json', {cache:'no-cache'}).then(function(r){return r.json();}).catch(function(){return null;}),
+      fetch('/api_submit.php',     {cache:'no-store'}).then(function(r){return r.json();}).catch(function(){return null;}),
+    ]).then(function(arr){
+      window._cmCustody = {loading:false, census:arr[0], cases:arr[1]};
+      // If a state panel is currently open, refresh it so the custody
+      // section lands without requiring a re-click.
+      if (typeof curState !== 'undefined' && curState && typeof showStatePanel === 'function') {
+        try { showStatePanel(curState); } catch(e) {}
+      }
+    });
+  }
+
+  // A11y: Escape anywhere closes the pin card; keep pin focus outline visible.
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && document.getElementById('cm-pin-card')) hideCard();
+  });
+  if (!document.getElementById('cm-a11y-css')) {
+    var st = document.createElement('style'); st.id = 'cm-a11y-css';
+    st.textContent =
+      '.pin:focus{outline:none}' +
+      '.pin:focus-visible .pr{fill:rgba(62,184,144,.18)!important;stroke:rgba(62,184,144,.8)!important;stroke-width:2.5!important}' +
+      '.pin:focus-visible .pin-body{filter:drop-shadow(0 0 4px rgba(62,184,144,.9))}';
+    document.head.appendChild(st);
+  }
   window.addEventListener('resize',function(){
     W=mwEl.offsetWidth||900;H=Math.max(window.innerHeight-220,400);
     svg.attr('viewBox','0 0 '+W+' '+H).style('height',H+'px');
