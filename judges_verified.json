@@ -59979,16 +59979,28 @@
       "id": "jx_te_bastrop",
       "state": "Texas",
       "county": "Bastrop County",
-      "courtSystem": "Bastrop County District Court — Family Law",
-      "status": "pending",
+      "courtSystem": "District Courts (multi-county; shared with Lee/Burleson/Washington/Caldwell)",
+      "courthouse": "Bastrop County Courthouse, 804 Pecan St., Bastrop, TX 78602",
       "jtcName": "Texas State Commission on Judicial Conduct",
       "jtcUrl": "https://www.scjc.texas.gov",
-      "barVerifyUrl": "",
-      "directoryUrl": "",
-      "source": "SCAFFOLD_AUTO",
-      "_note": "Scaffolded pending entry. State-level links inherited from populated entries.",
-      "judges": [],
-      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/"
+      "barVerifyUrl": "https://www.texasbar.com/AM/Template.cfm?Section=Find_A_Lawyer",
+      "directoryUrl": "https://www.bastropcounty.gov/page/districtcourt.main",
+      "source": "BASTROP_OFFICIAL_2026",
+      "_sources": {
+        "BASTROP_OFFICIAL_2026": "bastropcounty.gov/page/districtcourt.main — Bastrop County District Court directory (retrieved 2026-05-22)",
+        "BASTROP_21_BP": "ballotpedia.org/Carson_Campbell — 21st DC Carson Campbell",
+        "BASTROP_335_BP": "ballotpedia.org/Reva_Towslee-Corbett — 335th DC Towslee-Corbett",
+        "BASTROP_423_BP": "ballotpedia.org/Christopher_Duggan — 423rd DC Duggan"
+      },
+      "judges": [
+        { "id": "j_tx_bastrop_21",  "name": "Hon. Carson Campbell",          "initials": "CC",  "court": "21st District Court (multi-county: Bastrop + Lee + Burleson + Washington)",                 "dept": "21st Judicial District",  "address": "804 Pecan St., Bastrop, TX 78602", "phone": "512-581-4037", "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["BASTROP_OFFICIAL_2026", "BASTROP_21_BP"] },
+        { "id": "j_tx_bastrop_335", "name": "Hon. Reva Towslee-Corbett",     "initials": "RTC", "court": "335th District Court (multi-county: Bastrop + Lee + Burleson + Washington)",                 "dept": "335th Judicial District", "address": "804 Pecan St., Bastrop, TX 78602", "phone": "512-581-4037", "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["BASTROP_OFFICIAL_2026", "BASTROP_335_BP"] },
+        { "id": "j_tx_bastrop_423", "name": "Hon. Christopher Duggan",       "initials": "CD",  "court": "423rd District Court",                                                                       "dept": "423rd Judicial District", "address": "804 Pecan St., Bastrop, TX 78602", "phone": "512-581-4037", "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["BASTROP_OFFICIAL_2026", "BASTROP_423_BP"] }
+      ],
+      "address": "804 Pecan St., Bastrop, TX 78602",
+      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/",
+      "status": "populated",
+      "notes": "3 District Courts (21st, 335th, 423rd) plus a 465th referenced in the county nav menu (judge not confirmed here). 21st and 335th are multi-county and the same judges sit in Lee/Burleson/Washington."
     },
     {
       "id": "jx_te_baylor",
@@ -60110,16 +60122,28 @@
       "id": "jx_te_bowie",
       "state": "Texas",
       "county": "Bowie County",
-      "courtSystem": "Bowie County District Court — Family Law",
-      "status": "pending",
+      "courtSystem": "District Courts (general jurisdiction; family law)",
+      "courthouse": "Bowie County Courthouse, 710 James Bowie Dr., New Boston, TX 75570",
       "jtcName": "Texas State Commission on Judicial Conduct",
       "jtcUrl": "https://www.scjc.texas.gov",
-      "barVerifyUrl": "",
-      "directoryUrl": "",
-      "source": "SCAFFOLD_AUTO",
-      "_note": "Scaffolded pending entry. State-level links inherited from populated entries.",
-      "judges": [],
-      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/"
+      "barVerifyUrl": "https://www.texasbar.com/AM/Template.cfm?Section=Find_A_Lawyer",
+      "directoryUrl": "https://www.co.bowie.tx.us/",
+      "source": "BOWIE_OFFICIAL_2026",
+      "_sources": {
+        "BOWIE_5_OFFICIAL": "co.bowie.tx.us/page/bowie.5thDistrictCourt — 5th DC (Miller)",
+        "BOWIE_102_OFFICIAL": "co.bowie.tx.us/page/bowie.102ndDistrictCourt — 102nd DC (Addison)",
+        "BOWIE_202_OFFICIAL": "co.bowie.tx.us/page/bowie.202ndDistrictCourt — 202nd DC (Tidwell)",
+        "BOWIE_202_BP": "ballotpedia.org/John_Tidwell_(Texas) — Tidwell elected 2016, re-elected 2020"
+      },
+      "judges": [
+        { "id": "j_tx_bowie_5",   "name": "Hon. Bill Miller",      "initials": "BM",  "court": "5th District Court",  "dept": "5th Judicial District",   "address": "710 James Bowie Dr., New Boston, TX 75570", "phone": "903-628-6783", "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["BOWIE_5_OFFICIAL"] },
+        { "id": "j_tx_bowie_102", "name": "Hon. Jeff M. Addison",  "initials": "JMA", "court": "102nd District Court","dept": "102nd Judicial District", "address": "710 James Bowie Dr., New Boston, TX 75570", "phone": "903-628-6835", "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["BOWIE_102_OFFICIAL"] },
+        { "id": "j_tx_bowie_202", "name": "Hon. John L. Tidwell",  "initials": "JLT", "court": "202nd District Court","dept": "202nd Judicial District", "address": "710 James Bowie Dr., New Boston, TX 75570", "phone": "903-628-6700", "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["BOWIE_202_OFFICIAL", "BOWIE_202_BP"] }
+      ],
+      "address": "710 James Bowie Dr., New Boston, TX 75570",
+      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/",
+      "status": "populated",
+      "notes": "3 District Courts (5th, 102nd, 202nd), all with concurrent and coextensive jurisdiction including family law."
     },
     {
       "id": "jx_te_brazoria",
@@ -62029,16 +62053,26 @@
       "id": "jx_te_henderson_2632",
       "state": "Texas",
       "county": "Henderson County",
-      "courtSystem": "Henderson County District Court — Family Law",
-      "status": "pending",
+      "courtSystem": "District Courts (general jurisdiction; family law)",
+      "courthouse": "Henderson County Courthouse, 100 E. Tyler St., Athens, TX 75751",
       "jtcName": "Texas State Commission on Judicial Conduct",
       "jtcUrl": "https://www.scjc.texas.gov",
-      "barVerifyUrl": "",
-      "directoryUrl": "",
-      "source": "SCAFFOLD_AUTO",
-      "_note": "Scaffolded pending entry. State-level links inherited from populated entries.",
-      "judges": [],
-      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/"
+      "barVerifyUrl": "https://www.texasbar.com/AM/Template.cfm?Section=Find_A_Lawyer",
+      "directoryUrl": "https://www.henderson-county.com/departments/courts",
+      "source": "HENDERSON_TX_OFFICIAL_2026",
+      "_sources": {
+        "HENDERSON_TX_OFFICIAL_2026": "henderson-county.com/departments/courts — Henderson County DC directory (retrieved 2026-05-22)",
+        "HENDERSON_TX_173_ABBOTT": "gov.texas.gov — Gov. Abbott appointed Clinton 'Clint' Davis to 173rd DC in November 2025 (term ends Dec 31 2026)"
+      },
+      "judges": [
+        { "id": "j_tx_henderson_3",   "name": "Hon. Mark Calhoon",     "initials": "MC",  "court": "3rd District Court",  "dept": "3rd Judicial District",   "address": "100 E. Tyler St., Athens, TX 75751", "phone": null, "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["HENDERSON_TX_OFFICIAL_2026"] },
+        { "id": "j_tx_henderson_173", "name": "Hon. Clinton Davis",    "initials": "CD",  "court": "173rd District Court","dept": "173rd Judicial District", "address": "100 E. Tyler St., Athens, TX 75751", "phone": null, "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["HENDERSON_TX_OFFICIAL_2026", "HENDERSON_TX_173_ABBOTT"] },
+        { "id": "j_tx_henderson_392", "name": "Hon. Scott McKee",      "initials": "SM",  "court": "392nd District Court","dept": "392nd Judicial District", "address": "100 E. Tyler St., Athens, TX 75751", "phone": null, "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["HENDERSON_TX_OFFICIAL_2026"] }
+      ],
+      "address": "100 E. Tyler St., Athens, TX 75751",
+      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/",
+      "status": "populated",
+      "notes": "3 District Courts. 173rd in transition: Gov. Abbott appointed Clinton Davis Nov 2025 (term ends Dec 31 2026); incumbent Dan Moore replaced. All hear concurrent family-law matters."
     },
     {
       "id": "jx_te_hidalgo",
@@ -62822,16 +62856,26 @@
       "id": "jx_te_liberty",
       "state": "Texas",
       "county": "Liberty County",
-      "courtSystem": "Liberty County District Court — Family Law",
-      "status": "pending",
+      "courtSystem": "District Courts (general jurisdiction; family law)",
+      "courthouse": "Liberty County Courthouse, 1923 Sam Houston St., Liberty, TX 77575",
       "jtcName": "Texas State Commission on Judicial Conduct",
       "jtcUrl": "https://www.scjc.texas.gov",
-      "barVerifyUrl": "",
-      "directoryUrl": "",
-      "source": "SCAFFOLD_AUTO",
-      "_note": "Scaffolded pending entry. State-level links inherited from populated entries.",
-      "judges": [],
-      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/"
+      "barVerifyUrl": "https://www.texasbar.com/AM/Template.cfm?Section=Find_A_Lawyer",
+      "directoryUrl": "https://www.co.liberty.tx.us/",
+      "source": "LIBERTY_OFFICIAL_2026",
+      "_sources": {
+        "LIBERTY_75_OFFICIAL": "co.liberty.tx.us/page/liberty.75th — 75th DC (Mangum-Merendino)",
+        "LIBERTY_75_ABBOTT": "gov.texas.gov — Gov. Abbott appointed Michelle Mangum-Merendino to 75th DC (term ends Dec 31 2026)",
+        "LIBERTY_253_OFFICIAL": "co.liberty.tx.us/page/liberty.253rd — 253rd DC (Cain III, Liberty + Chambers)"
+      },
+      "judges": [
+        { "id": "j_tx_liberty_75",  "name": "Hon. Michelle Mangum-Merendino", "initials": "MMM", "court": "75th District Court",                              "dept": "75th Judicial District",  "address": "1923 Sam Houston St., Liberty, TX 77575", "phone": null, "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["LIBERTY_75_OFFICIAL", "LIBERTY_75_ABBOTT"] },
+        { "id": "j_tx_liberty_253", "name": "Hon. Chap B. Cain III",          "initials": "CBC", "court": "253rd District Court (Liberty + Chambers)",       "dept": "253rd Judicial District", "address": "1923 Sam Houston St., Liberty, TX 77575", "phone": null, "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["LIBERTY_253_OFFICIAL"] }
+      ],
+      "address": "1923 Sam Houston St., Liberty, TX 77575",
+      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/",
+      "status": "populated",
+      "notes": "2 District Courts. 75th term expires Dec 31 2026 (Mangum-Merendino appointed by Gov. Abbott). 253rd is multi-county (Liberty + Chambers). Both have concurrent family-law jurisdiction."
     },
     {
       "id": "jx_te_limestone",
@@ -63449,16 +63493,27 @@
       "id": "jx_te_orange",
       "state": "Texas",
       "county": "Orange County",
-      "courtSystem": "Orange County District Court — Family Law",
-      "status": "pending",
+      "courtSystem": "District Courts (general jurisdiction; family law)",
+      "courthouse": "Orange County Administration Building, 123 South 6th St., Orange, TX 77630",
       "jtcName": "Texas State Commission on Judicial Conduct",
       "jtcUrl": "https://www.scjc.texas.gov",
-      "barVerifyUrl": "",
-      "directoryUrl": "",
-      "source": "SCAFFOLD_AUTO",
-      "_note": "Scaffolded pending entry. State-level links inherited from populated entries.",
-      "judges": [],
-      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/"
+      "barVerifyUrl": "https://www.texasbar.com/AM/Template.cfm?Section=Find_A_Lawyer",
+      "directoryUrl": "https://www.co.orange.tx.us/",
+      "source": "ORANGE_TX_OFFICIAL_2026",
+      "_sources": {
+        "ORANGE_TX_128_OFFICIAL": "co.orange.tx.us/128thDistrictJudge — 128th DC (Arkeen)",
+        "ORANGE_TX_163_OFFICIAL": "co.orange.tx.us/163rdDistrictJudge — 163rd DC (Peveto)",
+        "ORANGE_TX_260_OFFICIAL": "co.orange.tx.us/260thDistrictJudge — 260th DC (Parkhurst)"
+      },
+      "judges": [
+        { "id": "j_tx_orange_128", "name": "Hon. Courtney Arkeen",  "initials": "CA",  "court": "128th District Court", "dept": "128th Judicial District", "address": "801 W Division Ave., Room 201, Orange, TX 77630", "phone": "409-882-7085", "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["ORANGE_TX_128_OFFICIAL"] },
+        { "id": "j_tx_orange_163", "name": "Hon. Rex Peveto",       "initials": "RP",  "court": "163rd District Court", "dept": "163rd Judicial District", "address": "801 W Division Ave., Room 303, Orange, TX 77630", "phone": "409-882-7090", "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["ORANGE_TX_163_OFFICIAL"] },
+        { "id": "j_tx_orange_260", "name": "Hon. Steve Parkhurst",  "initials": "SP",  "court": "260th District Court", "dept": "260th Judicial District", "address": "801 W Division Ave., Room 304, Orange, TX 77630", "phone": "409-882-7095", "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["ORANGE_TX_260_OFFICIAL"] }
+      ],
+      "address": "801 W Division Ave., Orange, TX 77630",
+      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/",
+      "status": "populated",
+      "notes": "3 District Courts. All hear concurrent family-law matters per local rules. Administrative Building at 123 South 6th St.; courtrooms at 801 W Division Ave."
     },
     {
       "id": "jx_te_palo_pinto",
@@ -64296,16 +64351,26 @@
       "id": "jx_te_victoria",
       "state": "Texas",
       "county": "Victoria County",
-      "courtSystem": "Victoria County District Court — Family Law",
-      "status": "pending",
+      "courtSystem": "District Courts (multi-county; 24th/135th/267th/377th serve Calhoun + DeWitt + Goliad + Jackson + Refugio + Victoria)",
+      "courthouse": "Victoria County Courthouse, 115 N. Bridge St., Victoria, TX 77901",
       "jtcName": "Texas State Commission on Judicial Conduct",
       "jtcUrl": "https://www.scjc.texas.gov",
-      "barVerifyUrl": "",
-      "directoryUrl": "",
-      "source": "SCAFFOLD_AUTO",
-      "_note": "Scaffolded pending entry. State-level links inherited from populated entries.",
-      "judges": [],
-      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/"
+      "barVerifyUrl": "https://www.texasbar.com/AM/Template.cfm?Section=Find_A_Lawyer",
+      "directoryUrl": "https://www.vctx.org/page/courts",
+      "source": "VICTORIA_OFFICIAL_2026",
+      "_sources": {
+        "VICTORIA_OFFICIAL_2026": "vctx.org/page/courts — official Victoria County courts directory (retrieved 2026-05-22)"
+      },
+      "judges": [
+        { "id": "j_tx_victoria_24",  "name": "Hon. Lisa Harvey-Moore",       "initials": "LHM", "court": "24th District Court (A)",  "dept": "24th Judicial District",  "address": "115 N. Bridge St., Victoria, TX 77901", "phone": "361-575-2351", "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["VICTORIA_OFFICIAL_2026"] },
+        { "id": "j_tx_victoria_135", "name": "Hon. Kemper Stephen Williams", "initials": "KSW", "court": "135th District Court (B)", "dept": "135th Judicial District", "address": "115 N. Bridge St., Victoria, TX 77901", "phone": "361-575-2412", "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["VICTORIA_OFFICIAL_2026"] },
+        { "id": "j_tx_victoria_267", "name": "Hon. Julie Bauknight",         "initials": "JB",  "court": "267th District Court (C)", "dept": "267th Judicial District", "address": "115 N. Bridge St., Victoria, TX 77901", "phone": "361-575-2351", "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["VICTORIA_OFFICIAL_2026"] },
+        { "id": "j_tx_victoria_377", "name": "Hon. Eli E. Garza",            "initials": "EEG", "court": "377th District Court (D)", "dept": "377th Judicial District", "address": "101 N. Bridge St., Victoria, TX 77901", "phone": "361-578-8756", "role": null, "dataQuality": "HIGH", "socials": {}, "sources": ["VICTORIA_OFFICIAL_2026"] }
+      ],
+      "address": "115 N. Bridge St., Victoria, TX 77901",
+      "financialDisclosureSearchUrl": "https://www.ethics.state.tx.us/search/",
+      "status": "populated",
+      "notes": "4 District Courts (letters A–D for docket assignment). All 4 serve Calhoun, DeWitt, Goliad, Jackson, Refugio, and Victoria counties. All hear concurrent family-law dockets."
     },
     {
       "id": "jx_te_walker",
