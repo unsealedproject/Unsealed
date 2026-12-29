@@ -1,0 +1,1 @@
+(()=>{document.querySelectorAll('.tb').forEach(d=>{const o=d.querySelector('.rd'),g=[...d.querySelectorAll('.b')],p=k=>{g.forEach(x=>x.classList.toggle('on',x==k));o.textContent=k.querySelector('title').textContent};g.forEach(k=>k.addEventListener('click',()=>p(k)))})})();

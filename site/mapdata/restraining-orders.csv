@@ -1,0 +1,1383 @@
+state,county,year,ended,final_order,dropped_or_dismissed,judge_said_no,other,source
+Pennsylvania,statewide,2018,37941,13711,20380,3690,160,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,statewide,2019,37818,13755,20271,3638,154,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,statewide,2020,34510,11749,19151,3444,166,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,statewide,2021,37905,13348,20407,3919,231,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,statewide,2022,40615,14210,21920,4266,219,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,statewide,2023,41686,14341,22444,4544,357,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,statewide,2024,41495,14286,22005,4664,540,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,statewide,2025,41501,14221,21997,4822,461,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Adams,2018,111,83,19,9,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Adams,2019,129,84,30,15,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Adams,2020,134,92,30,12,0,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Adams,2021,127,84,32,11,0,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Adams,2022,181,100,63,17,1,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Adams,2023,209,103,71,34,1,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Adams,2024,231,125,74,32,0,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Adams,2025,250,130,79,41,0,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Allegheny,2018,3628,1204,2171,251,2,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Allegheny,2019,3470,1127,2034,308,1,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Allegheny,2020,3430,1050,2080,298,2,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Allegheny,2021,3521,1150,2068,303,0,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Allegheny,2022,3622,1206,2063,351,2,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Allegheny,2023,3584,1114,2100,367,3,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Allegheny,2024,3779,1203,2229,347,0,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Allegheny,2025,4055,1148,2512,387,8,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Armstrong,2018,188,125,60,2,1,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Armstrong,2019,193,107,79,4,3,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Armstrong,2020,153,82,67,1,3,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Armstrong,2021,153,95,56,2,0,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Armstrong,2022,167,104,62,1,0,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Armstrong,2023,158,104,48,6,0,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Armstrong,2024,130,77,50,3,0,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Armstrong,2025,106,61,44,1,0,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Beaver,2018,463,108,279,70,6,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Beaver,2019,573,129,355,86,3,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Beaver,2020,489,97,305,86,1,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Beaver,2021,468,81,300,87,0,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Beaver,2022,480,79,332,69,0,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Beaver,2023,466,72,327,67,0,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Beaver,2024,465,103,308,53,1,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Beaver,2025,404,82,265,57,0,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Bedford,2018,149,83,63,3,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Bedford,2019,130,85,37,3,5,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Bedford,2020,45,40,5,0,0,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Bedford,2021,6,6,0,0,0,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Bedford,2022,269,121,148,0,0,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Bedford,2023,62,35,27,0,0,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Bedford,2024,36,25,9,0,2,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Bedford,2025,32,25,7,0,0,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Berks,2018,1646,480,992,174,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Berks,2019,1595,429,1062,104,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Berks,2020,1369,347,944,77,1,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Berks,2021,1417,446,835,136,0,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Berks,2022,1683,485,853,345,0,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Berks,2023,1815,402,1033,380,0,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Berks,2024,1806,421,906,479,0,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Berks,2025,1769,408,962,398,1,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Blair,2018,392,178,211,3,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Blair,2019,581,255,323,2,1,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Blair,2020,402,188,211,1,2,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Blair,2021,499,216,269,13,1,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Blair,2022,573,269,296,3,5,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Blair,2023,507,226,274,7,0,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Blair,2024,500,257,216,21,6,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Blair,2025,507,308,193,0,6,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Bradford,2018,356,122,160,74,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Bradford,2019,349,122,144,83,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Bradford,2020,261,69,135,57,0,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Bradford,2021,284,89,129,66,0,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Bradford,2022,300,69,143,88,0,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Bradford,2023,306,81,143,81,1,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Bradford,2024,287,87,132,67,1,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Bradford,2025,285,77,158,47,3,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Bucks,2018,630,310,245,73,2,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Bucks,2019,693,354,248,84,7,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Bucks,2020,629,246,326,56,1,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Bucks,2021,793,340,377,70,6,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Bucks,2022,768,324,335,107,2,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Bucks,2023,823,327,322,174,0,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Bucks,2024,791,390,270,131,0,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Bucks,2025,823,333,313,176,1,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Butler,2018,391,94,222,73,2,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Butler,2019,397,111,246,40,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Butler,2020,329,90,196,42,1,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Butler,2021,370,102,203,65,0,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Butler,2022,366,83,228,54,1,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Butler,2023,368,99,203,66,0,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Butler,2024,377,68,227,82,0,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Butler,2025,411,81,242,88,0,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Cambria,2018,222,137,29,56,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Cambria,2019,224,128,33,61,2,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Cambria,2020,209,126,25,58,0,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Cambria,2021,203,109,41,53,0,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Cambria,2022,330,138,88,101,3,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Cambria,2023,346,172,88,85,1,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Cambria,2024,350,181,105,60,4,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Cambria,2025,321,165,87,66,3,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Cameron,2018,11,6,3,2,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Cameron,2019,10,4,3,3,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Cameron,2020,7,2,3,2,0,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Cameron,2021,15,7,4,4,0,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Cameron,2022,11,5,3,3,0,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Cameron,2023,5,3,1,1,0,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Cameron,2024,10,5,3,2,0,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Cameron,2025,7,4,1,1,1,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Carbon,2018,336,90,188,58,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Carbon,2019,328,119,166,43,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Carbon,2020,371,102,221,46,2,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Carbon,2021,331,102,184,44,1,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Carbon,2022,345,118,186,41,0,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Carbon,2023,311,103,158,49,1,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Carbon,2024,304,89,169,46,0,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Carbon,2025,287,96,149,42,0,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Centre,2018,276,116,113,18,29,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Centre,2019,310,133,105,35,37,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Centre,2020,264,108,93,22,41,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Centre,2021,209,72,83,18,36,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Centre,2022,257,90,102,27,38,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Centre,2023,255,88,113,20,34,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Centre,2024,267,89,102,35,41,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Centre,2025,242,84,90,32,36,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Chester,2018,578,211,247,120,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Chester,2019,569,199,278,92,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Chester,2020,415,179,226,10,0,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Chester,2021,567,206,339,22,0,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Chester,2022,589,276,283,30,0,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Chester,2023,590,213,269,108,0,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Chester,2024,654,212,389,49,4,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Chester,2025,660,222,283,148,7,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Clarion,2018,53,42,4,7,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Clarion,2019,64,46,12,5,1,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Clarion,2020,61,40,10,11,0,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Clarion,2021,30,19,11,0,0,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Clarion,2022,31,17,12,2,0,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Clarion,2023,38,31,6,1,0,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Clarion,2024,48,38,6,4,0,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Clarion,2025,61,47,7,7,0,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Clearfield,2018,174,122,24,28,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Clearfield,2019,154,127,13,13,1,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Clearfield,2020,153,111,16,26,0,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Clearfield,2021,120,85,21,14,0,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Clearfield,2022,155,118,28,9,0,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Clearfield,2023,100,83,2,15,0,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Clearfield,2024,131,85,14,32,0,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Clearfield,2025,188,124,48,15,1,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Clinton,2018,109,53,45,10,1,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Clinton,2019,74,39,26,8,1,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Clinton,2020,83,40,36,7,0,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Clinton,2021,124,54,68,2,0,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Clinton,2022,152,52,93,6,1,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Clinton,2023,95,20,61,13,1,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Clinton,2024,135,18,77,2,38,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Clinton,2025,130,18,66,4,42,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Columbia,2018,172,84,56,8,24,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Columbia,2019,154,103,45,6,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Columbia,2020,156,89,57,9,1,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Columbia,2021,147,65,61,21,0,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Columbia,2022,104,60,36,5,3,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Columbia,2023,219,113,103,2,1,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Columbia,2024,175,70,64,6,35,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Columbia,2025,98,54,41,3,0,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Crawford,2018,147,87,51,9,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Crawford,2019,160,97,57,4,2,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Crawford,2020,165,89,68,7,1,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Crawford,2021,177,101,66,10,0,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Crawford,2022,150,83,62,4,1,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Crawford,2023,149,87,53,9,0,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Crawford,2024,186,100,67,17,2,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Crawford,2025,200,98,80,18,4,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Cumberland,2018,298,201,80,17,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Cumberland,2019,352,221,113,18,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Cumberland,2020,388,198,168,19,3,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Cumberland,2021,431,257,166,8,0,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Cumberland,2022,408,227,155,26,0,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Cumberland,2023,463,216,209,34,4,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Cumberland,2024,455,184,241,30,0,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Cumberland,2025,501,188,268,44,1,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Dauphin,2018,1026,443,289,292,2,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Dauphin,2019,1097,496,278,317,6,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Dauphin,2020,1184,437,448,291,8,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Dauphin,2021,1424,552,432,437,3,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Dauphin,2022,1162,520,308,321,13,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Dauphin,2023,1212,518,399,289,6,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Dauphin,2024,1003,379,305,318,1,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Dauphin,2025,1033,365,300,367,1,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Delaware,2018,2013,475,1214,324,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Delaware,2019,1946,375,1266,305,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Delaware,2020,2078,309,1402,366,1,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Delaware,2021,2022,332,1318,372,0,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Delaware,2022,2214,445,1411,358,0,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Delaware,2023,2232,399,1493,339,1,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Delaware,2024,2086,401,1357,328,0,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Delaware,2025,2109,273,1409,427,0,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Elk,2018,70,29,25,16,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Elk,2019,86,34,38,14,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Elk,2020,60,19,32,9,0,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Elk,2021,91,32,32,26,1,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Elk,2022,69,24,20,25,0,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Elk,2023,58,23,21,14,0,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Elk,2024,70,30,25,15,0,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Elk,2025,83,52,20,11,0,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Erie,2018,694,303,119,272,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Erie,2019,785,321,144,319,1,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Erie,2020,706,304,140,262,0,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Erie,2021,817,400,196,220,1,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Erie,2022,757,324,146,286,1,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Erie,2023,784,340,149,295,0,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Erie,2024,759,343,136,280,0,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Erie,2025,831,368,180,283,0,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Fayette,2018,560,244,280,36,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Fayette,2019,589,252,298,39,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Fayette,2020,499,177,286,35,1,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Fayette,2021,577,233,295,48,1,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Fayette,2022,547,216,278,53,0,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Fayette,2023,651,246,318,87,0,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Fayette,2024,587,226,323,38,0,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Fayette,2025,552,193,326,33,0,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Forest,2018,5,2,0,2,1,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Forest,2019,6,5,1,0,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Forest,2020,3,1,1,1,0,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Forest,2021,3,2,0,0,1,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Forest,2022,9,6,1,1,1,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Forest,2023,8,6,1,1,0,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Forest,2024,4,4,0,0,0,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Forest,2025,12,10,1,1,0,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Franklin,2018,114,62,46,6,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Franklin,2019,137,44,81,12,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Franklin,2020,122,62,43,17,0,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Franklin,2021,191,86,63,29,13,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Franklin,2022,228,109,81,25,13,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Franklin,2023,212,64,93,55,0,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Franklin,2024,252,112,88,51,1,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Franklin,2025,338,153,121,64,0,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Fulton,2018,11,6,1,4,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Fulton,2019,10,5,4,1,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Fulton,2020,6,5,1,0,0,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Fulton,2021,13,6,4,3,0,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Fulton,2022,33,20,4,9,0,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Fulton,2023,34,20,8,6,0,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Fulton,2024,30,11,10,9,0,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Fulton,2025,37,13,15,9,0,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Greene,2018,96,46,47,3,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Greene,2019,122,57,58,6,1,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Greene,2020,97,48,47,2,0,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Greene,2021,129,54,74,1,0,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Greene,2022,155,65,57,33,0,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Greene,2023,155,34,51,44,26,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Greene,2024,111,34,27,34,16,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Greene,2025,73,20,20,20,13,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Huntingdon,2018,135,52,58,23,2,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Huntingdon,2019,115,52,37,18,8,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Huntingdon,2020,150,56,59,23,12,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Huntingdon,2021,114,51,41,22,0,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Huntingdon,2022,125,56,62,6,1,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Huntingdon,2023,129,66,55,8,0,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Huntingdon,2024,129,56,63,10,0,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Huntingdon,2025,123,71,49,1,2,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Indiana,2018,132,80,43,7,2,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Indiana,2019,189,96,80,12,1,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Indiana,2020,158,83,67,7,1,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Indiana,2021,169,84,79,6,0,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Indiana,2022,174,70,98,6,0,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Indiana,2023,243,85,134,0,24,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Indiana,2024,185,47,131,0,7,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Indiana,2025,220,78,140,0,2,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Jefferson,2018,95,69,11,15,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Jefferson,2019,88,65,10,13,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Jefferson,2020,101,67,14,20,0,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Jefferson,2021,76,43,10,23,0,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Jefferson,2022,90,57,14,19,0,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Jefferson,2023,53,38,5,10,0,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Jefferson,2024,87,54,9,24,0,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Jefferson,2025,108,77,19,12,0,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Juniata,2018,20,11,7,1,1,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Juniata,2019,18,10,6,1,1,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Juniata,2020,21,14,6,0,1,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Juniata,2021,15,8,6,1,0,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Juniata,2022,22,14,8,0,0,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Juniata,2023,14,7,7,0,0,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Juniata,2024,17,3,11,1,2,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Juniata,2025,13,8,4,1,0,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Lackawanna,2018,873,392,458,23,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Lackawanna,2019,736,304,424,8,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Lackawanna,2020,589,278,296,15,0,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Lackawanna,2021,686,297,369,20,0,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Lackawanna,2022,656,272,360,24,0,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Lackawanna,2023,839,342,430,67,0,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Lackawanna,2024,857,409,432,16,0,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Lackawanna,2025,872,408,440,23,1,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Lancaster,2018,1148,319,781,48,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Lancaster,2019,1138,314,763,61,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Lancaster,2020,999,245,704,50,0,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Lancaster,2021,1194,358,739,93,4,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Lancaster,2022,1121,317,697,107,0,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Lancaster,2023,1033,325,682,26,0,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Lancaster,2024,1075,354,659,37,25,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Lancaster,2025,1214,374,768,48,24,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Lawrence,2018,436,122,235,78,1,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Lawrence,2019,400,100,234,64,2,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Lawrence,2020,359,85,217,57,0,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Lawrence,2021,372,127,200,38,7,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Lawrence,2022,354,128,191,35,0,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Lawrence,2023,344,105,197,42,0,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Lawrence,2024,352,70,240,41,1,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Lawrence,2025,357,87,226,44,0,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Lebanon,2018,426,186,154,86,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Lebanon,2019,468,203,179,86,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Lebanon,2020,362,138,179,43,2,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Lebanon,2021,331,173,128,29,1,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Lebanon,2022,433,213,188,32,0,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Lebanon,2023,492,195,212,66,19,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Lebanon,2024,458,196,176,84,2,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Lebanon,2025,299,127,104,67,1,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Lehigh,2018,1303,430,833,39,1,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Lehigh,2019,1492,501,930,53,8,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Lehigh,2020,1438,546,804,84,4,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Lehigh,2021,1631,525,998,100,8,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Lehigh,2022,1734,604,1004,122,4,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Lehigh,2023,1589,566,909,111,3,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Lehigh,2024,1647,535,985,123,4,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Lehigh,2025,1511,532,857,114,8,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Luzerne,2018,1442,726,573,143,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Luzerne,2019,1507,712,702,93,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Luzerne,2020,1348,647,609,92,0,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Luzerne,2021,1597,778,693,126,0,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Luzerne,2022,1600,728,701,164,7,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Luzerne,2023,1807,765,698,248,96,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Luzerne,2024,1698,808,626,245,19,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Luzerne,2025,1751,805,648,288,10,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Lycoming,2018,353,209,116,28,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Lycoming,2019,392,225,128,39,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Lycoming,2020,372,187,121,63,1,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Lycoming,2021,448,233,152,63,0,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Lycoming,2022,485,255,148,82,0,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Lycoming,2023,610,346,188,76,0,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Lycoming,2024,625,305,203,117,0,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Lycoming,2025,568,296,189,83,0,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,McKean,2018,87,58,27,2,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,McKean,2019,45,30,13,2,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,McKean,2020,75,48,26,1,0,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,McKean,2021,93,64,23,6,0,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,McKean,2022,83,46,35,1,1,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,McKean,2023,87,58,24,4,1,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,McKean,2024,84,47,30,4,3,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,McKean,2025,112,71,31,6,4,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Mercer,2018,365,161,149,55,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Mercer,2019,384,184,148,51,1,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Mercer,2020,471,193,211,65,2,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Mercer,2021,426,219,138,69,0,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Mercer,2022,401,172,157,72,0,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Mercer,2023,430,181,167,82,0,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Mercer,2024,414,206,157,51,0,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Mercer,2025,402,182,191,28,1,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Mifflin,2018,55,34,16,4,1,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Mifflin,2019,80,54,25,1,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Mifflin,2020,79,51,27,1,0,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Mifflin,2021,62,27,35,0,0,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Mifflin,2022,64,33,26,5,0,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Mifflin,2023,69,32,24,8,5,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Mifflin,2024,71,32,25,10,4,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Mifflin,2025,67,28,27,9,3,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Monroe,2018,562,204,295,63,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Monroe,2019,610,255,275,80,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Monroe,2020,593,267,259,67,0,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Monroe,2021,615,267,273,75,0,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Monroe,2022,562,246,249,67,0,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Monroe,2023,570,286,223,61,0,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Monroe,2024,588,279,254,55,0,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Monroe,2025,566,319,212,35,0,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Montgomery,2018,1486,482,674,330,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Montgomery,2019,1521,521,722,278,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Montgomery,2020,1263,398,670,195,0,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Montgomery,2021,1697,608,797,292,0,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Montgomery,2022,1757,662,854,241,0,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Montgomery,2023,1955,892,846,217,0,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Montgomery,2024,1983,832,789,195,167,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Montgomery,2025,1949,870,775,157,147,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Montour,2018,47,24,17,1,5,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Montour,2019,27,13,9,1,4,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Montour,2020,27,19,8,0,0,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Montour,2021,25,13,5,1,6,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Montour,2022,26,16,10,0,0,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Montour,2023,37,18,17,0,2,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Montour,2024,24,10,10,2,2,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Montour,2025,57,32,23,2,0,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Northampton,2018,1022,385,470,147,20,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Northampton,2019,941,424,395,122,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Northampton,2020,971,357,552,61,1,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Northampton,2021,964,325,525,112,2,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Northampton,2022,1041,337,581,122,1,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Northampton,2023,1103,376,645,82,0,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Northampton,2024,1184,458,655,57,14,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Northampton,2025,1185,404,720,59,2,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Northumberland,2018,352,135,155,58,4,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Northumberland,2019,365,144,139,79,3,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Northumberland,2020,368,161,149,54,4,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Northumberland,2021,368,146,132,65,25,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Northumberland,2022,387,139,150,69,29,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Northumberland,2023,383,122,135,101,25,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Northumberland,2024,402,151,126,113,12,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Northumberland,2025,331,148,96,68,19,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Perry,2018,103,56,44,0,3,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Perry,2019,107,61,44,2,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Perry,2020,131,74,52,3,2,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Perry,2021,136,94,42,0,0,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Perry,2022,128,75,50,3,0,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Perry,2023,105,67,32,6,0,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Perry,2024,128,67,46,9,6,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Perry,2025,141,92,42,7,0,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Philadelphia,2018,8439,2237,6119,59,24,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Philadelphia,2019,7795,2171,5550,43,31,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Philadelphia,2020,5963,1389,4485,43,46,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Philadelphia,2021,7075,1584,5358,51,82,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Philadelphia,2022,8685,1975,6578,63,69,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Philadelphia,2023,8851,2054,6675,63,59,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Philadelphia,2024,8344,1897,6320,80,47,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Philadelphia,2025,8274,1978,6182,92,22,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Pike,2018,188,74,67,47,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Pike,2019,244,80,86,78,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Pike,2020,148,41,53,54,0,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Pike,2021,145,45,54,46,0,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Pike,2022,180,55,64,61,0,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Pike,2023,157,50,54,53,0,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Pike,2024,170,40,72,58,0,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Pike,2025,191,49,70,51,21,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Potter,2018,38,27,5,6,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Potter,2019,43,30,6,5,2,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Potter,2020,52,44,0,8,0,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Potter,2021,51,50,0,1,0,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Potter,2022,52,44,0,8,0,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Potter,2023,35,31,0,4,0,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Potter,2024,49,44,0,5,0,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Potter,2025,58,52,0,6,0,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Schuylkill,2018,414,216,140,58,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Schuylkill,2019,375,191,134,50,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Schuylkill,2020,382,183,142,57,0,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Schuylkill,2021,344,191,109,43,1,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Schuylkill,2022,363,168,141,54,0,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Schuylkill,2023,418,150,192,73,3,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Schuylkill,2024,513,192,169,112,40,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Schuylkill,2025,523,199,188,135,1,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Snyder,2018,95,44,40,10,1,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Snyder,2019,87,48,28,9,2,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Snyder,2020,72,28,29,8,7,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Snyder,2021,74,34,31,6,3,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Snyder,2022,53,31,13,8,1,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Snyder,2023,86,35,33,14,4,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Snyder,2024,74,31,30,13,0,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Snyder,2025,90,40,26,23,1,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Somerset,2018,83,39,33,2,9,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Somerset,2019,71,42,21,2,6,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Somerset,2020,100,45,46,1,8,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Somerset,2021,128,67,45,8,8,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Somerset,2022,153,95,45,2,11,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Somerset,2023,159,59,73,6,21,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Somerset,2024,140,60,60,3,17,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Somerset,2025,128,40,40,5,43,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Sullivan,2018,22,18,4,0,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Sullivan,2019,14,11,2,1,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Sullivan,2020,10,5,4,1,0,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Sullivan,2021,9,7,2,0,0,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Sullivan,2022,14,12,1,1,0,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Sullivan,2023,16,9,2,3,2,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Sullivan,2024,20,6,4,9,1,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Sullivan,2025,18,9,6,3,0,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Susquehanna,2018,212,115,60,37,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Susquehanna,2019,202,92,60,50,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Susquehanna,2020,196,94,62,40,0,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Susquehanna,2021,195,89,50,50,6,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Susquehanna,2022,150,79,39,31,1,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Susquehanna,2023,180,89,38,47,6,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Susquehanna,2024,198,84,66,48,0,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Susquehanna,2025,184,91,43,50,0,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Tioga,2018,13,6,7,0,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Tioga,2019,24,11,12,1,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Tioga,2020,19,13,5,1,0,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Tioga,2021,20,12,8,0,0,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Tioga,2022,28,19,9,0,0,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Tioga,2024,16,9,1,0,6,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Tioga,2025,41,26,12,3,0,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Union,2018,71,37,26,5,3,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Union,2019,62,33,28,1,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Union,2020,68,31,29,6,2,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Union,2021,61,28,30,3,0,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Union,2022,64,23,37,2,2,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Union,2023,74,36,25,8,5,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Union,2024,76,50,17,9,0,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Union,2025,76,36,21,11,8,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Venango,2018,158,95,49,14,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Venango,2019,131,73,48,6,4,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Venango,2020,124,62,61,1,0,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Venango,2021,55,30,18,4,3,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Venango,2022,63,58,1,2,2,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Venango,2023,72,62,2,7,1,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Venango,2024,141,68,6,67,0,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Venango,2025,150,86,48,16,0,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Warren,2018,59,51,5,2,1,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Warren,2019,65,52,10,3,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Warren,2020,59,42,14,3,0,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Warren,2021,61,47,8,6,0,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Warren,2022,83,56,22,5,0,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Warren,2023,134,83,32,19,0,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Warren,2024,141,107,20,14,0,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Warren,2025,116,75,33,8,0,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Washington,2018,628,136,358,132,2,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Washington,2019,555,201,240,112,2,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Washington,2020,596,236,186,171,3,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Washington,2021,721,291,267,159,4,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Washington,2022,695,295,277,122,1,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Washington,2023,643,323,253,67,0,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Washington,2024,657,290,253,111,3,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Washington,2025,615,262,258,88,7,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Wayne,2018,193,62,118,9,4,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Wayne,2019,164,64,91,7,2,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Wayne,2020,147,70,71,5,1,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Wayne,2021,163,72,81,9,1,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Wayne,2022,170,76,82,11,1,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Wayne,2023,169,67,96,6,0,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Wayne,2024,131,52,72,7,0,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Wayne,2025,159,71,69,18,1,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Westmoreland,2018,817,307,453,57,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Westmoreland,2019,875,270,545,60,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Westmoreland,2020,828,229,500,99,0,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Westmoreland,2021,880,310,481,89,0,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Westmoreland,2022,922,276,552,93,1,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Westmoreland,2023,871,270,528,73,0,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Westmoreland,2024,906,277,503,126,0,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Westmoreland,2025,823,237,371,213,2,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,Wyoming,2018,91,73,16,2,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,Wyoming,2019,87,47,24,11,5,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,Wyoming,2020,77,48,21,8,0,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,Wyoming,2021,72,50,11,10,1,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,Wyoming,2022,80,37,20,22,1,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,Wyoming,2023,71,27,10,33,1,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,Wyoming,2024,119,55,15,44,5,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,Wyoming,2025,94,40,23,30,1,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Pennsylvania,York,2018,1059,493,481,79,6,https://www.pacourts.us/Storage/media/pdfs/20210205/174317-caseloadstatisticsreport2018.pdf
+Pennsylvania,York,2019,1114,463,546,105,0,https://www.pacourts.us/Storage/media/pdfs/20210205/174304-caseloadstatisticsreport2019.pdf
+Pennsylvania,York,2020,1526,528,791,207,0,https://www.pacourts.us/Storage/media/pdfs/20220110/171116-2020reportonline.pdf
+Pennsylvania,York,2021,1573,618,742,208,5,https://www.pacourts.us/Storage/media/pdfs/20221206/162441-2021reportonline.pdf
+Pennsylvania,York,2022,1502,718,579,204,1,https://www.pacourts.us/Storage/media/pdfs/20231221/153957-2022annualcaseloadreport.pdf
+Pennsylvania,York,2023,1643,782,657,204,0,https://www.pacourts.us/Storage/media/pdfs/20241209/161635-2023annualcaseloadreport.pdf
+Pennsylvania,York,2024,1773,738,841,193,1,https://www.pacourts.us/Storage/media/pdfs/20251209/190729-2024annualcaseloadreport.pdf
+Pennsylvania,York,2025,1710,721,759,228,2,https://www.pacourts.us/Storage/media/pdfs/20261222/161621-2025annualcaseloadreport.pdf
+Wisconsin,statewide,2020,4916,1935,2325,559,97,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,statewide,2021,5281,2211,2195,723,152,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,statewide,2022,5289,2302,2149,791,47,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,statewide,2023,5926,2428,2190,1199,109,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,statewide,2024,5582,2384,2540,603,55,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,statewide,2025,5608,2381,2444,682,101,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Adams,2020,10,5,0,5,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Adams,2021,15,3,2,10,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Adams,2022,16,7,3,6,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Adams,2023,26,11,8,7,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Adams,2024,15,8,3,4,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Adams,2025,20,9,2,8,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Ashland,2020,26,14,9,1,2,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Ashland,2021,39,18,18,3,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Ashland,2022,23,10,10,2,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Ashland,2023,28,8,17,3,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Ashland,2024,21,4,12,4,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Ashland,2025,11,2,5,4,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Barron,2020,58,35,17,6,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Barron,2021,64,32,23,9,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Barron,2022,49,29,14,6,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Barron,2023,67,43,16,8,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Barron,2024,34,14,8,10,2,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Barron,2025,46,22,18,6,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Bayfield,2020,23,9,2,1,11,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Bayfield,2021,34,10,6,2,16,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Bayfield,2022,26,4,7,2,13,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Bayfield,2023,25,14,8,1,2,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Bayfield,2024,22,5,4,1,12,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Bayfield,2025,21,6,3,1,11,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Brown,2020,95,45,45,5,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Brown,2021,175,87,70,17,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Brown,2022,188,103,61,21,3,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Brown,2023,160,75,66,18,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Brown,2024,161,84,68,8,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Brown,2025,167,85,58,18,6,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Buffalo,2020,9,5,4,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Buffalo,2021,9,5,4,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Buffalo,2022,8,5,1,2,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Buffalo,2023,15,7,5,3,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Buffalo,2024,8,5,2,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Buffalo,2025,16,12,0,4,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Burnett,2020,8,1,4,3,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Burnett,2021,15,7,8,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Burnett,2022,20,10,9,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Burnett,2023,5,2,3,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Burnett,2024,16,10,6,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Burnett,2025,9,6,3,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Calumet,2020,5,2,1,2,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Calumet,2021,11,6,4,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Calumet,2022,7,4,2,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Calumet,2023,23,13,4,5,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Calumet,2024,19,14,1,4,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Calumet,2025,7,5,1,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Chippewa,2020,25,20,3,2,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Chippewa,2021,39,25,13,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Chippewa,2022,36,20,9,7,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Chippewa,2023,28,22,2,4,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Chippewa,2024,29,18,7,3,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Chippewa,2025,27,13,10,4,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Clark,2020,12,6,1,4,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Clark,2021,15,9,2,4,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Clark,2022,14,11,2,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Clark,2023,17,14,3,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Clark,2024,10,4,3,3,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Clark,2025,15,14,0,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Columbia,2020,24,12,7,5,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Columbia,2021,22,8,8,6,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Columbia,2022,24,5,9,10,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Columbia,2023,44,20,11,12,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Columbia,2024,35,13,7,13,2,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Columbia,2025,28,13,5,9,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Crawford,2020,4,4,0,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Crawford,2021,9,6,3,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Crawford,2022,5,3,2,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Crawford,2023,8,6,2,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Crawford,2024,6,3,0,3,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Crawford,2025,2,1,1,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Dane,2020,305,131,48,119,7,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Dane,2021,327,138,55,129,5,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Dane,2022,328,130,59,134,5,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Dane,2023,349,131,57,161,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Dane,2024,372,150,70,147,5,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Dane,2025,351,114,59,159,19,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Dodge,2020,60,36,16,7,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Dodge,2021,61,27,24,10,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Dodge,2022,68,29,33,6,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Dodge,2023,81,30,26,23,2,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Dodge,2024,58,22,14,20,2,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Dodge,2025,47,22,12,9,4,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Door,2020,22,8,7,7,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Door,2021,13,7,2,0,4,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Door,2022,22,15,3,4,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Door,2023,9,4,4,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Door,2024,7,5,2,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Door,2025,8,5,0,3,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Douglas,2020,25,13,10,1,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Douglas,2021,34,18,13,3,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Douglas,2022,30,18,11,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Douglas,2023,30,19,10,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Douglas,2024,43,22,17,4,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Douglas,2025,47,31,12,4,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Dunn,2020,20,10,10,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Dunn,2021,38,9,29,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Dunn,2022,43,24,18,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Dunn,2023,41,26,12,3,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Dunn,2024,42,21,17,4,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Dunn,2025,26,17,4,3,2,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Eau Claire,2020,52,28,17,7,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Eau Claire,2021,64,43,17,4,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Eau Claire,2022,84,47,27,10,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Eau Claire,2023,74,38,25,11,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Eau Claire,2024,71,44,20,7,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Eau Claire,2025,77,47,21,8,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Florence,2021,3,0,0,3,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Florence,2022,2,2,0,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Florence,2023,10,4,4,2,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Florence,2024,6,3,1,2,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Florence,2025,8,3,3,1,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Fond du Lac,2020,54,27,24,3,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Fond du Lac,2021,54,32,22,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Fond du Lac,2022,40,23,17,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Fond du Lac,2023,67,31,36,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Fond du Lac,2024,48,28,20,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Fond du Lac,2025,58,30,21,3,4,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Forest,2020,8,3,5,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Forest,2021,12,4,2,6,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Forest,2022,13,6,1,6,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Forest,2023,16,6,2,6,2,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Forest,2024,9,6,1,2,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Forest,2025,6,3,3,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Grant,2020,16,5,8,3,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Grant,2021,42,19,23,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Grant,2022,32,15,12,5,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Grant,2023,39,22,10,6,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Grant,2024,30,16,9,5,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Grant,2025,28,13,6,7,2,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Green,2020,32,21,5,4,2,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Green,2021,32,19,5,7,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Green,2022,20,11,6,3,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Green,2023,28,19,6,3,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Green,2024,15,7,4,4,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Green,2025,26,14,8,4,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Green Lake,2020,17,7,9,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Green Lake,2021,6,2,3,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Green Lake,2022,9,7,2,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Green Lake,2023,13,12,1,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Green Lake,2024,11,6,4,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Green Lake,2025,12,4,6,2,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Iowa,2020,20,7,10,3,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Iowa,2021,14,8,5,0,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Iowa,2022,19,9,7,3,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Iowa,2023,9,4,5,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Iowa,2024,9,7,0,2,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Iowa,2025,11,6,3,2,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Iron,2020,3,3,0,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Iron,2021,1,1,0,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Iron,2022,2,1,1,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Iron,2023,3,2,1,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Iron,2024,1,0,0,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Iron,2025,1,0,0,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Jackson,2020,9,6,0,3,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Jackson,2021,15,11,4,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Jackson,2022,22,13,8,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Jackson,2023,44,22,7,10,5,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Jackson,2024,27,17,5,5,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Jackson,2025,31,19,4,8,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Jefferson,2020,52,25,17,8,2,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Jefferson,2021,72,31,30,10,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Jefferson,2022,59,31,20,8,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Jefferson,2023,58,32,19,7,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Jefferson,2024,65,44,16,5,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Jefferson,2025,51,31,14,5,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Juneau,2020,20,8,9,3,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Juneau,2021,42,19,21,2,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Juneau,2022,26,20,3,3,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Juneau,2023,29,13,10,6,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Juneau,2024,41,21,17,2,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Juneau,2025,24,10,13,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Kenosha,2020,109,46,63,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Kenosha,2021,112,58,52,0,2,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Kenosha,2022,150,63,85,0,2,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Kenosha,2023,121,40,80,0,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Kenosha,2024,123,52,70,0,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Kenosha,2025,112,50,61,0,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Kewaunee,2020,5,1,3,0,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Kewaunee,2021,9,6,3,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Kewaunee,2022,6,6,0,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Kewaunee,2023,4,2,2,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Kewaunee,2024,3,1,1,0,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Kewaunee,2025,5,4,0,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,La Crosse,2020,46,25,12,9,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,La Crosse,2021,53,31,12,9,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,La Crosse,2022,56,31,13,12,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,La Crosse,2023,36,21,8,7,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,La Crosse,2024,34,20,5,9,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,La Crosse,2025,33,22,8,2,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Lafayette,2020,16,8,4,3,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Lafayette,2021,10,5,4,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Lafayette,2022,21,13,1,7,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Lafayette,2023,8,7,1,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Lafayette,2024,14,8,4,2,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Lafayette,2025,8,6,1,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Langlade,2020,14,9,3,1,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Langlade,2021,15,7,7,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Langlade,2022,16,11,4,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Langlade,2023,15,12,2,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Langlade,2024,4,1,2,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Langlade,2025,12,3,9,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Lincoln,2020,7,5,2,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Lincoln,2021,17,9,5,3,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Lincoln,2022,21,7,8,6,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Lincoln,2023,9,2,4,3,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Lincoln,2024,17,6,9,2,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Lincoln,2025,15,7,7,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Manitowoc,2020,57,23,22,12,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Manitowoc,2021,89,51,27,9,2,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Manitowoc,2022,64,40,22,2,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Manitowoc,2023,54,28,24,2,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Manitowoc,2024,68,40,23,5,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Manitowoc,2025,58,28,21,8,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Marathon,2020,96,61,0,35,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Marathon,2021,100,54,1,44,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Marathon,2022,79,46,1,32,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Marathon,2023,89,51,14,24,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Marathon,2024,93,60,13,20,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Marathon,2025,101,54,8,38,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Marinette,2020,32,23,9,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Marinette,2021,31,21,10,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Marinette,2022,45,29,12,3,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Marinette,2023,26,16,9,0,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Marinette,2024,25,17,8,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Marinette,2025,26,14,10,2,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Marquette,2020,5,2,1,2,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Marquette,2021,14,10,1,3,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Marquette,2022,10,6,4,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Marquette,2023,9,4,2,2,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Marquette,2024,9,6,0,3,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Marquette,2025,11,7,2,2,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Menominee,2023,1,1,0,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Menominee,2025,3,2,0,0,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Milwaukee,2020,2142,585,1454,69,34,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Milwaukee,2021,1934,536,1154,188,56,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Milwaukee,2022,1985,639,1172,166,8,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Milwaukee,2023,2575,807,1124,574,70,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Milwaukee,2024,2448,804,1590,47,7,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Milwaukee,2025,2475,868,1558,33,16,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Monroe,2020,17,8,4,5,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Monroe,2021,31,20,8,3,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Monroe,2022,24,14,6,4,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Monroe,2023,15,7,6,2,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Monroe,2024,31,17,8,6,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Monroe,2025,35,16,10,9,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Oconto,2020,10,4,3,3,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Oconto,2021,16,8,6,1,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Oconto,2022,17,9,5,3,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Oconto,2023,24,9,7,5,3,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Oconto,2024,14,9,4,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Oconto,2025,15,8,6,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Oneida,2020,19,10,2,7,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Oneida,2021,15,5,6,4,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Oneida,2022,26,14,10,2,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Oneida,2023,13,9,4,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Oneida,2024,20,11,5,3,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Oneida,2025,24,8,15,0,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Outagamie,2020,116,59,4,53,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Outagamie,2021,121,72,7,42,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Outagamie,2022,145,77,21,47,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Outagamie,2023,151,86,41,24,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Outagamie,2024,136,72,37,27,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Outagamie,2025,152,76,16,60,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Ozaukee,2020,42,22,15,5,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Ozaukee,2021,41,24,10,4,3,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Ozaukee,2022,35,21,9,4,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Ozaukee,2023,24,17,4,3,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Ozaukee,2024,28,13,11,2,2,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Ozaukee,2025,32,18,7,2,5,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Pepin,2020,2,2,0,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Pepin,2021,2,0,2,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Pepin,2022,2,1,1,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Pepin,2023,7,6,1,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Pepin,2024,8,5,3,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Pepin,2025,5,3,2,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Pierce,2020,24,16,6,2,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Pierce,2021,24,10,10,4,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Pierce,2022,16,6,5,5,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Pierce,2023,20,12,5,2,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Pierce,2024,20,8,8,2,2,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Pierce,2025,32,18,7,3,4,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Polk,2020,35,16,17,2,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Polk,2021,41,26,12,3,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Polk,2022,27,14,8,4,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Polk,2023,53,25,25,3,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Polk,2024,31,18,10,3,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Polk,2025,25,10,11,4,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Portage,2020,37,18,18,0,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Portage,2021,50,22,28,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Portage,2022,54,27,22,5,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Portage,2023,39,18,17,2,2,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Portage,2024,36,17,10,6,3,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Portage,2025,35,15,16,1,3,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Price,2020,7,5,1,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Price,2021,9,6,3,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Price,2022,9,5,4,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Price,2023,15,5,6,4,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Price,2024,8,6,1,0,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Price,2025,21,12,3,5,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Racine,2020,181,66,90,0,25,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Racine,2021,201,71,90,0,40,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Racine,2022,174,85,85,4,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Racine,2023,177,69,107,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Racine,2024,147,75,72,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Racine,2025,143,58,84,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Richland,2020,7,6,0,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Richland,2021,7,5,1,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Richland,2022,16,9,3,3,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Richland,2024,5,3,2,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Richland,2025,5,1,1,3,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Rock,2020,105,55,15,35,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Rock,2021,165,91,14,56,4,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Rock,2022,186,90,20,71,5,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Rock,2023,182,66,31,83,2,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Rock,2024,149,75,22,49,3,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Rock,2025,170,82,28,60,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Rusk,2020,3,2,0,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Rusk,2021,8,3,0,5,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Rusk,2022,12,10,1,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Rusk,2023,14,7,2,4,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Rusk,2024,16,8,6,2,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Rusk,2025,12,8,1,3,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Sauk,2020,68,27,33,8,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Sauk,2021,57,33,16,8,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Sauk,2022,55,24,11,20,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Sauk,2023,45,22,11,12,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Sauk,2024,51,23,17,11,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Sauk,2025,45,26,14,5,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Sawyer,2020,13,8,3,1,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Sawyer,2021,19,11,6,0,2,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Sawyer,2022,13,7,5,0,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Sawyer,2023,15,13,1,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Sawyer,2024,18,10,6,2,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Sawyer,2025,15,10,3,2,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Shawano,2020,27,18,2,7,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Shawano,2021,36,23,8,4,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Shawano,2022,20,9,5,6,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Shawano,2023,27,8,10,9,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Shawano,2024,35,21,9,5,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Shawano,2025,31,16,9,5,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Sheboygan,2020,77,48,28,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Sheboygan,2021,97,54,35,7,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Sheboygan,2022,117,58,11,48,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Sheboygan,2023,108,60,16,31,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Sheboygan,2024,79,42,12,23,2,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Sheboygan,2025,92,57,5,30,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,St. Croix,2020,25,12,12,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,St. Croix,2021,28,13,15,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,St. Croix,2022,23,10,10,3,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,St. Croix,2023,27,12,9,6,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,St. Croix,2024,23,11,10,2,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,St. Croix,2025,32,10,12,9,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Taylor,2020,11,9,0,2,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Taylor,2021,18,10,8,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Taylor,2022,20,13,3,3,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Taylor,2023,17,3,7,7,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Taylor,2024,14,12,1,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Taylor,2025,16,6,6,4,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Trempealeau,2020,20,13,7,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Trempealeau,2021,13,4,9,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Trempealeau,2022,20,11,5,4,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Trempealeau,2023,18,8,8,2,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Trempealeau,2024,9,7,1,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Trempealeau,2025,10,6,4,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Vernon,2020,10,9,1,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Vernon,2021,14,9,4,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Vernon,2022,12,7,5,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Vernon,2023,16,4,7,5,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Vernon,2024,7,4,3,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Vernon,2025,4,3,1,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Vilas,2020,6,2,4,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Vilas,2021,12,8,0,4,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Vilas,2022,8,4,2,2,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Vilas,2023,7,4,2,1,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Vilas,2024,7,3,1,3,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Vilas,2025,7,5,0,2,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Walworth,2020,69,40,29,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Walworth,2021,91,46,39,4,2,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Walworth,2022,75,45,26,4,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Walworth,2023,85,42,37,5,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Walworth,2024,93,50,41,2,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Walworth,2025,101,50,45,3,3,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Washburn,2020,15,6,7,2,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Washburn,2021,19,10,9,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Washburn,2022,7,4,3,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Washburn,2023,17,10,5,2,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Washburn,2024,19,15,4,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Washburn,2025,10,5,5,0,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Washington,2020,95,45,29,20,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Washington,2021,89,44,21,23,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Washington,2022,92,43,27,22,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Washington,2023,84,43,25,15,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Washington,2024,64,33,18,13,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Washington,2025,61,31,15,15,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Waukesha,2020,121,49,62,5,5,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Waukesha,2021,140,75,49,13,3,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Waukesha,2022,144,52,71,18,3,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Waukesha,2023,149,71,55,19,4,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Waukesha,2024,148,42,76,28,2,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Waukesha,2025,180,72,74,31,3,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Waupaca,2020,33,14,16,3,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Waupaca,2021,43,20,20,3,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Waupaca,2022,44,27,13,4,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Waupaca,2023,47,30,7,10,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Waupaca,2024,45,25,9,11,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Waupaca,2025,43,23,9,9,2,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Waushara,2020,17,11,3,3,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Waushara,2021,30,17,5,8,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Waushara,2022,25,17,5,3,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Waushara,2023,40,31,7,2,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Waushara,2024,23,13,2,8,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Waushara,2025,26,15,3,8,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Winnebago,2020,129,32,45,52,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Winnebago,2021,128,46,56,26,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Winnebago,2022,134,53,57,23,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Winnebago,2023,133,53,56,20,4,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Winnebago,2024,164,79,56,29,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Winnebago,2025,144,65,47,29,3,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Wood,2020,32,19,8,5,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Wood,2021,55,33,6,13,3,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Wood,2022,49,33,11,5,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Wood,2023,64,37,21,5,1,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Wood,2024,65,41,12,9,3,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+Wisconsin,Wood,2025,45,26,5,14,0,https://www.wicourts.gov/publications/statistics/circuit/docs/detaileddisposummary.xlsx
+New Jersey,statewide,1999,40911,13181,19712,4735,3283,https://dspace.njstatelib.org/server/api/core/bitstreams/84e69399-adbd-49bb-974b-424835683458/content
+New Jersey,statewide,2000,40080,11951,19559,5133,3437,https://dspace.njstatelib.org/server/api/core/bitstreams/84e69399-adbd-49bb-974b-424835683458/content
+New Jersey,statewide,2006,36283,9219,17443,5448,4173,https://dspace.njstatelib.org/server/api/core/bitstreams/9883d71a-f89e-4409-a60e-c9e72adf79fc/content
+New Jersey,statewide,2007,34537,7991,16537,5734,4275,https://dspace.njstatelib.org/server/api/core/bitstreams/1fd376e0-0150-469a-8fd4-90e7a5091bba/content
+New Jersey,statewide,2008,34640,7822,16616,5977,4225,https://dspace.njstatelib.org/server/api/core/bitstreams/5267b7a6-0849-477f-be60-325464188e08/content
+New Jersey,statewide,2009,35349,7584,17311,6023,4431,https://dspace.njstatelib.org/server/api/core/bitstreams/5267b7a6-0849-477f-be60-325464188e08/content
+New Jersey,statewide,2010,36620,7816,17578,6512,4714,https://dspace.njstatelib.org/server/api/core/bitstreams/4beeaf96-c33b-4dec-a357-4607975ca434/content
+New Jersey,statewide,2011,34257,7029,16147,6298,4783,https://dspace.njstatelib.org/server/api/core/bitstreams/f289f4b1-c6f7-45fb-a378-ca4849e743a9/content
+New Jersey,statewide,2012,32802,6347,15575,6108,4772,https://dspace.njstatelib.org/server/api/core/bitstreams/67121725-d9fb-4460-bbc2-267297b62bf6/content
+New Jersey,statewide,2013,31178,5774,15159,5901,4344,https://dspace.njstatelib.org/server/api/core/bitstreams/ea2bd922-8159-4a9a-aea8-4138bec0e0f8/content
+New Jersey,statewide,2014,28946,5739,14435,5233,3539,https://dspace.njstatelib.org/server/api/core/bitstreams/51876311-f1a5-44a4-89d8-9cc8249348a5/content
+New Jersey,statewide,2015,29335,5490,14936,5072,3837,https://dspace.njstatelib.org/server/api/core/bitstreams/7d439e5b-8c2a-4d38-93f7-1b0b783780ba/content
+New Jersey,statewide,2016,30035,5126,15650,5183,4076,https://dspace.njstatelib.org/server/api/core/bitstreams/a4112999-a87c-4a29-96d7-d39d506d09b9/content
+New Jersey,statewide,2017,29683,5262,15521,4881,4019,https://www.njcourts.gov/sites/default/files/courts/family/2017dvannualreport.pdf
+New Jersey,statewide,2018,29135,5024,15607,4650,3854,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,statewide,2019,29683,5034,15876,4679,4094,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,statewide,2020,27764,3453,15458,3361,5492,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,statewide,2021,33810,4253,19297,3982,6278,https://www.njcourts.gov/sites/default/files/courts/family/dvreport21.pdf
+New Jersey,statewide,2022,36421,4809,21524,4072,6016,https://njcourts.gov/sites/default/files/courts/family/2022dvannualreport.pdf
+New Jersey,statewide,2023,38251,5038,22792,4562,5859,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,statewide,2024,36781,4860,21588,4741,5592,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Atlantic,2006,1838,485,874,312,167,https://dspace.njstatelib.org/server/api/core/bitstreams/9883d71a-f89e-4409-a60e-c9e72adf79fc/content
+New Jersey,Atlantic,2007,1815,501,853,306,155,https://dspace.njstatelib.org/server/api/core/bitstreams/1fd376e0-0150-469a-8fd4-90e7a5091bba/content
+New Jersey,Atlantic,2009,1899,557,925,282,135,https://dspace.njstatelib.org/server/api/core/bitstreams/5267b7a6-0849-477f-be60-325464188e08/content
+New Jersey,Atlantic,2010,1761,455,922,243,141,https://dspace.njstatelib.org/server/api/core/bitstreams/4beeaf96-c33b-4dec-a357-4607975ca434/content
+New Jersey,Atlantic,2011,1599,429,784,246,140,https://dspace.njstatelib.org/server/api/core/bitstreams/f289f4b1-c6f7-45fb-a378-ca4849e743a9/content
+New Jersey,Atlantic,2012,1356,279,709,259,109,https://dspace.njstatelib.org/server/api/core/bitstreams/67121725-d9fb-4460-bbc2-267297b62bf6/content
+New Jersey,Atlantic,2013,1320,302,599,302,117,https://dspace.njstatelib.org/server/api/core/bitstreams/ea2bd922-8159-4a9a-aea8-4138bec0e0f8/content
+New Jersey,Atlantic,2014,1175,266,540,271,98,https://dspace.njstatelib.org/server/api/core/bitstreams/51876311-f1a5-44a4-89d8-9cc8249348a5/content
+New Jersey,Atlantic,2015,1201,255,575,235,136,https://dspace.njstatelib.org/server/api/core/bitstreams/7d439e5b-8c2a-4d38-93f7-1b0b783780ba/content
+New Jersey,Atlantic,2016,1197,249,555,233,160,https://dspace.njstatelib.org/server/api/core/bitstreams/a4112999-a87c-4a29-96d7-d39d506d09b9/content
+New Jersey,Atlantic,2017,1273,279,619,216,159,https://www.njcourts.gov/sites/default/files/courts/family/2017dvannualreport.pdf
+New Jersey,Atlantic,2018,1189,268,580,178,163,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Atlantic,2019,1308,271,689,219,129,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Atlantic,2020,1224,249,672,181,122,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Atlantic,2021,1613,281,938,192,202,https://www.njcourts.gov/sites/default/files/courts/family/dvreport21.pdf
+New Jersey,Atlantic,2022,1799,262,1106,218,213,https://njcourts.gov/sites/default/files/courts/family/2022dvannualreport.pdf
+New Jersey,Atlantic,2023,1812,273,1075,218,246,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Atlantic,2024,1869,274,1002,303,290,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Bergen,2006,2332,512,1240,342,238,https://dspace.njstatelib.org/server/api/core/bitstreams/9883d71a-f89e-4409-a60e-c9e72adf79fc/content
+New Jersey,Bergen,2007,2119,395,1151,360,213,https://dspace.njstatelib.org/server/api/core/bitstreams/1fd376e0-0150-469a-8fd4-90e7a5091bba/content
+New Jersey,Bergen,2009,2377,434,1379,378,186,https://dspace.njstatelib.org/server/api/core/bitstreams/5267b7a6-0849-477f-be60-325464188e08/content
+New Jersey,Bergen,2010,2350,525,1316,306,203,https://dspace.njstatelib.org/server/api/core/bitstreams/4beeaf96-c33b-4dec-a357-4607975ca434/content
+New Jersey,Bergen,2011,2330,486,1294,337,213,https://dspace.njstatelib.org/server/api/core/bitstreams/f289f4b1-c6f7-45fb-a378-ca4849e743a9/content
+New Jersey,Bergen,2012,2228,513,1154,349,212,https://dspace.njstatelib.org/server/api/core/bitstreams/67121725-d9fb-4460-bbc2-267297b62bf6/content
+New Jersey,Bergen,2013,2102,395,1106,413,188,https://dspace.njstatelib.org/server/api/core/bitstreams/ea2bd922-8159-4a9a-aea8-4138bec0e0f8/content
+New Jersey,Bergen,2014,1882,263,993,446,180,https://dspace.njstatelib.org/server/api/core/bitstreams/51876311-f1a5-44a4-89d8-9cc8249348a5/content
+New Jersey,Bergen,2015,2030,308,1177,324,221,https://dspace.njstatelib.org/server/api/core/bitstreams/7d439e5b-8c2a-4d38-93f7-1b0b783780ba/content
+New Jersey,Bergen,2016,2038,284,1237,279,238,https://dspace.njstatelib.org/server/api/core/bitstreams/a4112999-a87c-4a29-96d7-d39d506d09b9/content
+New Jersey,Bergen,2017,1991,301,1171,275,244,https://www.njcourts.gov/sites/default/files/courts/family/2017dvannualreport.pdf
+New Jersey,Bergen,2018,2093,288,1333,220,252,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Bergen,2019,2037,274,1248,256,259,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Bergen,2020,1866,259,1143,185,279,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Bergen,2021,2346,318,1432,254,342,https://www.njcourts.gov/sites/default/files/courts/family/dvreport21.pdf
+New Jersey,Bergen,2022,2524,352,1683,218,271,https://njcourts.gov/sites/default/files/courts/family/2022dvannualreport.pdf
+New Jersey,Bergen,2023,2705,355,1783,256,311,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Bergen,2024,2640,308,1704,323,305,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Burlington,2006,1452,381,700,320,51,https://dspace.njstatelib.org/server/api/core/bitstreams/9883d71a-f89e-4409-a60e-c9e72adf79fc/content
+New Jersey,Burlington,2007,1467,440,712,251,64,https://dspace.njstatelib.org/server/api/core/bitstreams/1fd376e0-0150-469a-8fd4-90e7a5091bba/content
+New Jersey,Burlington,2009,1394,403,710,229,52,https://dspace.njstatelib.org/server/api/core/bitstreams/5267b7a6-0849-477f-be60-325464188e08/content
+New Jersey,Burlington,2010,1609,462,790,302,55,https://dspace.njstatelib.org/server/api/core/bitstreams/4beeaf96-c33b-4dec-a357-4607975ca434/content
+New Jersey,Burlington,2011,1533,380,772,334,47,https://dspace.njstatelib.org/server/api/core/bitstreams/f289f4b1-c6f7-45fb-a378-ca4849e743a9/content
+New Jersey,Burlington,2012,1480,388,719,326,47,https://dspace.njstatelib.org/server/api/core/bitstreams/67121725-d9fb-4460-bbc2-267297b62bf6/content
+New Jersey,Burlington,2013,1588,380,866,297,45,https://dspace.njstatelib.org/server/api/core/bitstreams/ea2bd922-8159-4a9a-aea8-4138bec0e0f8/content
+New Jersey,Burlington,2014,1403,335,734,269,65,https://dspace.njstatelib.org/server/api/core/bitstreams/51876311-f1a5-44a4-89d8-9cc8249348a5/content
+New Jersey,Burlington,2015,1465,341,797,286,41,https://dspace.njstatelib.org/server/api/core/bitstreams/7d439e5b-8c2a-4d38-93f7-1b0b783780ba/content
+New Jersey,Burlington,2016,1596,342,832,358,64,https://dspace.njstatelib.org/server/api/core/bitstreams/a4112999-a87c-4a29-96d7-d39d506d09b9/content
+New Jersey,Burlington,2017,1585,336,835,316,98,https://www.njcourts.gov/sites/default/files/courts/family/2017dvannualreport.pdf
+New Jersey,Burlington,2018,1596,387,807,281,121,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Burlington,2019,1732,413,900,293,126,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Burlington,2020,1798,252,977,295,274,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Burlington,2021,1998,298,1121,376,203,https://www.njcourts.gov/sites/default/files/courts/family/dvreport21.pdf
+New Jersey,Burlington,2022,1996,385,1142,302,167,https://njcourts.gov/sites/default/files/courts/family/2022dvannualreport.pdf
+New Jersey,Burlington,2023,1945,326,1123,303,193,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Burlington,2024,1893,316,1063,308,206,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Camden,2006,2794,661,1553,463,117,https://dspace.njstatelib.org/server/api/core/bitstreams/9883d71a-f89e-4409-a60e-c9e72adf79fc/content
+New Jersey,Camden,2007,2749,730,1405,458,156,https://dspace.njstatelib.org/server/api/core/bitstreams/1fd376e0-0150-469a-8fd4-90e7a5091bba/content
+New Jersey,Camden,2009,3138,652,1827,447,212,https://dspace.njstatelib.org/server/api/core/bitstreams/5267b7a6-0849-477f-be60-325464188e08/content
+New Jersey,Camden,2010,3034,651,1698,464,221,https://dspace.njstatelib.org/server/api/core/bitstreams/4beeaf96-c33b-4dec-a357-4607975ca434/content
+New Jersey,Camden,2011,2947,655,1598,481,213,https://dspace.njstatelib.org/server/api/core/bitstreams/f289f4b1-c6f7-45fb-a378-ca4849e743a9/content
+New Jersey,Camden,2012,2984,617,1615,511,241,https://dspace.njstatelib.org/server/api/core/bitstreams/67121725-d9fb-4460-bbc2-267297b62bf6/content
+New Jersey,Camden,2013,2789,541,1533,481,234,https://dspace.njstatelib.org/server/api/core/bitstreams/ea2bd922-8159-4a9a-aea8-4138bec0e0f8/content
+New Jersey,Camden,2014,2483,571,1313,411,188,https://dspace.njstatelib.org/server/api/core/bitstreams/51876311-f1a5-44a4-89d8-9cc8249348a5/content
+New Jersey,Camden,2015,2619,520,1398,454,247,https://dspace.njstatelib.org/server/api/core/bitstreams/7d439e5b-8c2a-4d38-93f7-1b0b783780ba/content
+New Jersey,Camden,2016,2596,551,1370,495,180,https://dspace.njstatelib.org/server/api/core/bitstreams/a4112999-a87c-4a29-96d7-d39d506d09b9/content
+New Jersey,Camden,2017,2608,629,1426,347,206,https://www.njcourts.gov/sites/default/files/courts/family/2017dvannualreport.pdf
+New Jersey,Camden,2018,2865,652,1604,341,268,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Camden,2019,2928,685,1556,319,368,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Camden,2020,2571,411,1593,231,336,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Camden,2021,3548,457,2195,356,540,https://www.njcourts.gov/sites/default/files/courts/family/dvreport21.pdf
+New Jersey,Camden,2022,3593,636,2202,345,410,https://njcourts.gov/sites/default/files/courts/family/2022dvannualreport.pdf
+New Jersey,Camden,2023,3788,630,2358,384,416,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Camden,2024,3511,598,2131,359,423,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Cape May,2006,606,194,264,90,58,https://dspace.njstatelib.org/server/api/core/bitstreams/9883d71a-f89e-4409-a60e-c9e72adf79fc/content
+New Jersey,Cape May,2007,564,170,231,119,44,https://dspace.njstatelib.org/server/api/core/bitstreams/1fd376e0-0150-469a-8fd4-90e7a5091bba/content
+New Jersey,Cape May,2009,555,165,255,110,25,https://dspace.njstatelib.org/server/api/core/bitstreams/5267b7a6-0849-477f-be60-325464188e08/content
+New Jersey,Cape May,2010,625,183,265,122,55,https://dspace.njstatelib.org/server/api/core/bitstreams/4beeaf96-c33b-4dec-a357-4607975ca434/content
+New Jersey,Cape May,2011,588,169,267,103,49,https://dspace.njstatelib.org/server/api/core/bitstreams/f289f4b1-c6f7-45fb-a378-ca4849e743a9/content
+New Jersey,Cape May,2012,538,167,225,110,36,https://dspace.njstatelib.org/server/api/core/bitstreams/67121725-d9fb-4460-bbc2-267297b62bf6/content
+New Jersey,Cape May,2013,483,130,211,107,35,https://dspace.njstatelib.org/server/api/core/bitstreams/ea2bd922-8159-4a9a-aea8-4138bec0e0f8/content
+New Jersey,Cape May,2014,437,122,211,84,20,https://dspace.njstatelib.org/server/api/core/bitstreams/51876311-f1a5-44a4-89d8-9cc8249348a5/content
+New Jersey,Cape May,2015,454,140,189,100,25,https://dspace.njstatelib.org/server/api/core/bitstreams/7d439e5b-8c2a-4d38-93f7-1b0b783780ba/content
+New Jersey,Cape May,2016,431,115,175,111,30,https://dspace.njstatelib.org/server/api/core/bitstreams/a4112999-a87c-4a29-96d7-d39d506d09b9/content
+New Jersey,Cape May,2017,429,110,192,91,36,https://www.njcourts.gov/sites/default/files/courts/family/2017dvannualreport.pdf
+New Jersey,Cape May,2018,449,75,228,104,42,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Cape May,2019,466,91,241,103,31,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Cape May,2020,453,79,261,58,55,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Cape May,2021,546,112,283,85,66,https://www.njcourts.gov/sites/default/files/courts/family/dvreport21.pdf
+New Jersey,Cape May,2022,529,130,277,65,57,https://njcourts.gov/sites/default/files/courts/family/2022dvannualreport.pdf
+New Jersey,Cape May,2023,515,121,270,86,38,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Cape May,2024,498,116,272,86,24,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Cumberland,2006,1334,303,713,226,92,https://dspace.njstatelib.org/server/api/core/bitstreams/9883d71a-f89e-4409-a60e-c9e72adf79fc/content
+New Jersey,Cumberland,2007,1211,255,662,211,83,https://dspace.njstatelib.org/server/api/core/bitstreams/1fd376e0-0150-469a-8fd4-90e7a5091bba/content
+New Jersey,Cumberland,2009,1447,315,785,222,125,https://dspace.njstatelib.org/server/api/core/bitstreams/5267b7a6-0849-477f-be60-325464188e08/content
+New Jersey,Cumberland,2010,1406,312,788,200,106,https://dspace.njstatelib.org/server/api/core/bitstreams/4beeaf96-c33b-4dec-a357-4607975ca434/content
+New Jersey,Cumberland,2011,1297,291,725,159,122,https://dspace.njstatelib.org/server/api/core/bitstreams/f289f4b1-c6f7-45fb-a378-ca4849e743a9/content
+New Jersey,Cumberland,2012,1238,263,689,195,91,https://dspace.njstatelib.org/server/api/core/bitstreams/67121725-d9fb-4460-bbc2-267297b62bf6/content
+New Jersey,Cumberland,2013,1293,246,700,234,113,https://dspace.njstatelib.org/server/api/core/bitstreams/ea2bd922-8159-4a9a-aea8-4138bec0e0f8/content
+New Jersey,Cumberland,2014,1306,250,758,225,73,https://dspace.njstatelib.org/server/api/core/bitstreams/51876311-f1a5-44a4-89d8-9cc8249348a5/content
+New Jersey,Cumberland,2015,1311,233,754,239,85,https://dspace.njstatelib.org/server/api/core/bitstreams/7d439e5b-8c2a-4d38-93f7-1b0b783780ba/content
+New Jersey,Cumberland,2016,1283,255,735,227,66,https://dspace.njstatelib.org/server/api/core/bitstreams/a4112999-a87c-4a29-96d7-d39d506d09b9/content
+New Jersey,Cumberland,2017,1242,224,691,185,142,https://www.njcourts.gov/sites/default/files/courts/family/2017dvannualreport.pdf
+New Jersey,Cumberland,2018,1238,196,678,233,131,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Cumberland,2019,1152,196,618,216,122,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Cumberland,2020,1191,123,591,180,297,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Cumberland,2021,1419,198,703,220,298,https://www.njcourts.gov/sites/default/files/courts/family/dvreport21.pdf
+New Jersey,Cumberland,2022,1491,217,800,200,274,https://njcourts.gov/sites/default/files/courts/family/2022dvannualreport.pdf
+New Jersey,Cumberland,2023,1460,207,787,256,210,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Cumberland,2024,1462,213,787,260,202,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Essex,2006,3681,877,1690,539,575,https://dspace.njstatelib.org/server/api/core/bitstreams/9883d71a-f89e-4409-a60e-c9e72adf79fc/content
+New Jersey,Essex,2007,3347,707,1520,567,553,https://dspace.njstatelib.org/server/api/core/bitstreams/1fd376e0-0150-469a-8fd4-90e7a5091bba/content
+New Jersey,Essex,2009,3413,517,1567,542,787,https://dspace.njstatelib.org/server/api/core/bitstreams/5267b7a6-0849-477f-be60-325464188e08/content
+New Jersey,Essex,2010,3747,655,1955,531,606,https://dspace.njstatelib.org/server/api/core/bitstreams/4beeaf96-c33b-4dec-a357-4607975ca434/content
+New Jersey,Essex,2011,3734,581,1880,656,617,https://dspace.njstatelib.org/server/api/core/bitstreams/f289f4b1-c6f7-45fb-a378-ca4849e743a9/content
+New Jersey,Essex,2012,3490,517,1681,664,628,https://dspace.njstatelib.org/server/api/core/bitstreams/67121725-d9fb-4460-bbc2-267297b62bf6/content
+New Jersey,Essex,2013,3461,504,1718,723,516,https://dspace.njstatelib.org/server/api/core/bitstreams/ea2bd922-8159-4a9a-aea8-4138bec0e0f8/content
+New Jersey,Essex,2014,3413,667,1691,604,451,https://dspace.njstatelib.org/server/api/core/bitstreams/51876311-f1a5-44a4-89d8-9cc8249348a5/content
+New Jersey,Essex,2015,3375,630,1636,574,535,https://dspace.njstatelib.org/server/api/core/bitstreams/7d439e5b-8c2a-4d38-93f7-1b0b783780ba/content
+New Jersey,Essex,2016,3777,502,1891,746,638,https://dspace.njstatelib.org/server/api/core/bitstreams/a4112999-a87c-4a29-96d7-d39d506d09b9/content
+New Jersey,Essex,2017,3493,447,1806,756,484,https://www.njcourts.gov/sites/default/files/courts/family/2017dvannualreport.pdf
+New Jersey,Essex,2018,3562,488,2005,601,468,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Essex,2019,3580,445,1964,708,463,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Essex,2020,3063,288,1686,326,763,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Essex,2021,3586,264,1867,316,1139,https://www.njcourts.gov/sites/default/files/courts/family/dvreport21.pdf
+New Jersey,Essex,2022,4009,316,2113,369,1211,https://njcourts.gov/sites/default/files/courts/family/2022dvannualreport.pdf
+New Jersey,Essex,2023,4314,318,2323,487,1186,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Essex,2024,3995,299,2076,558,1062,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Gloucester,2006,1333,322,807,141,63,https://dspace.njstatelib.org/server/api/core/bitstreams/9883d71a-f89e-4409-a60e-c9e72adf79fc/content
+New Jersey,Gloucester,2007,1240,226,801,155,58,https://dspace.njstatelib.org/server/api/core/bitstreams/1fd376e0-0150-469a-8fd4-90e7a5091bba/content
+New Jersey,Gloucester,2009,1396,322,836,163,75,https://dspace.njstatelib.org/server/api/core/bitstreams/5267b7a6-0849-477f-be60-325464188e08/content
+New Jersey,Gloucester,2010,1318,247,726,299,46,https://dspace.njstatelib.org/server/api/core/bitstreams/4beeaf96-c33b-4dec-a357-4607975ca434/content
+New Jersey,Gloucester,2011,950,222,463,221,44,https://dspace.njstatelib.org/server/api/core/bitstreams/f289f4b1-c6f7-45fb-a378-ca4849e743a9/content
+New Jersey,Gloucester,2012,1051,244,534,220,53,https://dspace.njstatelib.org/server/api/core/bitstreams/67121725-d9fb-4460-bbc2-267297b62bf6/content
+New Jersey,Gloucester,2013,1063,192,602,198,71,https://dspace.njstatelib.org/server/api/core/bitstreams/ea2bd922-8159-4a9a-aea8-4138bec0e0f8/content
+New Jersey,Gloucester,2014,968,138,571,193,66,https://dspace.njstatelib.org/server/api/core/bitstreams/51876311-f1a5-44a4-89d8-9cc8249348a5/content
+New Jersey,Gloucester,2015,1056,139,648,186,83,https://dspace.njstatelib.org/server/api/core/bitstreams/7d439e5b-8c2a-4d38-93f7-1b0b783780ba/content
+New Jersey,Gloucester,2016,1163,142,736,188,97,https://dspace.njstatelib.org/server/api/core/bitstreams/a4112999-a87c-4a29-96d7-d39d506d09b9/content
+New Jersey,Gloucester,2017,1242,207,731,201,103,https://www.njcourts.gov/sites/default/files/courts/family/2017dvannualreport.pdf
+New Jersey,Gloucester,2018,1127,241,557,223,106,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Gloucester,2019,1242,206,693,256,87,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Gloucester,2020,1261,165,690,251,155,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Gloucester,2021,1442,198,797,288,159,https://www.njcourts.gov/sites/default/files/courts/family/dvreport21.pdf
+New Jersey,Gloucester,2022,1597,203,898,311,185,https://njcourts.gov/sites/default/files/courts/family/2022dvannualreport.pdf
+New Jersey,Gloucester,2023,1690,269,986,297,138,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Gloucester,2024,1549,226,927,243,153,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Hudson,2006,3174,530,1810,388,446,https://dspace.njstatelib.org/server/api/core/bitstreams/9883d71a-f89e-4409-a60e-c9e72adf79fc/content
+New Jersey,Hudson,2007,2864,439,1572,491,362,https://dspace.njstatelib.org/server/api/core/bitstreams/1fd376e0-0150-469a-8fd4-90e7a5091bba/content
+New Jersey,Hudson,2009,2714,399,1455,574,286,https://dspace.njstatelib.org/server/api/core/bitstreams/5267b7a6-0849-477f-be60-325464188e08/content
+New Jersey,Hudson,2010,2744,370,1416,713,245,https://dspace.njstatelib.org/server/api/core/bitstreams/4beeaf96-c33b-4dec-a357-4607975ca434/content
+New Jersey,Hudson,2011,2627,400,1377,540,310,https://dspace.njstatelib.org/server/api/core/bitstreams/f289f4b1-c6f7-45fb-a378-ca4849e743a9/content
+New Jersey,Hudson,2012,2499,319,1231,525,424,https://dspace.njstatelib.org/server/api/core/bitstreams/67121725-d9fb-4460-bbc2-267297b62bf6/content
+New Jersey,Hudson,2013,2311,278,1183,483,367,https://dspace.njstatelib.org/server/api/core/bitstreams/ea2bd922-8159-4a9a-aea8-4138bec0e0f8/content
+New Jersey,Hudson,2014,2120,420,1020,338,342,https://dspace.njstatelib.org/server/api/core/bitstreams/51876311-f1a5-44a4-89d8-9cc8249348a5/content
+New Jersey,Hudson,2015,2121,387,1007,339,388,https://dspace.njstatelib.org/server/api/core/bitstreams/7d439e5b-8c2a-4d38-93f7-1b0b783780ba/content
+New Jersey,Hudson,2016,2087,216,1189,276,406,https://dspace.njstatelib.org/server/api/core/bitstreams/a4112999-a87c-4a29-96d7-d39d506d09b9/content
+New Jersey,Hudson,2017,2045,281,1126,278,360,https://www.njcourts.gov/sites/default/files/courts/family/2017dvannualreport.pdf
+New Jersey,Hudson,2018,1748,236,1016,218,278,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Hudson,2019,1921,312,1114,244,251,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Hudson,2020,1950,139,1180,117,514,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Hudson,2021,2461,145,1539,158,619,https://www.njcourts.gov/sites/default/files/courts/family/dvreport21.pdf
+New Jersey,Hudson,2022,2821,142,1792,191,696,https://njcourts.gov/sites/default/files/courts/family/2022dvannualreport.pdf
+New Jersey,Hudson,2023,3107,177,2007,183,740,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Hudson,2024,2932,203,1975,180,574,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Hunterdon,2006,244,64,139,31,10,https://dspace.njstatelib.org/server/api/core/bitstreams/9883d71a-f89e-4409-a60e-c9e72adf79fc/content
+New Jersey,Hunterdon,2007,303,78,165,42,18,https://dspace.njstatelib.org/server/api/core/bitstreams/1fd376e0-0150-469a-8fd4-90e7a5091bba/content
+New Jersey,Hunterdon,2009,263,78,136,38,11,https://dspace.njstatelib.org/server/api/core/bitstreams/5267b7a6-0849-477f-be60-325464188e08/content
+New Jersey,Hunterdon,2010,325,85,189,31,20,https://dspace.njstatelib.org/server/api/core/bitstreams/4beeaf96-c33b-4dec-a357-4607975ca434/content
+New Jersey,Hunterdon,2011,310,81,162,56,11,https://dspace.njstatelib.org/server/api/core/bitstreams/f289f4b1-c6f7-45fb-a378-ca4849e743a9/content
+New Jersey,Hunterdon,2012,302,75,144,56,27,https://dspace.njstatelib.org/server/api/core/bitstreams/67121725-d9fb-4460-bbc2-267297b62bf6/content
+New Jersey,Hunterdon,2013,260,52,136,50,22,https://dspace.njstatelib.org/server/api/core/bitstreams/ea2bd922-8159-4a9a-aea8-4138bec0e0f8/content
+New Jersey,Hunterdon,2014,227,33,131,46,17,https://dspace.njstatelib.org/server/api/core/bitstreams/51876311-f1a5-44a4-89d8-9cc8249348a5/content
+New Jersey,Hunterdon,2015,223,52,127,20,24,https://dspace.njstatelib.org/server/api/core/bitstreams/7d439e5b-8c2a-4d38-93f7-1b0b783780ba/content
+New Jersey,Hunterdon,2016,225,41,132,31,21,https://dspace.njstatelib.org/server/api/core/bitstreams/a4112999-a87c-4a29-96d7-d39d506d09b9/content
+New Jersey,Hunterdon,2017,211,43,116,33,19,https://www.njcourts.gov/sites/default/files/courts/family/2017dvannualreport.pdf
+New Jersey,Hunterdon,2018,240,47,127,35,31,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Hunterdon,2019,244,55,139,33,17,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Hunterdon,2020,237,42,126,39,30,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Hunterdon,2021,219,39,105,57,18,https://www.njcourts.gov/sites/default/files/courts/family/dvreport21.pdf
+New Jersey,Hunterdon,2022,264,47,134,58,25,https://njcourts.gov/sites/default/files/courts/family/2022dvannualreport.pdf
+New Jersey,Hunterdon,2023,310,58,174,66,12,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Hunterdon,2024,304,55,178,57,14,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Mercer,2006,2380,275,968,251,886,https://dspace.njstatelib.org/server/api/core/bitstreams/9883d71a-f89e-4409-a60e-c9e72adf79fc/content
+New Jersey,Mercer,2007,2116,297,704,265,850,https://dspace.njstatelib.org/server/api/core/bitstreams/1fd376e0-0150-469a-8fd4-90e7a5091bba/content
+New Jersey,Mercer,2009,2136,322,673,277,864,https://dspace.njstatelib.org/server/api/core/bitstreams/5267b7a6-0849-477f-be60-325464188e08/content
+New Jersey,Mercer,2010,2361,316,731,223,1091,https://dspace.njstatelib.org/server/api/core/bitstreams/4beeaf96-c33b-4dec-a357-4607975ca434/content
+New Jersey,Mercer,2011,2459,231,710,212,1306,https://dspace.njstatelib.org/server/api/core/bitstreams/f289f4b1-c6f7-45fb-a378-ca4849e743a9/content
+New Jersey,Mercer,2012,2623,254,917,221,1231,https://dspace.njstatelib.org/server/api/core/bitstreams/67121725-d9fb-4460-bbc2-267297b62bf6/content
+New Jersey,Mercer,2013,2234,240,793,243,958,https://dspace.njstatelib.org/server/api/core/bitstreams/ea2bd922-8159-4a9a-aea8-4138bec0e0f8/content
+New Jersey,Mercer,2014,1483,239,673,265,306,https://dspace.njstatelib.org/server/api/core/bitstreams/51876311-f1a5-44a4-89d8-9cc8249348a5/content
+New Jersey,Mercer,2015,1591,183,708,331,369,https://dspace.njstatelib.org/server/api/core/bitstreams/7d439e5b-8c2a-4d38-93f7-1b0b783780ba/content
+New Jersey,Mercer,2016,1617,266,718,312,321,https://dspace.njstatelib.org/server/api/core/bitstreams/a4112999-a87c-4a29-96d7-d39d506d09b9/content
+New Jersey,Mercer,2017,1726,231,919,209,367,https://www.njcourts.gov/sites/default/files/courts/family/2017dvannualreport.pdf
+New Jersey,Mercer,2018,1752,243,868,247,394,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Mercer,2019,1808,221,859,219,509,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Mercer,2020,1340,104,674,81,481,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Mercer,2021,1922,186,1045,94,597,https://www.njcourts.gov/sites/default/files/courts/family/dvreport21.pdf
+New Jersey,Mercer,2022,1733,133,1118,130,352,https://njcourts.gov/sites/default/files/courts/family/2022dvannualreport.pdf
+New Jersey,Mercer,2023,1973,213,1181,222,357,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Mercer,2024,1982,204,1087,207,484,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Middlesex,2006,2534,525,1218,487,304,https://dspace.njstatelib.org/server/api/core/bitstreams/9883d71a-f89e-4409-a60e-c9e72adf79fc/content
+New Jersey,Middlesex,2007,2570,541,1128,507,394,https://dspace.njstatelib.org/server/api/core/bitstreams/1fd376e0-0150-469a-8fd4-90e7a5091bba/content
+New Jersey,Middlesex,2009,2581,496,1083,555,447,https://dspace.njstatelib.org/server/api/core/bitstreams/5267b7a6-0849-477f-be60-325464188e08/content
+New Jersey,Middlesex,2010,2692,491,1136,590,475,https://dspace.njstatelib.org/server/api/core/bitstreams/4beeaf96-c33b-4dec-a357-4607975ca434/content
+New Jersey,Middlesex,2011,2320,486,1003,440,391,https://dspace.njstatelib.org/server/api/core/bitstreams/f289f4b1-c6f7-45fb-a378-ca4849e743a9/content
+New Jersey,Middlesex,2012,2275,468,1021,419,367,https://dspace.njstatelib.org/server/api/core/bitstreams/67121725-d9fb-4460-bbc2-267297b62bf6/content
+New Jersey,Middlesex,2013,2186,439,993,361,393,https://dspace.njstatelib.org/server/api/core/bitstreams/ea2bd922-8159-4a9a-aea8-4138bec0e0f8/content
+New Jersey,Middlesex,2014,2161,342,1069,325,425,https://dspace.njstatelib.org/server/api/core/bitstreams/51876311-f1a5-44a4-89d8-9cc8249348a5/content
+New Jersey,Middlesex,2015,2103,354,1058,327,364,https://dspace.njstatelib.org/server/api/core/bitstreams/7d439e5b-8c2a-4d38-93f7-1b0b783780ba/content
+New Jersey,Middlesex,2016,2134,385,998,348,403,https://dspace.njstatelib.org/server/api/core/bitstreams/a4112999-a87c-4a29-96d7-d39d506d09b9/content
+New Jersey,Middlesex,2017,1977,372,924,327,354,https://www.njcourts.gov/sites/default/files/courts/family/2017dvannualreport.pdf
+New Jersey,Middlesex,2018,1849,335,919,320,275,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Middlesex,2019,1806,345,916,361,184,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Middlesex,2020,2050,238,1026,316,470,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Middlesex,2021,2409,344,1345,304,416,https://www.njcourts.gov/sites/default/files/courts/family/dvreport21.pdf
+New Jersey,Middlesex,2022,2612,396,1452,315,449,https://njcourts.gov/sites/default/files/courts/family/2022dvannualreport.pdf
+New Jersey,Middlesex,2023,2572,421,1427,351,373,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Middlesex,2024,2376,398,1325,325,328,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Monmouth,2006,2124,954,809,260,101,https://dspace.njstatelib.org/server/api/core/bitstreams/9883d71a-f89e-4409-a60e-c9e72adf79fc/content
+New Jersey,Monmouth,2007,1776,510,881,231,154,https://dspace.njstatelib.org/server/api/core/bitstreams/1fd376e0-0150-469a-8fd4-90e7a5091bba/content
+New Jersey,Monmouth,2009,1845,515,896,283,151,https://dspace.njstatelib.org/server/api/core/bitstreams/5267b7a6-0849-477f-be60-325464188e08/content
+New Jersey,Monmouth,2010,1909,575,876,308,150,https://dspace.njstatelib.org/server/api/core/bitstreams/4beeaf96-c33b-4dec-a357-4607975ca434/content
+New Jersey,Monmouth,2011,1584,382,733,333,136,https://dspace.njstatelib.org/server/api/core/bitstreams/f289f4b1-c6f7-45fb-a378-ca4849e743a9/content
+New Jersey,Monmouth,2012,1427,297,770,238,122,https://dspace.njstatelib.org/server/api/core/bitstreams/67121725-d9fb-4460-bbc2-267297b62bf6/content
+New Jersey,Monmouth,2013,1502,238,800,246,218,https://dspace.njstatelib.org/server/api/core/bitstreams/ea2bd922-8159-4a9a-aea8-4138bec0e0f8/content
+New Jersey,Monmouth,2014,1392,311,706,266,109,https://dspace.njstatelib.org/server/api/core/bitstreams/51876311-f1a5-44a4-89d8-9cc8249348a5/content
+New Jersey,Monmouth,2015,1303,243,697,238,125,https://dspace.njstatelib.org/server/api/core/bitstreams/7d439e5b-8c2a-4d38-93f7-1b0b783780ba/content
+New Jersey,Monmouth,2016,1476,250,832,231,163,https://dspace.njstatelib.org/server/api/core/bitstreams/a4112999-a87c-4a29-96d7-d39d506d09b9/content
+New Jersey,Monmouth,2017,1404,295,734,219,156,https://www.njcourts.gov/sites/default/files/courts/family/2017dvannualreport.pdf
+New Jersey,Monmouth,2018,1408,313,745,250,100,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Monmouth,2019,1400,222,812,205,161,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Monmouth,2020,1420,189,790,185,256,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Monmouth,2021,1576,211,938,212,215,https://www.njcourts.gov/sites/default/files/courts/family/dvreport21.pdf
+New Jersey,Monmouth,2022,1680,267,1048,218,147,https://njcourts.gov/sites/default/files/courts/family/2022dvannualreport.pdf
+New Jersey,Monmouth,2023,1870,278,1230,241,121,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Monmouth,2024,1886,283,1227,274,102,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Morris,2006,1152,380,514,192,66,https://dspace.njstatelib.org/server/api/core/bitstreams/9883d71a-f89e-4409-a60e-c9e72adf79fc/content
+New Jersey,Morris,2007,1196,338,543,218,97,https://dspace.njstatelib.org/server/api/core/bitstreams/1fd376e0-0150-469a-8fd4-90e7a5091bba/content
+New Jersey,Morris,2009,1180,258,569,270,83,https://dspace.njstatelib.org/server/api/core/bitstreams/5267b7a6-0849-477f-be60-325464188e08/content
+New Jersey,Morris,2010,1127,297,516,234,80,https://dspace.njstatelib.org/server/api/core/bitstreams/4beeaf96-c33b-4dec-a357-4607975ca434/content
+New Jersey,Morris,2011,1099,254,571,189,85,https://dspace.njstatelib.org/server/api/core/bitstreams/f289f4b1-c6f7-45fb-a378-ca4849e743a9/content
+New Jersey,Morris,2012,1098,216,570,221,91,https://dspace.njstatelib.org/server/api/core/bitstreams/67121725-d9fb-4460-bbc2-267297b62bf6/content
+New Jersey,Morris,2013,894,256,404,147,87,https://dspace.njstatelib.org/server/api/core/bitstreams/ea2bd922-8159-4a9a-aea8-4138bec0e0f8/content
+New Jersey,Morris,2014,1026,273,492,149,112,https://dspace.njstatelib.org/server/api/core/bitstreams/51876311-f1a5-44a4-89d8-9cc8249348a5/content
+New Jersey,Morris,2015,911,221,406,176,108,https://dspace.njstatelib.org/server/api/core/bitstreams/7d439e5b-8c2a-4d38-93f7-1b0b783780ba/content
+New Jersey,Morris,2016,947,228,444,135,140,https://dspace.njstatelib.org/server/api/core/bitstreams/a4112999-a87c-4a29-96d7-d39d506d09b9/content
+New Jersey,Morris,2017,891,201,438,135,117,https://www.njcourts.gov/sites/default/files/courts/family/2017dvannualreport.pdf
+New Jersey,Morris,2018,777,133,407,143,94,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Morris,2019,806,152,432,125,97,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Morris,2020,711,141,384,90,96,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Morris,2021,839,149,510,101,79,https://www.njcourts.gov/sites/default/files/courts/family/dvreport21.pdf
+New Jersey,Morris,2022,1010,186,678,86,60,https://njcourts.gov/sites/default/files/courts/family/2022dvannualreport.pdf
+New Jersey,Morris,2023,1044,216,656,119,53,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Morris,2024,1069,186,669,144,70,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Ocean,2006,2402,667,1155,437,143,https://dspace.njstatelib.org/server/api/core/bitstreams/9883d71a-f89e-4409-a60e-c9e72adf79fc/content
+New Jersey,Ocean,2007,2423,631,1104,497,191,https://dspace.njstatelib.org/server/api/core/bitstreams/1fd376e0-0150-469a-8fd4-90e7a5091bba/content
+New Jersey,Ocean,2009,2400,626,1061,515,198,https://dspace.njstatelib.org/server/api/core/bitstreams/5267b7a6-0849-477f-be60-325464188e08/content
+New Jersey,Ocean,2010,2450,596,1090,531,233,https://dspace.njstatelib.org/server/api/core/bitstreams/4beeaf96-c33b-4dec-a357-4607975ca434/content
+New Jersey,Ocean,2011,2152,549,927,476,200,https://dspace.njstatelib.org/server/api/core/bitstreams/f289f4b1-c6f7-45fb-a378-ca4849e743a9/content
+New Jersey,Ocean,2012,2003,517,837,438,211,https://dspace.njstatelib.org/server/api/core/bitstreams/67121725-d9fb-4460-bbc2-267297b62bf6/content
+New Jersey,Ocean,2013,1675,473,711,345,146,https://dspace.njstatelib.org/server/api/core/bitstreams/ea2bd922-8159-4a9a-aea8-4138bec0e0f8/content
+New Jersey,Ocean,2014,1574,402,718,298,156,https://dspace.njstatelib.org/server/api/core/bitstreams/51876311-f1a5-44a4-89d8-9cc8249348a5/content
+New Jersey,Ocean,2015,1726,412,856,280,178,https://dspace.njstatelib.org/server/api/core/bitstreams/7d439e5b-8c2a-4d38-93f7-1b0b783780ba/content
+New Jersey,Ocean,2016,1648,372,821,264,191,https://dspace.njstatelib.org/server/api/core/bitstreams/a4112999-a87c-4a29-96d7-d39d506d09b9/content
+New Jersey,Ocean,2017,1803,379,920,275,229,https://www.njcourts.gov/sites/default/files/courts/family/2017dvannualreport.pdf
+New Jersey,Ocean,2018,1830,375,973,256,226,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Ocean,2019,1937,393,946,233,365,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Ocean,2020,1726,228,1069,145,284,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Ocean,2021,1945,341,1125,192,287,https://www.njcourts.gov/sites/default/files/courts/family/dvreport21.pdf
+New Jersey,Ocean,2022,2139,387,1244,226,282,https://njcourts.gov/sites/default/files/courts/family/2022dvannualreport.pdf
+New Jersey,Ocean,2023,2214,393,1317,270,234,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Ocean,2024,2057,347,1228,272,210,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Passaic,2006,2498,894,998,182,424,https://dspace.njstatelib.org/server/api/core/bitstreams/9883d71a-f89e-4409-a60e-c9e72adf79fc/content
+New Jersey,Passaic,2007,2466,563,1107,375,421,https://dspace.njstatelib.org/server/api/core/bitstreams/1fd376e0-0150-469a-8fd4-90e7a5091bba/content
+New Jersey,Passaic,2009,2250,374,1065,364,447,https://dspace.njstatelib.org/server/api/core/bitstreams/5267b7a6-0849-477f-be60-325464188e08/content
+New Jersey,Passaic,2010,2615,488,1167,405,555,https://dspace.njstatelib.org/server/api/core/bitstreams/4beeaf96-c33b-4dec-a357-4607975ca434/content
+New Jersey,Passaic,2011,2624,548,1049,547,480,https://dspace.njstatelib.org/server/api/core/bitstreams/f289f4b1-c6f7-45fb-a378-ca4849e743a9/content
+New Jersey,Passaic,2012,2413,443,955,512,503,https://dspace.njstatelib.org/server/api/core/bitstreams/67121725-d9fb-4460-bbc2-267297b62bf6/content
+New Jersey,Passaic,2013,2312,397,921,485,509,https://dspace.njstatelib.org/server/api/core/bitstreams/ea2bd922-8159-4a9a-aea8-4138bec0e0f8/content
+New Jersey,Passaic,2014,2273,406,950,354,563,https://dspace.njstatelib.org/server/api/core/bitstreams/51876311-f1a5-44a4-89d8-9cc8249348a5/content
+New Jersey,Passaic,2015,2230,282,1068,359,521,https://dspace.njstatelib.org/server/api/core/bitstreams/7d439e5b-8c2a-4d38-93f7-1b0b783780ba/content
+New Jersey,Passaic,2016,2115,257,1056,299,503,https://dspace.njstatelib.org/server/api/core/bitstreams/a4112999-a87c-4a29-96d7-d39d506d09b9/content
+New Jersey,Passaic,2017,2244,276,1051,422,495,https://www.njcourts.gov/sites/default/files/courts/family/2017dvannualreport.pdf
+New Jersey,Passaic,2018,1974,266,860,323,525,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Passaic,2019,1912,250,858,277,527,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Passaic,2020,1607,156,805,201,445,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Passaic,2021,2079,191,1132,239,517,https://www.njcourts.gov/sites/default/files/courts/family/dvreport21.pdf
+New Jersey,Passaic,2022,2468,244,1332,255,637,https://njcourts.gov/sites/default/files/courts/family/2022dvannualreport.pdf
+New Jersey,Passaic,2023,2748,226,1582,220,720,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Passaic,2024,2541,242,1506,221,572,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Salem,2006,473,119,245,90,19,https://dspace.njstatelib.org/server/api/core/bitstreams/9883d71a-f89e-4409-a60e-c9e72adf79fc/content
+New Jersey,Salem,2007,506,139,260,65,42,https://dspace.njstatelib.org/server/api/core/bitstreams/1fd376e0-0150-469a-8fd4-90e7a5091bba/content
+New Jersey,Salem,2009,435,110,237,78,10,https://dspace.njstatelib.org/server/api/core/bitstreams/5267b7a6-0849-477f-be60-325464188e08/content
+New Jersey,Salem,2010,442,112,231,78,21,https://dspace.njstatelib.org/server/api/core/bitstreams/4beeaf96-c33b-4dec-a357-4607975ca434/content
+New Jersey,Salem,2011,501,142,279,56,24,https://dspace.njstatelib.org/server/api/core/bitstreams/f289f4b1-c6f7-45fb-a378-ca4849e743a9/content
+New Jersey,Salem,2012,474,103,277,74,20,https://dspace.njstatelib.org/server/api/core/bitstreams/67121725-d9fb-4460-bbc2-267297b62bf6/content
+New Jersey,Salem,2013,508,87,321,75,25,https://dspace.njstatelib.org/server/api/core/bitstreams/ea2bd922-8159-4a9a-aea8-4138bec0e0f8/content
+New Jersey,Salem,2014,419,104,215,75,25,https://dspace.njstatelib.org/server/api/core/bitstreams/51876311-f1a5-44a4-89d8-9cc8249348a5/content
+New Jersey,Salem,2015,377,83,211,65,18,https://dspace.njstatelib.org/server/api/core/bitstreams/7d439e5b-8c2a-4d38-93f7-1b0b783780ba/content
+New Jersey,Salem,2016,444,107,241,65,31,https://dspace.njstatelib.org/server/api/core/bitstreams/a4112999-a87c-4a29-96d7-d39d506d09b9/content
+New Jersey,Salem,2017,471,111,227,87,46,https://www.njcourts.gov/sites/default/files/courts/family/2017dvannualreport.pdf
+New Jersey,Salem,2018,435,83,247,72,33,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Salem,2019,455,85,256,71,43,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Salem,2020,403,49,206,46,102,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Salem,2021,496,61,315,58,62,https://www.njcourts.gov/sites/default/files/courts/family/dvreport21.pdf
+New Jersey,Salem,2022,508,58,293,63,94,https://njcourts.gov/sites/default/files/courts/family/2022dvannualreport.pdf
+New Jersey,Salem,2023,482,63,282,72,65,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Salem,2024,430,63,259,64,44,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Somerset,2006,827,236,338,181,72,https://dspace.njstatelib.org/server/api/core/bitstreams/9883d71a-f89e-4409-a60e-c9e72adf79fc/content
+New Jersey,Somerset,2007,820,231,371,144,74,https://dspace.njstatelib.org/server/api/core/bitstreams/1fd376e0-0150-469a-8fd4-90e7a5091bba/content
+New Jersey,Somerset,2009,841,229,374,186,52,https://dspace.njstatelib.org/server/api/core/bitstreams/5267b7a6-0849-477f-be60-325464188e08/content
+New Jersey,Somerset,2010,874,245,356,205,68,https://dspace.njstatelib.org/server/api/core/bitstreams/4beeaf96-c33b-4dec-a357-4607975ca434/content
+New Jersey,Somerset,2011,767,217,318,157,75,https://dspace.njstatelib.org/server/api/core/bitstreams/f289f4b1-c6f7-45fb-a378-ca4849e743a9/content
+New Jersey,Somerset,2012,717,181,317,159,60,https://dspace.njstatelib.org/server/api/core/bitstreams/67121725-d9fb-4460-bbc2-267297b62bf6/content
+New Jersey,Somerset,2013,705,188,322,152,43,https://dspace.njstatelib.org/server/api/core/bitstreams/ea2bd922-8159-4a9a-aea8-4138bec0e0f8/content
+New Jersey,Somerset,2014,737,140,369,171,57,https://dspace.njstatelib.org/server/api/core/bitstreams/51876311-f1a5-44a4-89d8-9cc8249348a5/content
+New Jersey,Somerset,2015,713,150,377,118,68,https://dspace.njstatelib.org/server/api/core/bitstreams/7d439e5b-8c2a-4d38-93f7-1b0b783780ba/content
+New Jersey,Somerset,2016,698,135,386,106,71,https://dspace.njstatelib.org/server/api/core/bitstreams/a4112999-a87c-4a29-96d7-d39d506d09b9/content
+New Jersey,Somerset,2017,678,118,393,85,82,https://www.njcourts.gov/sites/default/files/courts/family/2017dvannualreport.pdf
+New Jersey,Somerset,2018,683,127,400,90,66,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Somerset,2019,684,144,351,130,59,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Somerset,2020,623,113,347,108,55,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Somerset,2021,667,131,382,88,66,https://www.njcourts.gov/sites/default/files/courts/family/dvreport21.pdf
+New Jersey,Somerset,2022,752,119,502,64,67,https://njcourts.gov/sites/default/files/courts/family/2022dvannualreport.pdf
+New Jersey,Somerset,2023,730,117,459,89,65,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Somerset,2024,749,107,439,98,105,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Sussex,2006,491,133,263,73,22,https://dspace.njstatelib.org/server/api/core/bitstreams/9883d71a-f89e-4409-a60e-c9e72adf79fc/content
+New Jersey,Sussex,2007,518,118,299,88,13,https://dspace.njstatelib.org/server/api/core/bitstreams/1fd376e0-0150-469a-8fd4-90e7a5091bba/content
+New Jersey,Sussex,2009,537,95,295,137,10,https://dspace.njstatelib.org/server/api/core/bitstreams/5267b7a6-0849-477f-be60-325464188e08/content
+New Jersey,Sussex,2010,579,92,310,165,12,https://dspace.njstatelib.org/server/api/core/bitstreams/4beeaf96-c33b-4dec-a357-4607975ca434/content
+New Jersey,Sussex,2011,500,40,264,188,8,https://dspace.njstatelib.org/server/api/core/bitstreams/f289f4b1-c6f7-45fb-a378-ca4849e743a9/content
+New Jersey,Sussex,2012,476,60,247,162,7,https://dspace.njstatelib.org/server/api/core/bitstreams/67121725-d9fb-4460-bbc2-267297b62bf6/content
+New Jersey,Sussex,2013,443,70,218,145,10,https://dspace.njstatelib.org/server/api/core/bitstreams/ea2bd922-8159-4a9a-aea8-4138bec0e0f8/content
+New Jersey,Sussex,2014,423,93,213,105,12,https://dspace.njstatelib.org/server/api/core/bitstreams/51876311-f1a5-44a4-89d8-9cc8249348a5/content
+New Jersey,Sussex,2015,441,100,235,87,19,https://dspace.njstatelib.org/server/api/core/bitstreams/7d439e5b-8c2a-4d38-93f7-1b0b783780ba/content
+New Jersey,Sussex,2016,414,74,223,84,33,https://dspace.njstatelib.org/server/api/core/bitstreams/a4112999-a87c-4a29-96d7-d39d506d09b9/content
+New Jersey,Sussex,2017,385,79,214,81,11,https://www.njcourts.gov/sites/default/files/courts/family/2017dvannualreport.pdf
+New Jersey,Sussex,2018,347,52,194,87,14,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Sussex,2019,337,55,215,53,14,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Sussex,2020,351,58,217,56,20,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Sussex,2021,425,76,266,67,16,https://www.njcourts.gov/sites/default/files/courts/family/dvreport21.pdf
+New Jersey,Sussex,2022,473,71,331,50,21,https://njcourts.gov/sites/default/files/courts/family/2022dvannualreport.pdf
+New Jersey,Sussex,2023,508,69,368,60,11,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Sussex,2024,550,95,352,81,22,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Union,2006,2056,586,853,327,290,https://dspace.njstatelib.org/server/api/core/bitstreams/9883d71a-f89e-4409-a60e-c9e72adf79fc/content
+New Jersey,Union,2007,1944,545,809,294,296,https://dspace.njstatelib.org/server/api/core/bitstreams/1fd376e0-0150-469a-8fd4-90e7a5091bba/content
+New Jersey,Union,2009,2076,581,950,292,253,https://dspace.njstatelib.org/server/api/core/bitstreams/5267b7a6-0849-477f-be60-325464188e08/content
+New Jersey,Union,2010,2085,497,832,459,297,https://dspace.njstatelib.org/server/api/core/bitstreams/4beeaf96-c33b-4dec-a357-4607975ca434/content
+New Jersey,Union,2011,1913,367,775,480,291,https://dspace.njstatelib.org/server/api/core/bitstreams/f289f4b1-c6f7-45fb-a378-ca4849e743a9/content
+New Jersey,Union,2012,1740,324,768,379,269,https://dspace.njstatelib.org/server/api/core/bitstreams/67121725-d9fb-4460-bbc2-267297b62bf6/content
+New Jersey,Union,2013,1657,270,824,336,227,https://dspace.njstatelib.org/server/api/core/bitstreams/ea2bd922-8159-4a9a-aea8-4138bec0e0f8/content
+New Jersey,Union,2014,1688,260,893,280,255,https://dspace.njstatelib.org/server/api/core/bitstreams/51876311-f1a5-44a4-89d8-9cc8249348a5/content
+New Jersey,Union,2015,1667,337,817,267,246,https://dspace.njstatelib.org/server/api/core/bitstreams/7d439e5b-8c2a-4d38-93f7-1b0b783780ba/content
+New Jersey,Union,2016,1767,238,908,329,292,https://dspace.njstatelib.org/server/api/core/bitstreams/a4112999-a87c-4a29-96d7-d39d506d09b9/content
+New Jersey,Union,2017,1575,240,782,261,292,https://www.njcourts.gov/sites/default/files/courts/family/2017dvannualreport.pdf
+New Jersey,Union,2018,1557,160,832,320,245,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Union,2019,1527,166,843,253,265,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Union,2020,1581,124,819,216,422,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Union,2021,1841,180,1013,263,385,https://www.njcourts.gov/sites/default/files/courts/family/dvreport21.pdf
+New Jersey,Union,2022,1970,179,1117,320,354,https://njcourts.gov/sites/default/files/courts/family/2022dvannualreport.pdf
+New Jersey,Union,2023,2077,226,1186,333,332,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Union,2024,2054,249,1131,308,366,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Warren,2006,558,121,292,116,29,https://dspace.njstatelib.org/server/api/core/bitstreams/9883d71a-f89e-4409-a60e-c9e72adf79fc/content
+New Jersey,Warren,2007,523,137,259,90,37,https://dspace.njstatelib.org/server/api/core/bitstreams/1fd376e0-0150-469a-8fd4-90e7a5091bba/content
+New Jersey,Warren,2009,472,136,233,81,22,https://dspace.njstatelib.org/server/api/core/bitstreams/5267b7a6-0849-477f-be60-325464188e08/content
+New Jersey,Warren,2010,567,162,268,103,34,https://dspace.njstatelib.org/server/api/core/bitstreams/4beeaf96-c33b-4dec-a357-4607975ca434/content
+New Jersey,Warren,2011,423,119,196,87,21,https://dspace.njstatelib.org/server/api/core/bitstreams/f289f4b1-c6f7-45fb-a378-ca4849e743a9/content
+New Jersey,Warren,2012,390,102,195,70,23,https://dspace.njstatelib.org/server/api/core/bitstreams/67121725-d9fb-4460-bbc2-267297b62bf6/content
+New Jersey,Warren,2013,392,96,198,78,20,https://dspace.njstatelib.org/server/api/core/bitstreams/ea2bd922-8159-4a9a-aea8-4138bec0e0f8/content
+New Jersey,Warren,2014,356,104,175,58,19,https://dspace.njstatelib.org/server/api/core/bitstreams/51876311-f1a5-44a4-89d8-9cc8249348a5/content
+New Jersey,Warren,2015,418,120,195,67,36,https://dspace.njstatelib.org/server/api/core/bitstreams/7d439e5b-8c2a-4d38-93f7-1b0b783780ba/content
+New Jersey,Warren,2016,382,117,171,66,28,https://dspace.njstatelib.org/server/api/core/bitstreams/a4112999-a87c-4a29-96d7-d39d506d09b9/content
+New Jersey,Warren,2017,410,103,206,82,19,https://www.njcourts.gov/sites/default/files/courts/family/2017dvannualreport.pdf
+New Jersey,Warren,2018,416,59,227,108,22,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Warren,2019,401,53,226,105,17,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Warren,2020,338,46,202,54,36,https://www.njcourts.gov/sites/default/files/courts/family/20182020dvreport.pdf
+New Jersey,Warren,2021,433,73,246,62,52,https://www.njcourts.gov/sites/default/files/courts/family/dvreport21.pdf
+New Jersey,Warren,2022,453,79,262,68,44,https://njcourts.gov/sites/default/files/courts/family/2022dvannualreport.pdf
+New Jersey,Warren,2023,387,82,218,49,38,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+New Jersey,Warren,2024,434,78,250,70,36,https://www.njcourts.gov/sites/default/files/courts/family/20232024dvannualreport.pdf
+Kentucky,statewide,2022,21085,5014,11684,3745,642,https://bit.ly/44TLuPL
+Kentucky,statewide,2023,21943,5110,12293,3808,732,https://justice.ky.gov/cjsac/Documents/2023%20KY%20Domestic%20Violence%20Data%20Report.pdf
+Kentucky,statewide,2024,20652,4806,11740,3714,392,https://justice.ky.gov/cjsac/Documents/2024%20Domestic%20Violence%20Data%20Report.pdf
+Kentucky,statewide,2025,20941,4523,11839,4008,571,https://justice.ky.gov/cjsac/Documents/2025%20Domestic%20Violence%20Data%20Report.pdf
+Connecticut,statewide,2022,8121,2916,,,5205,https://info.jud.ct.gov/statistics/prot_restrain/SupplementalAnnualTRO2022.pdf
+Connecticut,statewide,2023,8685,3051,,,5634,https://info.jud.ct.gov/statistics/prot_restrain/SupplementalAnnualTRO2023.pdf
+Connecticut,statewide,2024,9167,3052,,,6115,https://info.jud.ct.gov/statistics/prot_restrain/SupplementalAnnualTRO2024.pdf
+Connecticut,statewide,2025,8774,2790,,,5984,https://www.jud.ct.gov/statistics/prot_restrain/SupplementalAnnualTRO2025.pdf

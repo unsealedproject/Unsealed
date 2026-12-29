@@ -1,0 +1,3 @@
+(()=>{const q=document.getElementById('q'),r=document.getElementById('res');if(!q)return;let D;const N=s=>s.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase(),E=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+document.getElementById('sb').hidden=false;q.addEventListener('input',async()=>{D=D||await fetch('/mapdata/search.json').then(r=>r.json());const t=N(q.value).split(/\s+/).filter(Boolean);if(t.join('').length<2){r.innerHTML='';return}
+const h=D.filter(d=>{const x=N(d[0]+' '+d[1]);return t.every(w=>x.includes(w))}).slice(0,25);r.innerHTML=h.length?h.map(d=>`<li><a href="${d[2]}">${E(d[0])}<small>${E(d[1])}</small></a></li>`).join(''):'<li>No matches. Try another name, county or state.</li>'})})();

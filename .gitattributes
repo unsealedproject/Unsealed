@@ -1,0 +1,2 @@
+site/** -text
+site/**/*.html linguist-generated=true

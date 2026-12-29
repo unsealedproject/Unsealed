@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /api_
+Disallow: /edit.php
+Disallow: /cases.php?q=
+Disallow: /*&q=
+Disallow: /*&y=
+Crawl-delay: 2
+Sitemap: https://unsealed.is/sitemap.xml

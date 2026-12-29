@@ -62,7 +62,7 @@ __pycache__/
 # The server-side canonical file is index.html (mirror of the main
 # HTML). Keep the authoritative copy (family_court_full_platform_v2.html)
 # and let the deploy script regenerate the mirror.
-index.html
+/index.html
 
 # ─── EDITOR / OS CRUFT ────────────────────────────────────────
 .vscode/

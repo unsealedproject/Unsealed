@@ -1,0 +1,445 @@
+place,year,month,final_hearings,final_orders,orders_giving_custody,filer_did_not_come,filer_dropped_it,not_enough_proof,not_served,all_denied_or_dismissed,source
+Allegany,2015,3,25,15,9,1,4,1,0,9,https://www.mdcourts.gov/data/dv/DVCR_Allegany_2015_3.pdf
+Allegany,2025,1,33,13,2,4,5,3,3,16,https://www.mdcourts.gov/data/dv/DVCR_Allegany_2025_1.pdf
+Allegany,2025,2,20,10,2,2,1,0,0,7,https://www.mdcourts.gov/data/dv/DVCR_Allegany_2025_2.pdf
+Allegany,2025,3,29,10,4,6,4,2,0,16,https://www.mdcourts.gov/data/dv/DVCR_Allegany_2025_3.pdf
+Allegany,2025,4,34,15,2,3,4,4,0,15,https://www.mdcourts.gov/data/dv/DVCR_Allegany_2025_4.pdf
+Allegany,2025,5,28,17,5,1,6,2,0,10,https://www.mdcourts.gov/data/dv/DVCR_Allegany_2025_5.pdf
+Allegany,2025,6,28,14,6,6,6,0,0,12,https://www.mdcourts.gov/data/dv/DVCR_Allegany_2025_6.pdf
+Allegany,2025,7,37,17,6,4,8,5,0,18,https://www.mdcourts.gov/data/dv/DVCR_Allegany_2025_7.pdf
+Allegany,2025,8,20,8,1,8,3,0,0,11,https://www.mdcourts.gov/data/dv/DVCR_Allegany_2025_8.pdf
+Allegany,2025,9,30,14,4,7,2,4,0,13,https://www.mdcourts.gov/data/dv/DVCR_Allegany_2025_9.pdf
+Allegany,2025,10,33,20,4,5,0,6,0,12,https://www.mdcourts.gov/data/dv/DVCR_Allegany_2025_10.pdf
+Allegany,2025,11,31,15,2,4,4,4,1,14,https://www.mdcourts.gov/data/dv/DVCR_Allegany_2025_11.pdf
+Allegany,2025,12,35,16,6,5,6,3,0,15,https://www.mdcourts.gov/data/dv/DVCR_Allegany_2025_12.pdf
+Anne Arundel,2025,1,161,60,8,26,26,13,4,90,https://www.mdcourts.gov/data/dv/DVCR_Anne_Arundel_2025_1.pdf
+Anne Arundel,2025,2,140,51,8,38,21,12,2,78,https://www.mdcourts.gov/data/dv/DVCR_Anne_Arundel_2025_2.pdf
+Anne Arundel,2025,3,132,67,4,25,18,9,1,70,https://www.mdcourts.gov/data/dv/DVCR_Anne_Arundel_2025_3.pdf
+Anne Arundel,2025,4,126,60,11,25,19,13,2,69,https://www.mdcourts.gov/data/dv/DVCR_Anne_Arundel_2025_4.pdf
+Anne Arundel,2025,5,154,67,9,31,21,15,5,85,https://www.mdcourts.gov/data/dv/DVCR_Anne_Arundel_2025_5.pdf
+Anne Arundel,2025,6,150,76,14,27,12,19,1,76,https://www.mdcourts.gov/data/dv/DVCR_Anne_Arundel_2025_6.pdf
+Anne Arundel,2025,7,151,62,10,31,19,13,5,82,https://www.mdcourts.gov/data/dv/DVCR_Anne_Arundel_2025_7.pdf
+Anne Arundel,2025,8,182,85,10,38,23,16,4,96,https://www.mdcourts.gov/data/dv/DVCR_Anne_Arundel_2025_8.pdf
+Anne Arundel,2025,9,152,63,10,32,19,20,1,88,https://www.mdcourts.gov/data/dv/DVCR_Anne_Arundel_2025_9.pdf
+Anne Arundel,2025,10,138,68,11,27,15,10,1,65,https://www.mdcourts.gov/data/dv/DVCR_Anne_Arundel_2025_10.pdf
+Anne Arundel,2025,11,124,52,8,26,13,16,5,72,https://www.mdcourts.gov/data/dv/DVCR_Anne_Arundel_2025_11.pdf
+Anne Arundel,2025,12,137,63,7,29,16,13,1,82,https://www.mdcourts.gov/data/dv/DVCR_Anne_Arundel_2025_12.pdf
+Baltimore County,2025,1,265,95,29,80,16,26,20,182,https://www.mdcourts.gov/data/dv/DVCR_Baltimore_2025_1.pdf
+Baltimore County,2025,2,223,99,32,55,14,20,9,124,https://www.mdcourts.gov/data/dv/DVCR_Baltimore_2025_2.pdf
+Baltimore County,2025,3,311,120,34,80,34,34,24,206,https://www.mdcourts.gov/data/dv/DVCR_Baltimore_2025_3.pdf
+Baltimore County,2025,4,259,103,36,65,22,22,14,171,https://www.mdcourts.gov/data/dv/DVCR_Baltimore_2025_4.pdf
+Baltimore County,2025,5,302,102,25,85,22,27,25,204,https://www.mdcourts.gov/data/dv/DVCR_Baltimore_2025_5.pdf
+Baltimore County,2025,6,251,99,28,72,21,27,10,168,https://www.mdcourts.gov/data/dv/DVCR_Baltimore_2025_6.pdf
+Baltimore County,2025,7,300,138,42,71,28,23,12,175,https://www.mdcourts.gov/data/dv/DVCR_Baltimore_2025_7.pdf
+Baltimore County,2025,8,288,135,30,79,15,24,10,174,https://www.mdcourts.gov/data/dv/DVCR_Baltimore_2025_8.pdf
+Baltimore County,2025,9,286,104,24,69,29,35,7,191,https://www.mdcourts.gov/data/dv/DVCR_Baltimore_2025_9.pdf
+Baltimore County,2025,10,275,109,32,62,26,36,12,186,https://www.mdcourts.gov/data/dv/DVCR_Baltimore_2025_10.pdf
+Baltimore County,2025,11,253,97,28,69,20,29,9,170,https://www.mdcourts.gov/data/dv/DVCR_Baltimore_2025_11.pdf
+Baltimore County,2025,12,265,91,28,69,22,42,15,184,https://www.mdcourts.gov/data/dv/DVCR_Baltimore_2025_12.pdf
+Baltimore City,2025,1,234,72,16,102,12,11,24,160,https://www.mdcourts.gov/data/dv/DVCR_Baltimore_City_2025_1.pdf
+Baltimore City,2025,2,214,85,14,71,9,18,17,120,https://www.mdcourts.gov/data/dv/DVCR_Baltimore_City_2025_2.pdf
+Baltimore City,2025,3,214,73,19,81,14,13,20,136,https://www.mdcourts.gov/data/dv/DVCR_Baltimore_City_2025_3.pdf
+Baltimore City,2025,4,252,83,20,73,16,23,29,151,https://www.mdcourts.gov/data/dv/DVCR_Baltimore_City_2025_4.pdf
+Baltimore City,2025,5,229,85,19,65,21,28,16,134,https://www.mdcourts.gov/data/dv/DVCR_Baltimore_City_2025_5.pdf
+Baltimore City,2025,6,213,89,15,64,18,16,9,114,https://www.mdcourts.gov/data/dv/DVCR_Baltimore_City_2025_6.pdf
+Baltimore City,2025,7,250,109,9,80,14,19,17,133,https://www.mdcourts.gov/data/dv/DVCR_Baltimore_City_2025_7.pdf
+Baltimore City,2025,8,218,97,13,60,10,22,8,113,https://www.mdcourts.gov/data/dv/DVCR_Baltimore_City_2025_8.pdf
+Baltimore City,2025,9,252,103,29,71,21,23,15,143,https://www.mdcourts.gov/data/dv/DVCR_Baltimore_City_2025_9.pdf
+Baltimore City,2025,10,246,80,18,78,13,33,15,156,https://www.mdcourts.gov/data/dv/DVCR_Baltimore_City_2025_10.pdf
+Baltimore City,2025,11,169,70,10,50,9,14,11,101,https://www.mdcourts.gov/data/dv/DVCR_Baltimore_City_2025_11.pdf
+Baltimore City,2025,12,270,87,9,82,25,25,22,185,https://www.mdcourts.gov/data/dv/DVCR_Baltimore_City_2025_12.pdf
+Calvert,2025,1,31,20,2,3,3,3,0,11,https://www.mdcourts.gov/data/dv/DVCR_Calvert_2025_1.pdf
+Calvert,2025,2,25,15,2,3,1,0,0,6,https://www.mdcourts.gov/data/dv/DVCR_Calvert_2025_2.pdf
+Calvert,2025,3,31,13,5,7,5,1,0,13,https://www.mdcourts.gov/data/dv/DVCR_Calvert_2025_3.pdf
+Calvert,2025,4,38,17,5,7,8,3,0,20,https://www.mdcourts.gov/data/dv/DVCR_Calvert_2025_4.pdf
+Calvert,2025,5,35,15,3,7,2,2,0,15,https://www.mdcourts.gov/data/dv/DVCR_Calvert_2025_5.pdf
+Calvert,2025,6,49,21,4,4,8,8,1,28,https://www.mdcourts.gov/data/dv/DVCR_Calvert_2025_6.pdf
+Calvert,2025,7,39,20,6,3,6,3,0,20,https://www.mdcourts.gov/data/dv/DVCR_Calvert_2025_7.pdf
+Calvert,2025,8,39,14,4,7,6,2,0,21,https://www.mdcourts.gov/data/dv/DVCR_Calvert_2025_8.pdf
+Calvert,2025,9,29,20,4,1,4,4,0,9,https://www.mdcourts.gov/data/dv/DVCR_Calvert_2025_9.pdf
+Calvert,2025,10,32,11,3,3,8,4,0,18,https://www.mdcourts.gov/data/dv/DVCR_Calvert_2025_10.pdf
+Calvert,2025,11,30,13,4,3,3,4,0,15,https://www.mdcourts.gov/data/dv/DVCR_Calvert_2025_11.pdf
+Calvert,2025,12,30,15,1,3,7,3,0,20,https://www.mdcourts.gov/data/dv/DVCR_Calvert_2025_12.pdf
+Caroline,2025,1,10,3,0,2,2,2,0,7,https://www.mdcourts.gov/data/dv/DVCR_Caroline_2025_1.pdf
+Caroline,2025,2,16,10,1,3,0,1,0,5,https://www.mdcourts.gov/data/dv/DVCR_Caroline_2025_2.pdf
+Caroline,2025,3,14,4,0,2,4,0,1,10,https://www.mdcourts.gov/data/dv/DVCR_Caroline_2025_3.pdf
+Caroline,2025,4,20,10,2,4,3,2,0,10,https://www.mdcourts.gov/data/dv/DVCR_Caroline_2025_4.pdf
+Caroline,2025,5,13,9,2,1,0,0,0,1,https://www.mdcourts.gov/data/dv/DVCR_Caroline_2025_5.pdf
+Caroline,2025,6,18,11,2,5,0,2,0,7,https://www.mdcourts.gov/data/dv/DVCR_Caroline_2025_6.pdf
+Caroline,2025,7,15,5,4,2,6,2,0,11,https://www.mdcourts.gov/data/dv/DVCR_Caroline_2025_7.pdf
+Caroline,2025,8,20,11,6,1,3,0,2,6,https://www.mdcourts.gov/data/dv/DVCR_Caroline_2025_8.pdf
+Caroline,2025,9,14,10,3,2,0,1,0,4,https://www.mdcourts.gov/data/dv/DVCR_Caroline_2025_9.pdf
+Caroline,2025,10,19,11,3,1,6,0,0,8,https://www.mdcourts.gov/data/dv/DVCR_Caroline_2025_10.pdf
+Caroline,2025,11,10,8,0,0,1,0,0,1,https://www.mdcourts.gov/data/dv/DVCR_Caroline_2025_11.pdf
+Caroline,2025,12,13,7,1,3,0,2,0,5,https://www.mdcourts.gov/data/dv/DVCR_Caroline_2025_12.pdf
+Carroll,2025,1,42,21,13,4,5,6,1,17,https://www.mdcourts.gov/data/dv/DVCR_Carroll_2025_1.pdf
+Carroll,2025,2,29,16,8,5,4,3,0,14,https://www.mdcourts.gov/data/dv/DVCR_Carroll_2025_2.pdf
+Carroll,2025,3,36,17,6,7,7,2,0,17,https://www.mdcourts.gov/data/dv/DVCR_Carroll_2025_3.pdf
+Carroll,2025,4,32,16,9,3,4,7,1,15,https://www.mdcourts.gov/data/dv/DVCR_Carroll_2025_4.pdf
+Carroll,2025,5,25,14,5,3,3,1,0,9,https://www.mdcourts.gov/data/dv/DVCR_Carroll_2025_5.pdf
+Carroll,2025,6,24,17,9,2,5,0,0,7,https://www.mdcourts.gov/data/dv/DVCR_Carroll_2025_6.pdf
+Carroll,2025,7,40,17,4,8,5,3,2,19,https://www.mdcourts.gov/data/dv/DVCR_Carroll_2025_7.pdf
+Carroll,2025,8,40,11,8,7,8,6,1,27,https://www.mdcourts.gov/data/dv/DVCR_Carroll_2025_8.pdf
+Carroll,2025,9,36,19,5,5,5,4,0,15,https://www.mdcourts.gov/data/dv/DVCR_Carroll_2025_9.pdf
+Carroll,2025,10,32,16,1,4,1,7,0,15,https://www.mdcourts.gov/data/dv/DVCR_Carroll_2025_10.pdf
+Carroll,2025,11,23,12,3,3,3,4,0,12,https://www.mdcourts.gov/data/dv/DVCR_Carroll_2025_11.pdf
+Carroll,2025,12,33,15,10,6,7,3,0,22,https://www.mdcourts.gov/data/dv/DVCR_Carroll_2025_12.pdf
+Cecil,2025,1,40,23,7,7,2,2,1,14,https://www.mdcourts.gov/data/dv/DVCR_Cecil_2025_1.pdf
+Cecil,2025,2,42,25,6,4,6,0,0,13,https://www.mdcourts.gov/data/dv/DVCR_Cecil_2025_2.pdf
+Cecil,2025,3,37,17,3,7,7,1,1,17,https://www.mdcourts.gov/data/dv/DVCR_Cecil_2025_3.pdf
+Cecil,2025,4,51,32,14,4,4,1,1,10,https://www.mdcourts.gov/data/dv/DVCR_Cecil_2025_4.pdf
+Cecil,2025,5,59,27,5,17,6,3,0,28,https://www.mdcourts.gov/data/dv/DVCR_Cecil_2025_5.pdf
+Cecil,2025,6,51,24,4,16,5,2,0,24,https://www.mdcourts.gov/data/dv/DVCR_Cecil_2025_6.pdf
+Cecil,2025,7,55,26,5,13,5,1,0,23,https://www.mdcourts.gov/data/dv/DVCR_Cecil_2025_7.pdf
+Cecil,2025,8,50,23,3,14,3,3,0,20,https://www.mdcourts.gov/data/dv/DVCR_Cecil_2025_8.pdf
+Cecil,2025,9,45,20,6,15,2,1,1,22,https://www.mdcourts.gov/data/dv/DVCR_Cecil_2025_9.pdf
+Cecil,2025,10,43,17,5,13,3,8,0,24,https://www.mdcourts.gov/data/dv/DVCR_Cecil_2025_10.pdf
+Cecil,2025,11,44,23,7,7,3,3,2,17,https://www.mdcourts.gov/data/dv/DVCR_Cecil_2025_11.pdf
+Cecil,2025,12,39,20,9,13,2,0,1,17,https://www.mdcourts.gov/data/dv/DVCR_Cecil_2025_12.pdf
+Charles,2025,1,86,33,3,22,12,11,2,50,https://www.mdcourts.gov/data/dv/DVCR_Charles_2025_1.pdf
+Charles,2025,2,86,33,7,24,9,6,3,46,https://www.mdcourts.gov/data/dv/DVCR_Charles_2025_2.pdf
+Charles,2025,3,71,33,6,14,5,5,3,29,https://www.mdcourts.gov/data/dv/DVCR_Charles_2025_3.pdf
+Charles,2025,4,72,34,3,13,8,4,0,28,https://www.mdcourts.gov/data/dv/DVCR_Charles_2025_4.pdf
+Charles,2025,5,64,30,9,18,8,4,0,31,https://www.mdcourts.gov/data/dv/DVCR_Charles_2025_5.pdf
+Charles,2025,6,95,41,11,21,11,8,2,48,https://www.mdcourts.gov/data/dv/DVCR_Charles_2025_6.pdf
+Charles,2025,7,107,38,2,23,9,17,0,54,https://www.mdcourts.gov/data/dv/DVCR_Charles_2025_7.pdf
+Charles,2025,8,99,49,7,15,12,8,2,40,https://www.mdcourts.gov/data/dv/DVCR_Charles_2025_8.pdf
+Charles,2025,9,120,48,9,26,21,12,1,68,https://www.mdcourts.gov/data/dv/DVCR_Charles_2025_9.pdf
+Charles,2025,10,104,44,7,19,14,12,2,53,https://www.mdcourts.gov/data/dv/DVCR_Charles_2025_10.pdf
+Charles,2025,11,67,24,3,18,7,8,0,36,https://www.mdcourts.gov/data/dv/DVCR_Charles_2025_11.pdf
+Charles,2025,12,95,38,3,26,14,9,2,55,https://www.mdcourts.gov/data/dv/DVCR_Charles_2025_12.pdf
+Dorchester,2025,1,14,6,4,2,4,1,0,7,https://www.mdcourts.gov/data/dv/DVCR_Dorchester_2025_1.pdf
+Dorchester,2025,2,18,10,2,1,1,2,1,5,https://www.mdcourts.gov/data/dv/DVCR_Dorchester_2025_2.pdf
+Dorchester,2025,3,26,13,3,4,4,2,1,12,https://www.mdcourts.gov/data/dv/DVCR_Dorchester_2025_3.pdf
+Dorchester,2025,4,27,14,2,4,4,0,0,10,https://www.mdcourts.gov/data/dv/DVCR_Dorchester_2025_4.pdf
+Dorchester,2025,5,25,13,3,5,1,5,0,11,https://www.mdcourts.gov/data/dv/DVCR_Dorchester_2025_5.pdf
+Dorchester,2025,6,33,12,3,11,3,5,0,19,https://www.mdcourts.gov/data/dv/DVCR_Dorchester_2025_6.pdf
+Dorchester,2025,7,21,6,2,6,3,5,0,15,https://www.mdcourts.gov/data/dv/DVCR_Dorchester_2025_7.pdf
+Dorchester,2025,8,23,14,1,4,1,3,0,8,https://www.mdcourts.gov/data/dv/DVCR_Dorchester_2025_8.pdf
+Dorchester,2025,9,30,12,4,6,0,7,0,14,https://www.mdcourts.gov/data/dv/DVCR_Dorchester_2025_9.pdf
+Dorchester,2025,10,20,8,3,7,3,1,0,11,https://www.mdcourts.gov/data/dv/DVCR_Dorchester_2025_10.pdf
+Dorchester,2025,11,12,7,2,2,1,1,0,5,https://www.mdcourts.gov/data/dv/DVCR_Dorchester_2025_11.pdf
+Dorchester,2025,12,24,8,2,10,0,3,0,15,https://www.mdcourts.gov/data/dv/DVCR_Dorchester_2025_12.pdf
+Frederick,2025,1,85,38,14,17,8,11,0,43,https://www.mdcourts.gov/data/dv/DVCR_Frederick_2025_1.pdf
+Frederick,2025,2,65,35,13,15,5,4,2,27,https://www.mdcourts.gov/data/dv/DVCR_Frederick_2025_2.pdf
+Frederick,2025,3,67,32,10,10,7,9,1,31,https://www.mdcourts.gov/data/dv/DVCR_Frederick_2025_3.pdf
+Frederick,2025,4,76,34,12,16,11,6,2,42,https://www.mdcourts.gov/data/dv/DVCR_Frederick_2025_4.pdf
+Frederick,2025,5,79,39,11,11,10,4,3,39,https://www.mdcourts.gov/data/dv/DVCR_Frederick_2025_5.pdf
+Frederick,2025,6,69,35,11,12,9,6,0,31,https://www.mdcourts.gov/data/dv/DVCR_Frederick_2025_6.pdf
+Frederick,2025,7,71,32,7,17,5,7,3,33,https://www.mdcourts.gov/data/dv/DVCR_Frederick_2025_7.pdf
+Frederick,2025,8,73,42,11,10,9,4,1,29,https://www.mdcourts.gov/data/dv/DVCR_Frederick_2025_8.pdf
+Frederick,2025,9,58,17,5,12,15,5,0,33,https://www.mdcourts.gov/data/dv/DVCR_Frederick_2025_9.pdf
+Frederick,2025,10,75,35,17,12,12,8,1,39,https://www.mdcourts.gov/data/dv/DVCR_Frederick_2025_10.pdf
+Frederick,2025,11,72,32,10,12,3,16,1,34,https://www.mdcourts.gov/data/dv/DVCR_Frederick_2025_11.pdf
+Frederick,2025,12,77,30,10,15,10,7,2,44,https://www.mdcourts.gov/data/dv/DVCR_Frederick_2025_12.pdf
+Garrett,2025,1,8,5,3,1,0,0,0,1,https://www.mdcourts.gov/data/dv/DVCR_Garrett_2025_1.pdf
+Garrett,2025,2,12,6,2,1,3,1,0,5,https://www.mdcourts.gov/data/dv/DVCR_Garrett_2025_2.pdf
+Garrett,2025,3,9,3,1,0,4,1,0,5,https://www.mdcourts.gov/data/dv/DVCR_Garrett_2025_3.pdf
+Garrett,2025,4,9,3,1,1,2,0,0,4,https://www.mdcourts.gov/data/dv/DVCR_Garrett_2025_4.pdf
+Garrett,2025,5,13,7,2,1,4,0,0,5,https://www.mdcourts.gov/data/dv/DVCR_Garrett_2025_5.pdf
+Garrett,2025,6,9,5,2,0,2,1,0,4,https://www.mdcourts.gov/data/dv/DVCR_Garrett_2025_6.pdf
+Garrett,2025,7,10,6,1,1,1,1,0,3,https://www.mdcourts.gov/data/dv/DVCR_Garrett_2025_7.pdf
+Garrett,2025,8,9,4,2,2,2,1,0,5,https://www.mdcourts.gov/data/dv/DVCR_Garrett_2025_8.pdf
+Garrett,2025,9,6,1,1,2,2,0,0,4,https://www.mdcourts.gov/data/dv/DVCR_Garrett_2025_9.pdf
+Garrett,2025,10,8,4,2,1,2,1,0,4,https://www.mdcourts.gov/data/dv/DVCR_Garrett_2025_10.pdf
+Garrett,2025,11,7,2,1,1,3,1,0,5,https://www.mdcourts.gov/data/dv/DVCR_Garrett_2025_11.pdf
+Garrett,2025,12,5,3,2,1,1,0,0,2,https://www.mdcourts.gov/data/dv/DVCR_Garrett_2025_12.pdf
+Harford,2025,1,83,30,7,16,15,10,1,46,https://www.mdcourts.gov/data/dv/DVCR_Harford_2025_1.pdf
+Harford,2025,2,67,32,9,10,9,6,1,30,https://www.mdcourts.gov/data/dv/DVCR_Harford_2025_2.pdf
+Harford,2025,3,90,35,9,13,16,10,0,46,https://www.mdcourts.gov/data/dv/DVCR_Harford_2025_3.pdf
+Harford,2025,4,89,49,11,9,12,7,4,35,https://www.mdcourts.gov/data/dv/DVCR_Harford_2025_4.pdf
+Harford,2025,5,82,47,10,10,9,5,2,28,https://www.mdcourts.gov/data/dv/DVCR_Harford_2025_5.pdf
+Harford,2025,6,73,44,11,9,6,3,0,20,https://www.mdcourts.gov/data/dv/DVCR_Harford_2025_6.pdf
+Harford,2025,7,97,49,4,14,10,8,2,40,https://www.mdcourts.gov/data/dv/DVCR_Harford_2025_7.pdf
+Harford,2025,8,72,42,8,4,13,3,1,24,https://www.mdcourts.gov/data/dv/DVCR_Harford_2025_8.pdf
+Harford,2025,9,89,46,11,11,13,8,1,35,https://www.mdcourts.gov/data/dv/DVCR_Harford_2025_9.pdf
+Harford,2025,10,105,54,11,7,19,8,1,41,https://www.mdcourts.gov/data/dv/DVCR_Harford_2025_10.pdf
+Harford,2025,11,82,39,12,12,10,9,1,35,https://www.mdcourts.gov/data/dv/DVCR_Harford_2025_11.pdf
+Harford,2025,12,91,44,6,8,13,14,2,42,https://www.mdcourts.gov/data/dv/DVCR_Harford_2025_12.pdf
+Howard,2025,1,90,45,13,15,9,14,1,46,https://www.mdcourts.gov/data/dv/DVCR_Howard_2025_1.pdf
+Howard,2025,2,67,28,10,8,13,9,1,35,https://www.mdcourts.gov/data/dv/DVCR_Howard_2025_2.pdf
+Howard,2025,3,62,22,6,15,10,6,0,41,https://www.mdcourts.gov/data/dv/DVCR_Howard_2025_3.pdf
+Howard,2025,4,63,28,6,8,7,14,0,35,https://www.mdcourts.gov/data/dv/DVCR_Howard_2025_4.pdf
+Howard,2025,5,57,28,11,10,3,5,3,25,https://www.mdcourts.gov/data/dv/DVCR_Howard_2025_5.pdf
+Howard,2025,6,62,42,17,7,7,3,0,19,https://www.mdcourts.gov/data/dv/DVCR_Howard_2025_6.pdf
+Howard,2025,7,88,45,12,12,6,13,2,39,https://www.mdcourts.gov/data/dv/DVCR_Howard_2025_7.pdf
+Howard,2025,8,56,24,8,11,10,1,0,33,https://www.mdcourts.gov/data/dv/DVCR_Howard_2025_8.pdf
+Howard,2025,9,66,31,9,10,5,10,1,34,https://www.mdcourts.gov/data/dv/DVCR_Howard_2025_9.pdf
+Howard,2025,10,72,36,7,12,10,7,1,32,https://www.mdcourts.gov/data/dv/DVCR_Howard_2025_10.pdf
+Howard,2025,11,40,21,2,8,6,4,0,24,https://www.mdcourts.gov/data/dv/DVCR_Howard_2025_11.pdf
+Howard,2025,12,82,50,18,12,9,6,0,30,https://www.mdcourts.gov/data/dv/DVCR_Howard_2025_12.pdf
+Kent,2025,1,5,1,0,2,0,0,1,3,https://www.mdcourts.gov/data/dv/DVCR_Kent_2025_1.pdf
+Kent,2025,2,6,1,0,2,1,1,1,5,https://www.mdcourts.gov/data/dv/DVCR_Kent_2025_2.pdf
+Kent,2025,3,2,2,0,0,0,0,0,0,https://www.mdcourts.gov/data/dv/DVCR_Kent_2025_3.pdf
+Kent,2025,4,11,4,1,3,2,0,1,6,https://www.mdcourts.gov/data/dv/DVCR_Kent_2025_4.pdf
+Kent,2025,5,4,4,0,0,0,0,0,0,https://www.mdcourts.gov/data/dv/DVCR_Kent_2025_5.pdf
+Kent,2025,6,7,5,0,1,0,1,0,2,https://www.mdcourts.gov/data/dv/DVCR_Kent_2025_6.pdf
+Kent,2025,7,5,1,0,0,3,1,0,4,https://www.mdcourts.gov/data/dv/DVCR_Kent_2025_7.pdf
+Kent,2025,8,7,4,2,2,1,0,0,3,https://www.mdcourts.gov/data/dv/DVCR_Kent_2025_8.pdf
+Kent,2025,9,5,5,1,0,0,0,0,0,https://www.mdcourts.gov/data/dv/DVCR_Kent_2025_9.pdf
+Kent,2025,10,7,4,1,2,0,1,0,3,https://www.mdcourts.gov/data/dv/DVCR_Kent_2025_10.pdf
+Kent,2025,11,4,1,0,1,0,2,0,3,https://www.mdcourts.gov/data/dv/DVCR_Kent_2025_11.pdf
+Kent,2025,12,3,1,0,0,2,0,0,2,https://www.mdcourts.gov/data/dv/DVCR_Kent_2025_12.pdf
+Montgomery,2025,1,228,119,36,31,36,13,12,131,https://www.mdcourts.gov/data/dv/DVCR_Montgomery_2025_1.pdf
+Montgomery,2025,2,197,86,18,27,35,13,12,118,https://www.mdcourts.gov/data/dv/DVCR_Montgomery_2025_2.pdf
+Montgomery,2025,3,228,127,43,25,23,26,8,111,https://www.mdcourts.gov/data/dv/DVCR_Montgomery_2025_3.pdf
+Montgomery,2025,4,218,111,43,34,24,25,5,113,https://www.mdcourts.gov/data/dv/DVCR_Montgomery_2025_4.pdf
+Montgomery,2025,5,221,112,44,35,30,20,9,121,https://www.mdcourts.gov/data/dv/DVCR_Montgomery_2025_5.pdf
+Montgomery,2025,6,199,98,26,39,18,10,10,110,https://www.mdcourts.gov/data/dv/DVCR_Montgomery_2025_6.pdf
+Montgomery,2025,7,228,130,35,34,25,15,10,120,https://www.mdcourts.gov/data/dv/DVCR_Montgomery_2025_7.pdf
+Montgomery,2025,8,215,108,40,29,29,12,4,106,https://www.mdcourts.gov/data/dv/DVCR_Montgomery_2025_8.pdf
+Montgomery,2025,9,254,139,38,32,30,19,6,124,https://www.mdcourts.gov/data/dv/DVCR_Montgomery_2025_9.pdf
+Montgomery,2025,10,240,125,32,27,34,20,10,137,https://www.mdcourts.gov/data/dv/DVCR_Montgomery_2025_10.pdf
+Montgomery,2025,11,182,98,34,33,15,13,4,100,https://www.mdcourts.gov/data/dv/DVCR_Montgomery_2025_11.pdf
+Montgomery,2025,12,222,116,32,33,22,23,6,105,https://www.mdcourts.gov/data/dv/DVCR_Montgomery_2025_12.pdf
+Prince George’s,2025,1,433,194,43,105,39,41,26,237,https://www.mdcourts.gov/data/dv/DVCR_Prince_Georges_2025_1.pdf
+Prince George’s,2025,2,376,153,31,80,41,44,31,220,https://www.mdcourts.gov/data/dv/DVCR_Prince_Georges_2025_2.pdf
+Prince George’s,2025,3,396,182,42,88,30,37,26,215,https://www.mdcourts.gov/data/dv/DVCR_Prince_Georges_2025_3.pdf
+Prince George’s,2025,4,361,134,34,101,40,25,30,215,https://www.mdcourts.gov/data/dv/DVCR_Prince_Georges_2025_4.pdf
+Prince George’s,2025,5,411,175,37,91,43,29,25,218,https://www.mdcourts.gov/data/dv/DVCR_Prince_Georges_2025_5.pdf
+Prince George’s,2025,6,371,138,23,106,43,26,22,230,https://www.mdcourts.gov/data/dv/DVCR_Prince_Georges_2025_6.pdf
+Prince George’s,2025,7,474,187,42,99,62,46,25,272,https://www.mdcourts.gov/data/dv/DVCR_Prince_Georges_2025_7.pdf
+Prince George’s,2025,8,388,167,39,78,37,47,22,219,https://www.mdcourts.gov/data/dv/DVCR_Prince_Georges_2025_8.pdf
+Prince George’s,2025,9,390,160,42,94,42,28,19,212,https://www.mdcourts.gov/data/dv/DVCR_Prince_Georges_2025_9.pdf
+Prince George’s,2025,10,443,170,38,102,40,47,34,274,https://www.mdcourts.gov/data/dv/DVCR_Prince_Georges_2025_10.pdf
+Prince George’s,2025,11,334,158,35,57,40,28,14,166,https://www.mdcourts.gov/data/dv/DVCR_Prince_Georges_2025_11.pdf
+Prince George’s,2025,12,393,145,30,115,33,40,31,260,https://www.mdcourts.gov/data/dv/DVCR_Prince_Georges_2025_12.pdf
+Queen Anne’s,2025,1,9,6,2,2,0,0,0,2,https://www.mdcourts.gov/data/dv/DVCR_Queen_Annes_2025_1.pdf
+Queen Anne’s,2025,2,8,6,5,0,0,0,0,0,https://www.mdcourts.gov/data/dv/DVCR_Queen_Annes_2025_2.pdf
+Queen Anne’s,2025,3,15,6,2,1,0,3,0,4,https://www.mdcourts.gov/data/dv/DVCR_Queen_Annes_2025_3.pdf
+Queen Anne’s,2025,4,16,9,4,0,1,1,0,4,https://www.mdcourts.gov/data/dv/DVCR_Queen_Annes_2025_4.pdf
+Queen Anne’s,2025,5,14,4,3,1,2,4,1,8,https://www.mdcourts.gov/data/dv/DVCR_Queen_Annes_2025_5.pdf
+Queen Anne’s,2025,6,19,11,0,0,1,3,0,4,https://www.mdcourts.gov/data/dv/DVCR_Queen_Annes_2025_6.pdf
+Queen Anne’s,2025,7,20,6,1,6,6,1,0,14,https://www.mdcourts.gov/data/dv/DVCR_Queen_Annes_2025_7.pdf
+Queen Anne’s,2025,8,8,5,2,0,1,0,0,1,https://www.mdcourts.gov/data/dv/DVCR_Queen_Annes_2025_8.pdf
+Queen Anne’s,2025,9,12,6,1,2,1,0,0,7,https://www.mdcourts.gov/data/dv/DVCR_Queen_Annes_2025_9.pdf
+Queen Anne’s,2025,10,9,6,2,0,0,1,0,1,https://www.mdcourts.gov/data/dv/DVCR_Queen_Annes_2025_10.pdf
+Queen Anne’s,2025,11,13,4,2,1,0,6,0,7,https://www.mdcourts.gov/data/dv/DVCR_Queen_Annes_2025_11.pdf
+Queen Anne’s,2025,12,9,6,2,0,0,0,0,3,https://www.mdcourts.gov/data/dv/DVCR_Queen_Annes_2025_12.pdf
+St. Mary’s,2025,1,38,18,7,8,5,4,0,17,https://www.mdcourts.gov/data/dv/DVCR_Saint_Marys_2025_1.pdf
+St. Mary’s,2025,2,26,12,5,8,2,0,1,12,https://www.mdcourts.gov/data/dv/DVCR_Saint_Marys_2025_2.pdf
+St. Mary’s,2025,3,38,16,5,7,8,3,0,18,https://www.mdcourts.gov/data/dv/DVCR_Saint_Marys_2025_3.pdf
+St. Mary’s,2025,4,49,27,8,8,10,2,0,22,https://www.mdcourts.gov/data/dv/DVCR_Saint_Marys_2025_4.pdf
+St. Mary’s,2025,5,40,16,4,7,7,6,0,20,https://www.mdcourts.gov/data/dv/DVCR_Saint_Marys_2025_5.pdf
+St. Mary’s,2025,6,56,23,5,10,10,7,0,28,https://www.mdcourts.gov/data/dv/DVCR_Saint_Marys_2025_6.pdf
+St. Mary’s,2025,7,46,25,9,6,7,4,1,20,https://www.mdcourts.gov/data/dv/DVCR_Saint_Marys_2025_7.pdf
+St. Mary’s,2025,8,32,19,3,4,5,3,0,12,https://www.mdcourts.gov/data/dv/DVCR_Saint_Marys_2025_8.pdf
+St. Mary’s,2025,9,62,34,11,10,2,4,0,19,https://www.mdcourts.gov/data/dv/DVCR_Saint_Marys_2025_9.pdf
+St. Mary’s,2025,10,56,22,10,8,12,6,0,28,https://www.mdcourts.gov/data/dv/DVCR_Saint_Marys_2025_10.pdf
+St. Mary’s,2025,11,44,19,1,6,10,5,0,24,https://www.mdcourts.gov/data/dv/DVCR_Saint_Marys_2025_11.pdf
+St. Mary’s,2025,12,47,22,2,8,6,3,0,23,https://www.mdcourts.gov/data/dv/DVCR_Saint_Marys_2025_12.pdf
+Somerset,2025,1,9,2,1,2,3,2,0,7,https://www.mdcourts.gov/data/dv/DVCR_Somerset_2025_1.pdf
+Somerset,2025,2,5,3,1,0,0,1,0,1,https://www.mdcourts.gov/data/dv/DVCR_Somerset_2025_2.pdf
+Somerset,2025,3,14,10,3,2,1,1,0,4,https://www.mdcourts.gov/data/dv/DVCR_Somerset_2025_3.pdf
+Somerset,2025,4,11,3,1,2,0,1,0,3,https://www.mdcourts.gov/data/dv/DVCR_Somerset_2025_4.pdf
+Somerset,2025,5,12,4,0,5,0,3,0,8,https://www.mdcourts.gov/data/dv/DVCR_Somerset_2025_5.pdf
+Somerset,2025,6,5,1,1,2,1,1,0,4,https://www.mdcourts.gov/data/dv/DVCR_Somerset_2025_6.pdf
+Somerset,2025,7,10,7,1,2,0,1,0,3,https://www.mdcourts.gov/data/dv/DVCR_Somerset_2025_7.pdf
+Somerset,2025,8,12,9,0,0,1,1,0,2,https://www.mdcourts.gov/data/dv/DVCR_Somerset_2025_8.pdf
+Somerset,2025,9,11,7,4,1,2,1,0,4,https://www.mdcourts.gov/data/dv/DVCR_Somerset_2025_9.pdf
+Somerset,2025,10,5,4,1,1,0,0,0,1,https://www.mdcourts.gov/data/dv/DVCR_Somerset_2025_10.pdf
+Somerset,2025,11,7,1,0,2,1,1,0,4,https://www.mdcourts.gov/data/dv/DVCR_Somerset_2025_11.pdf
+Somerset,2025,12,6,1,0,1,0,0,0,5,https://www.mdcourts.gov/data/dv/DVCR_Somerset_2025_12.pdf
+Statewide,2014,1,1561,706,250,303,171,124,26,774,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2014_1.pdf
+Statewide,2014,2,1411,646,217,268,135,109,28,692,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2014_2.pdf
+Statewide,2014,3,1533,771,285,249,132,132,11,704,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2014_3.pdf
+Statewide,2014,4,1714,860,298,266,151,139,12,746,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2014_4.pdf
+Statewide,2014,5,1774,847,291,307,180,147,11,822,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2014_5.pdf
+Statewide,2014,6,1777,876,314,298,175,160,12,822,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2014_6.pdf
+Statewide,2014,7,1868,906,255,324,210,162,12,893,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2014_7.pdf
+Statewide,2014,8,1759,852,281,308,189,140,11,833,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2014_8.pdf
+Statewide,2014,9,1777,885,287,283,182,143,11,819,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2014_9.pdf
+Statewide,2014,10,1759,875,303,283,206,139,11,790,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2014_10.pdf
+Statewide,2014,11,1426,702,226,244,163,102,13,642,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2014_11.pdf
+Statewide,2014,12,1605,801,261,283,161,130,10,742,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2014_12.pdf
+Statewide,2015,1,1511,769,268,247,155,112,8,656,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2015_1.pdf
+Statewide,2015,2,1286,572,235,238,131,106,16,636,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2015_2.pdf
+Statewide,2015,3,1625,776,292,297,185,124,11,791,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2015_3.pdf
+Statewide,2015,4,1654,783,279,282,202,141,17,777,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2015_4.pdf
+Statewide,2015,5,1593,709,281,324,179,120,9,831,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2015_5.pdf
+Statewide,2015,6,1910,843,323,396,225,150,15,974,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2015_6.pdf
+Statewide,2015,7,1862,876,332,367,221,140,11,935,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2015_7.pdf
+Statewide,2015,8,1782,803,277,374,184,150,7,920,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2015_8.pdf
+Statewide,2015,9,1922,859,310,367,217,180,13,1014,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2015_9.pdf
+Statewide,2015,10,1838,821,276,387,183,179,12,963,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2015_10.pdf
+Statewide,2015,11,1690,804,279,324,192,136,19,853,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2015_11.pdf
+Statewide,2015,12,1876,835,265,386,223,153,28,1004,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2015_12.pdf
+Statewide,2016,1,1509,643,217,368,152,139,19,824,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2016_1.pdf
+Statewide,2016,2,1644,736,242,300,187,154,32,857,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2016_2.pdf
+Statewide,2016,3,1921,904,295,383,209,145,21,969,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2016_3.pdf
+Statewide,2016,4,1801,847,262,333,194,156,23,904,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2016_4.pdf
+Statewide,2016,5,1967,912,315,387,192,168,18,984,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2016_5.pdf
+Statewide,2016,6,2056,941,351,426,243,141,29,1063,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2016_6.pdf
+Statewide,2016,7,1938,875,286,416,213,172,9,1015,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2016_7.pdf
+Statewide,2016,8,2106,992,306,412,220,156,33,1044,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2016_8.pdf
+Statewide,2016,9,2101,945,343,408,211,188,19,1093,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2016_9.pdf
+Statewide,2016,10,1908,885,276,383,200,134,31,968,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2016_10.pdf
+Statewide,2016,11,1861,891,283,353,174,134,33,895,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2016_11.pdf
+Statewide,2016,12,1742,761,228,359,191,160,40,912,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2016_12.pdf
+Statewide,2017,1,1875,886,287,382,201,150,31,929,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2017_1.pdf
+Statewide,2017,2,1695,786,242,356,173,153,31,861,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2017_2.pdf
+Statewide,2017,3,1884,886,260,372,194,140,36,931,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2017_3.pdf
+Statewide,2017,4,1771,812,263,395,176,143,23,913,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2017_4.pdf
+Statewide,2017,5,2056,974,283,436,191,179,18,1022,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2017_5.pdf
+Statewide,2017,6,1908,877,247,398,215,155,29,983,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2017_6.pdf
+Statewide,2017,7,1968,889,260,401,216,174,35,1013,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2017_7.pdf
+Statewide,2017,8,2056,965,279,436,209,167,34,1055,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2017_8.pdf
+Statewide,2017,9,1837,862,280,394,145,158,35,938,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2017_9.pdf
+Statewide,2017,10,1947,950,289,384,176,177,38,965,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2017_10.pdf
+Statewide,2017,11,1679,736,218,385,196,124,50,899,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2017_11.pdf
+Statewide,2017,12,1668,773,230,368,146,144,50,868,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2017_12.pdf
+Statewide,2018,1,1808,886,268,360,161,156,44,897,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2018_1.pdf
+Statewide,2018,2,1665,809,213,340,174,111,43,815,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2018_2.pdf
+Statewide,2018,3,1740,838,265,347,140,136,56,882,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2018_3.pdf
+Statewide,2018,4,1806,912,280,360,167,151,42,869,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2018_4.pdf
+Statewide,2018,5,1902,873,262,434,171,157,49,1022,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2018_5.pdf
+Statewide,2018,6,1796,856,255,389,170,142,51,894,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2018_6.pdf
+Statewide,2018,7,1862,882,263,427,160,144,51,957,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2018_7.pdf
+Statewide,2018,8,1965,958,307,460,178,161,39,1004,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2018_8.pdf
+Statewide,2018,9,1818,892,292,379,179,149,28,917,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2018_9.pdf
+Statewide,2018,10,2162,1005,298,454,237,175,43,1133,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2018_10.pdf
+Statewide,2018,11,1807,819,265,387,189,148,53,935,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2018_11.pdf
+Statewide,2018,12,1785,922,229,376,130,124,34,829,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2018_12.pdf
+Statewide,2019,1,2045,1207,292,341,141,143,18,784,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2019_1.pdf
+Statewide,2019,2,1691,938,237,312,117,139,21,690,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2019_2.pdf
+Statewide,2019,3,1955,1128,264,315,119,163,19,747,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2019_3.pdf
+Statewide,2019,4,2141,1204,296,359,147,165,23,876,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2019_4.pdf
+Statewide,2019,5,2219,1218,307,395,148,170,25,919,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2019_5.pdf
+Statewide,2019,6,2044,1125,265,369,156,166,28,837,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2019_6.pdf
+Statewide,2019,7,2328,1272,274,429,165,171,22,980,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2019_7.pdf
+Statewide,2019,8,2204,1212,291,390,150,176,25,872,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2019_8.pdf
+Statewide,2019,9,2156,1125,259,380,176,189,20,914,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2019_9.pdf
+Statewide,2019,10,2170,1227,304,367,159,165,41,839,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2019_10.pdf
+Statewide,2019,11,1824,999,249,304,139,163,27,731,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2019_11.pdf
+Statewide,2019,12,2027,1156,294,347,121,146,26,766,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2019_12.pdf
+Statewide,2020,1,2146,1186,298,383,132,181,37,840,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2020_1.pdf
+Statewide,2020,2,1844,1047,265,311,126,144,37,692,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2020_2.pdf
+Statewide,2020,3,1249,694,177,192,88,111,25,507,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2020_3.pdf
+Statewide,2020,4,369,154,66,27,31,25,72,189,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2020_4.pdf
+Statewide,2020,5,725,342,101,73,141,60,52,368,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2020_5.pdf
+Statewide,2020,6,2767,1140,313,783,377,167,77,1623,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2020_6.pdf
+Statewide,2020,7,2509,1035,322,697,288,199,57,1461,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2020_7.pdf
+Statewide,2020,8,2488,1021,331,629,294,222,56,1460,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2020_8.pdf
+Statewide,2020,9,2342,1046,326,543,283,190,45,1252,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2020_9.pdf
+Statewide,2020,10,2156,980,293,464,239,182,25,1082,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2020_10.pdf
+Statewide,2020,11,1854,803,249,428,209,159,19,972,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2020_11.pdf
+Statewide,2020,12,1894,800,236,447,222,177,48,1038,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2020_12.pdf
+Statewide,2021,1,1887,815,234,386,224,187,43,1019,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2021_1.pdf
+Statewide,2021,2,1711,712,219,405,185,145,75,968,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2021_2.pdf
+Statewide,2021,3,2142,903,261,499,242,183,67,1184,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2021_3.pdf
+Statewide,2021,4,1978,831,219,469,237,178,66,1081,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2021_4.pdf
+Statewide,2021,5,1978,841,236,480,218,157,49,1073,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2021_5.pdf
+Statewide,2021,6,1937,794,222,489,224,156,79,1097,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2021_6.pdf
+Statewide,2021,7,2281,979,298,562,262,192,55,1229,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2021_7.pdf
+Statewide,2021,8,2241,939,285,572,260,202,49,1236,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2021_8.pdf
+Statewide,2021,9,2228,995,295,505,270,212,45,1180,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2021_9.pdf
+Statewide,2021,10,2143,935,276,529,260,164,45,1165,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2021_10.pdf
+Statewide,2021,11,2102,960,264,440,236,183,71,1092,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2021_11.pdf
+Statewide,2021,12,1959,803,229,502,224,162,70,1087,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2021_12.pdf
+Statewide,2022,1,1769,727,219,455,212,127,73,1046,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2022_1.pdf
+Statewide,2022,2,1821,805,212,407,187,159,70,952,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2022_2.pdf
+Statewide,2022,3,2213,971,292,486,267,193,74,1169,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2022_3.pdf
+Statewide,2022,4,2006,893,269,424,202,177,64,1012,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2022_4.pdf
+Statewide,2022,5,2047,941,272,439,210,196,48,1044,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2022_5.pdf
+Statewide,2022,6,2087,947,222,469,220,182,48,1072,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2022_6.pdf
+Statewide,2022,7,2040,886,221,459,245,155,60,1083,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2022_7.pdf
+Statewide,2022,8,2339,1010,258,522,244,209,60,1222,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2022_8.pdf
+Statewide,2022,9,2114,916,258,446,266,181,76,1124,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2022_9.pdf
+Statewide,2022,10,1890,821,233,438,185,179,54,989,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2022_10.pdf
+Statewide,2022,11,1954,836,251,485,180,158,61,1075,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2022_11.pdf
+Statewide,2022,12,1883,797,221,449,206,146,87,1041,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2022_12.pdf
+Statewide,2023,1,2060,892,254,466,204,199,85,1105,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2023_1.pdf
+Statewide,2023,2,1920,839,238,430,198,146,92,1012,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2023_2.pdf
+Statewide,2023,3,2323,1018,286,472,276,191,96,1200,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2023_3.pdf
+Statewide,2023,4,1915,814,219,408,230,147,85,1021,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2023_4.pdf
+Statewide,2023,5,2316,1009,288,525,257,199,84,1254,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2023_5.pdf
+Statewide,2023,6,2190,923,247,565,225,172,97,1219,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2023_6.pdf
+Statewide,2023,7,2042,900,242,479,215,161,77,1060,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2023_7.pdf
+Statewide,2023,8,2227,946,259,539,193,211,88,1231,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2023_8.pdf
+Statewide,2023,9,2017,858,240,472,201,187,79,1126,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2023_9.pdf
+Statewide,2023,10,2121,916,255,476,245,193,81,1149,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2023_10.pdf
+Statewide,2023,11,2001,904,224,434,212,187,78,1052,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2023_11.pdf
+Statewide,2023,12,1850,814,214,417,192,168,77,973,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2023_12.pdf
+Statewide,2024,1,2079,910,244,484,208,154,86,1132,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2024_1.pdf
+Statewide,2024,2,1930,829,204,431,203,181,78,1048,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2024_2.pdf
+Statewide,2024,3,1993,865,249,442,216,171,109,1077,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2024_3.pdf
+Statewide,2024,4,2105,916,231,441,229,199,87,1115,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2024_4.pdf
+Statewide,2024,5,2059,822,198,519,218,176,93,1184,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2024_5.pdf
+Statewide,2024,6,1974,897,235,453,185,156,64,1008,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2024_6.pdf
+Statewide,2024,7,2333,1020,255,534,247,206,74,1242,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2024_7.pdf
+Statewide,2024,8,2282,1023,244,512,223,200,83,1183,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2024_8.pdf
+Statewide,2024,9,2055,878,230,492,190,209,61,1119,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2024_9.pdf
+Statewide,2024,10,2158,923,219,470,249,181,92,1158,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2024_10.pdf
+Statewide,2024,11,1863,786,209,399,206,163,96,1008,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2024_11.pdf
+Statewide,2024,12,1907,831,210,428,172,181,76,1003,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2024_12.pdf
+Statewide,2025,1,2027,862,225,477,214,178,98,1146,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2025_1.pdf
+Statewide,2025,2,1758,769,189,386,183,150,85,926,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2025_2.pdf
+Statewide,2025,3,1990,877,224,429,214,178,90,1089,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2025_3.pdf
+Statewide,2025,4,1987,852,240,419,223,175,95,1070,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2025_4.pdf
+Statewide,2025,5,2036,886,229,435,212,168,93,1076,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2025_5.pdf
+Statewide,2025,6,1929,896,216,444,200,153,57,1007,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2025_6.pdf
+Statewide,2025,7,2219,991,218,467,236,199,80,1179,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2025_7.pdf
+Statewide,2025,8,2017,943,215,412,203,175,58,1031,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2025_8.pdf
+Statewide,2025,9,2112,935,240,444,229,195,54,1116,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2025_9.pdf
+Statewide,2025,10,2137,918,231,434,234,230,77,1187,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2025_10.pdf
+Statewide,2025,11,1686,750,188,346,165,183,54,927,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2025_11.pdf
+Statewide,2025,12,2065,844,191,482,214,218,89,1230,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2025_12.pdf
+Statewide,2026,1,1931,801,214,466,200,169,93,1107,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2026_1.pdf
+Statewide,2026,2,1629,696,204,313,190,150,99,912,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2026_2.pdf
+Statewide,2026,3,1950,844,197,394,207,179,96,1079,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2026_3.pdf
+Statewide,2026,4,1915,823,193,386,196,196,79,1086,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2026_4.pdf
+Statewide,2026,5,1964,884,229,396,191,206,61,1052,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2026_5.pdf
+Statewide,2026,6,1997,912,231,378,215,185,85,1051,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2026_6.pdf
+Statewide,2026,7,2008,883,215,452,224,159,72,1128,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2026_7.pdf
+Statewide,2026,8,1945,873,169,406,212,164,66,1054,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2026_8.pdf
+Statewide,2026,9,2074,895,211,415,220,213,78,1142,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2026_9.pdf
+Statewide,2026,10,1905,813,210,397,221,156,97,1065,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2026_10.pdf
+Statewide,2026,11,1814,793,228,370,215,168,77,1012,https://www.mdcourts.gov/data/dv/DVCR_Statewide_2026_11.pdf
+Talbot,2025,1,7,4,2,2,1,0,0,3,https://www.mdcourts.gov/data/dv/DVCR_Talbot_2025_1.pdf
+Talbot,2025,2,3,2,1,0,0,0,0,0,https://www.mdcourts.gov/data/dv/DVCR_Talbot_2025_2.pdf
+Talbot,2025,3,13,6,3,1,3,2,0,6,https://www.mdcourts.gov/data/dv/DVCR_Talbot_2025_3.pdf
+Talbot,2025,4,9,5,1,2,0,0,0,4,https://www.mdcourts.gov/data/dv/DVCR_Talbot_2025_4.pdf
+Talbot,2025,5,9,5,1,0,2,1,0,3,https://www.mdcourts.gov/data/dv/DVCR_Talbot_2025_5.pdf
+Talbot,2025,6,15,8,1,1,5,0,0,6,https://www.mdcourts.gov/data/dv/DVCR_Talbot_2025_6.pdf
+Talbot,2025,7,11,10,4,0,1,0,0,2,https://www.mdcourts.gov/data/dv/DVCR_Talbot_2025_7.pdf
+Talbot,2025,8,8,6,1,0,0,1,0,1,https://www.mdcourts.gov/data/dv/DVCR_Talbot_2025_8.pdf
+Talbot,2025,9,9,6,1,1,0,1,0,2,https://www.mdcourts.gov/data/dv/DVCR_Talbot_2025_9.pdf
+Talbot,2025,10,8,5,1,2,0,1,0,3,https://www.mdcourts.gov/data/dv/DVCR_Talbot_2025_10.pdf
+Talbot,2025,11,14,7,3,2,1,1,2,6,https://www.mdcourts.gov/data/dv/DVCR_Talbot_2025_11.pdf
+Talbot,2025,12,11,7,2,1,2,1,0,5,https://www.mdcourts.gov/data/dv/DVCR_Talbot_2025_12.pdf
+Washington,2025,1,63,30,6,15,3,1,1,32,https://www.mdcourts.gov/data/dv/DVCR_Washington_2025_1.pdf
+Washington,2025,2,66,26,6,23,3,5,2,35,https://www.mdcourts.gov/data/dv/DVCR_Washington_2025_2.pdf
+Washington,2025,3,100,46,11,24,2,5,2,50,https://www.mdcourts.gov/data/dv/DVCR_Washington_2025_3.pdf
+Washington,2025,4,76,30,9,12,7,9,4,38,https://www.mdcourts.gov/data/dv/DVCR_Washington_2025_4.pdf
+Washington,2025,5,93,39,14,18,5,2,1,42,https://www.mdcourts.gov/data/dv/DVCR_Washington_2025_5.pdf
+Washington,2025,6,67,43,13,17,4,1,1,24,https://www.mdcourts.gov/data/dv/DVCR_Washington_2025_6.pdf
+Washington,2025,7,85,33,8,21,4,5,0,49,https://www.mdcourts.gov/data/dv/DVCR_Washington_2025_7.pdf
+Washington,2025,8,84,40,8,18,8,9,3,42,https://www.mdcourts.gov/data/dv/DVCR_Washington_2025_8.pdf
+Washington,2025,9,84,41,10,21,3,2,1,39,https://www.mdcourts.gov/data/dv/DVCR_Washington_2025_9.pdf
+Washington,2025,10,92,40,16,25,6,8,0,42,https://www.mdcourts.gov/data/dv/DVCR_Washington_2025_10.pdf
+Washington,2025,11,58,20,9,16,5,9,3,43,https://www.mdcourts.gov/data/dv/DVCR_Washington_2025_11.pdf
+Washington,2025,12,94,28,4,29,11,6,5,67,https://www.mdcourts.gov/data/dv/DVCR_Washington_2025_12.pdf
+Wicomico,2025,1,43,20,7,7,7,3,0,19,https://www.mdcourts.gov/data/dv/DVCR_Wicomico_2025_1.pdf
+Wicomico,2025,2,38,18,5,4,5,4,2,18,https://www.mdcourts.gov/data/dv/DVCR_Wicomico_2025_2.pdf
+Wicomico,2025,3,36,15,4,7,7,4,2,21,https://www.mdcourts.gov/data/dv/DVCR_Wicomico_2025_3.pdf
+Wicomico,2025,4,66,22,3,13,14,6,2,38,https://www.mdcourts.gov/data/dv/DVCR_Wicomico_2025_4.pdf
+Wicomico,2025,5,52,21,7,11,5,1,3,25,https://www.mdcourts.gov/data/dv/DVCR_Wicomico_2025_5.pdf
+Wicomico,2025,6,51,30,7,11,5,1,1,18,https://www.mdcourts.gov/data/dv/DVCR_Wicomico_2025_6.pdf
+Wicomico,2025,7,43,15,3,12,2,6,1,21,https://www.mdcourts.gov/data/dv/DVCR_Wicomico_2025_7.pdf
+Wicomico,2025,8,59,18,6,19,2,7,0,33,https://www.mdcourts.gov/data/dv/DVCR_Wicomico_2025_8.pdf
+Wicomico,2025,9,54,21,6,12,10,5,0,27,https://www.mdcourts.gov/data/dv/DVCR_Wicomico_2025_9.pdf
+Wicomico,2025,10,49,15,5,13,7,4,0,25,https://www.mdcourts.gov/data/dv/DVCR_Wicomico_2025_10.pdf
+Wicomico,2025,11,50,22,11,8,5,4,1,24,https://www.mdcourts.gov/data/dv/DVCR_Wicomico_2025_11.pdf
+Wicomico,2025,12,56,17,5,10,6,13,1,31,https://www.mdcourts.gov/data/dv/DVCR_Wicomico_2025_12.pdf
+Worcester,2025,1,10,4,0,2,1,1,1,5,https://www.mdcourts.gov/data/dv/DVCR_Worcester_2025_1.pdf
+Worcester,2025,2,9,7,1,2,0,0,0,2,https://www.mdcourts.gov/data/dv/DVCR_Worcester_2025_2.pdf
+Worcester,2025,3,19,8,1,3,1,2,0,11,https://www.mdcourts.gov/data/dv/DVCR_Worcester_2025_3.pdf
+Worcester,2025,4,22,9,2,9,1,0,0,12,https://www.mdcourts.gov/data/dv/DVCR_Worcester_2025_4.pdf
+Worcester,2025,5,15,6,0,2,2,1,0,6,https://www.mdcourts.gov/data/dv/DVCR_Worcester_2025_5.pdf
+Worcester,2025,6,14,9,3,1,0,3,0,4,https://www.mdcourts.gov/data/dv/DVCR_Worcester_2025_6.pdf
+Worcester,2025,7,16,7,1,2,1,0,0,9,https://www.mdcourts.gov/data/dv/DVCR_Worcester_2025_7.pdf
+Worcester,2025,8,15,8,2,2,1,2,0,5,https://www.mdcourts.gov/data/dv/DVCR_Worcester_2025_8.pdf
+Worcester,2025,9,18,8,2,2,1,1,1,9,https://www.mdcourts.gov/data/dv/DVCR_Worcester_2025_9.pdf
+Worcester,2025,10,26,14,1,3,3,1,0,9,https://www.mdcourts.gov/data/dv/DVCR_Worcester_2025_10.pdf
+Worcester,2025,11,16,5,1,5,2,1,0,9,https://www.mdcourts.gov/data/dv/DVCR_Worcester_2025_11.pdf
+Worcester,2025,12,28,14,2,3,0,2,1,11,https://www.mdcourts.gov/data/dv/DVCR_Worcester_2025_12.pdf

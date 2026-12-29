@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Share your own case
+    url: https://unsealed.is/share.php
+    about: Issues here are public. Share your case on the site instead. It's anonymous.

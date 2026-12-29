@@ -1,0 +1,11 @@
+(()=>{const $=i=>document.getElementById(i),D=JSON.parse($('yd').textContent),n=D.y.length-1,R=$('yr'),ul=document.querySelector('.cl'),li=ul?[...ul.children]:[],az=li.slice();let i=n,s='a';
+const f=v=>v==null?'No figure':D.mil?(v>=1e6?'$'+(v/1e6).toFixed(1)+' million':'$'+v.toLocaleString('en-US')):D.usd?'$'+(v/1e9).toFixed(2)+' billion':D.pct?v.toFixed(1)+'%':v.toLocaleString('en-US');
+const rows=li.map(l=>{const c=D.c[l.dataset.c],m=Math.max(...c.map(v=>v[0]||0))||1;return{l,c,m,b:l.querySelector('b'),t:l.querySelector('small'),o:l.querySelector('circle')}});
+const maps=[...document.querySelectorAll('.cm a')],bars=[...document.querySelectorAll('#yy .yc .b')];
+const go=k=>{i=Math.max(0,Math.min(n,k));R.value=i;R.setAttribute('aria-valuetext',D.p+D.y[i]);$('yl').textContent=D.p+D.y[i];if(ul)$('yk').textContent=(/^[YF]/.test(D.p)?D.p[0].toLowerCase()+D.p.slice(1):D.p)+D.y[i];$('yn').textContent=f(D.s[i][0]);$('ys').textContent=D.s[i][1];$('yb').disabled=i<1;$('yf').disabled=i>=n;
+bars.forEach((b,j)=>b.classList.toggle('on',j==i));maps.forEach(a=>a.setAttribute('class','k'+D.c[a.dataset.c][i][2]));
+rows.forEach(r=>{const v=r.c[i];r.b.textContent=f(v[0]);r.t.textContent=v[1];if(v[0]==null)r.o.setAttribute('r',0);else{r.o.setAttribute('r',3.6);r.o.setAttribute('cx',4+i*112/n);r.o.setAttribute('cy',25-v[0]/r.m*20)}});sort()};
+const sort=()=>{if(!ul)return;const L=s=='a'?az:rows.slice().sort((a,b)=>(b.c[i][0]??-1)-(a.c[i][0]??-1)).map(r=>r.l);L.forEach(x=>ul.append(x))};
+[R,$('yb'),$('yf'),$('so')].forEach(x=>{if(x)x.hidden=false});R.oninput=()=>go(+R.value);$('yb').onclick=()=>go(i-1);$('yf').onclick=()=>go(i+1);bars.forEach((b,j)=>b.addEventListener('click',()=>go(j)));
+if(ul)$('so').onclick=x=>{const b=x.target.closest('button');if(!b)return;s=b.dataset.s;[...$('so').children].forEach(c=>c.setAttribute('aria-pressed',c==b));sort()};go(n);
+document.querySelectorAll('.tb').forEach(d=>{const o=d.querySelector('.rd'),g=[...d.querySelectorAll('.b')],p=k=>{g.forEach(x=>x.classList.toggle('on',x==k));o.textContent=k.querySelector('title').textContent};g.forEach(k=>k.addEventListener('click',()=>p(k)))})})();

@@ -1,0 +1,22 @@
+state,year,children,father,mother,both,someone_else,source
+Alabama,1990,14400,1540,11550,1245,65,https://stacks.cdc.gov/view/cdc/112483/cdc_112483_DS1.pdf
+Alaska,1990,1677,238,1058,327,54,https://stacks.cdc.gov/view/cdc/112483/cdc_112483_DS1.pdf
+Connecticut,1990,7708,406,4476,2808,18,https://stacks.cdc.gov/view/cdc/112483/cdc_112483_DS1.pdf
+Idaho,1990,5964,622,3300,1980,62,https://stacks.cdc.gov/view/cdc/112483/cdc_112483_DS1.pdf
+Illinois,1990,18680,1720,14090,2820,50,https://stacks.cdc.gov/view/cdc/112483/cdc_112483_DS1.pdf
+Kansas,1990,11544,780,5444,5034,286,https://stacks.cdc.gov/view/cdc/112483/cdc_112483_DS1.pdf
+Michigan,1990,33280,3720,24580,4740,240,https://stacks.cdc.gov/view/cdc/112483/cdc_112483_DS1.pdf
+Missouri,1990,23135,2540,16910,3430,255,https://stacks.cdc.gov/view/cdc/112483/cdc_112483_DS1.pdf
+Montana,1990,3854,325,1788,1694,47,https://stacks.cdc.gov/view/cdc/112483/cdc_112483_DS1.pdf
+Nebraska,1990,7220,882,5872,298,168,https://stacks.cdc.gov/view/cdc/112483/cdc_112483_DS1.pdf
+New Hampshire,1990,4567,502,3674,326,65,https://stacks.cdc.gov/view/cdc/112483/cdc_112483_DS1.pdf
+Oregon,1990,13290,1675,9525,1855,235,https://stacks.cdc.gov/view/cdc/112483/cdc_112483_DS1.pdf
+Pennsylvania,1990,32560,3260,24980,3300,1020,https://stacks.cdc.gov/view/cdc/112483/cdc_112483_DS1.pdf
+Rhode Island,1990,1840,100,1145,584,11,https://stacks.cdc.gov/view/cdc/112483/cdc_112483_DS1.pdf
+Tennessee,1990,22210,2500,17530,1910,270,https://stacks.cdc.gov/view/cdc/112483/cdc_112483_DS1.pdf
+Utah,1990,7414,718,6016,664,16,https://stacks.cdc.gov/view/cdc/112483/cdc_112483_DS1.pdf
+Vermont,1990,961,102,686,164,9,https://stacks.cdc.gov/view/cdc/112483/cdc_112483_DS1.pdf
+Virginia,1990,8500,985,6030,1175,310,https://stacks.cdc.gov/view/cdc/112483/cdc_112483_DS1.pdf
+Wyoming,1990,3079,291,2292,466,30,https://stacks.cdc.gov/view/cdc/112483/cdc_112483_DS1.pdf
+19 states,1990,221883,22906,160946,34820,3211,https://stacks.cdc.gov/view/cdc/112483/cdc_112483_DS1.pdf
+Wisconsin,1989,16645,1280,9720,5610,35,https://stacks.cdc.gov/view/cdc/112483/cdc_112483_DS1.pdf

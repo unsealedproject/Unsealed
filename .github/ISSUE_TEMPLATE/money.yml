@@ -1,0 +1,15 @@
+name: Money lead
+description: Campaign gifts, contracts, fees or federal money tied to a family court
+labels: ["money"]
+body:
+  - type: markdown
+    attributes:
+      value: "This is public. Leave out donors' home addresses."
+  - type: textarea
+    id: lead
+    attributes: {label: "What did you find? Who paid whom, how much, and when?"}
+    validations: {required: true}
+  - type: input
+    id: source
+    attributes: {label: "Link to the public record"}
+    validations: {required: true}

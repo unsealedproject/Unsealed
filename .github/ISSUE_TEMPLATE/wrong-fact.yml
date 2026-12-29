@@ -1,0 +1,19 @@
+name: Something is wrong or out of date
+description: A number, a name or a date that needs fixing
+labels: ["fact check"]
+body:
+  - type: markdown
+    attributes:
+      value: "This is public. Don't include a parent's name, a child's name or a home address."
+  - type: input
+    id: page
+    attributes: {label: "Link to the page on unsealed.is"}
+    validations: {required: true}
+  - type: textarea
+    id: now
+    attributes: {label: "What it says, and what it should say"}
+    validations: {required: true}
+  - type: input
+    id: source
+    attributes: {label: "Link to a source anyone can open"}
+    validations: {required: true}
