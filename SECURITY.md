@@ -2,11 +2,11 @@
 
 ## Supported versions
 
-Unsealed is a single live deployment at **unsealed.is**. The main branch is always the source of truth for what's running in production.
+There is one live site, **unsealed.is**, and its Tor address. The `site/` folder here is a copy of its public pages, updated in batches. The code that runs on the server, such as the submission form, isn't in this repository. The `.php` files in the top folder are from the first version and aren't what runs today.
 
 ## Reporting a vulnerability
 
-If you discover a security issue — anything that could compromise the zero-knowledge architecture, leak submitter data, expose credentials, or let an attacker execute code / bypass auth — please **do NOT open a public GitHub issue.**
+If you discover a security issue — anything that could expose someone who shared a case, leak data or passwords, or let an attacker run code on the server — please **do NOT open a public GitHub issue.**
 
 Instead, email **unsealedproject@proton.me** with:
 
@@ -21,16 +21,16 @@ We'll acknowledge receipt within 72 hours. If the issue is verified and in scope
 
 ### In scope
 - Any server-side RCE, SQLi, SSRF, LFI, authentication bypass
-- Any leak of submission data (the SQLite DB, individual tokens, or order-hash log)
+- Any leak of submission data, private codes or locked case details
 - Any way to deanonymize a submitter from released data
-- Any third-party call that leaks the user's IP or payload without proxying
+- Any page that makes a visitor's browser contact another company
 - Any configuration flaw that bypasses the Tor hidden service's isolation
 - CSP bypass, missing security header, insecure cookie (we don't set cookies, so any cookie header is a finding)
-- Anything that writes the user's IP, User-Agent, Referer, or other identifying header to persistent storage
+- Anything that stores a visitor's network address, browser details or referring page. The one exception is on the [privacy page](https://unsealed.is/privacy/): to stop abuse, the server counts requests for up to an hour using a scrambled form of the address
 - Client-side fingerprinting surface we missed
 
 ### Out of scope
-- Denial-of-service via sustained high-volume traffic (we rely on fail2ban + rate limiting)
+- Denial-of-service via sustained high-volume traffic 
 - Social-engineering of the operator
 - Physical access to the server
 - Vulnerabilities in upstream dependencies that we have no reasonable mitigation for
@@ -52,4 +52,4 @@ We keep a short list of researchers who've reported verified issues. Ask for cre
 
 ---
 
-*Last updated: 2026-04-22*
+*Last updated: 2026-12-29*
